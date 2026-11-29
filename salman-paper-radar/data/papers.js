@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-11-28",
-"lastRunAdded": 32,
-"total": 2033,
+"lastCurated": "2026-11-29",
+"lastRunAdded": 11,
+"total": 2044,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,311 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43106894",
+"pmid": "43106894",
+"doi": "10.1016/j.jpha.2026.101643",
+"title": "Nanotechnology-enabled strategies to overcome the blood-brain barrier for glioma treatment.",
+"authors": "Xuan Y, Luo J, Zhang M, … Zhang S",
+"journal": "Journal of pharmaceutical analysis",
+"journal_iso": "J Pharm Anal",
+"date": "2026-11-29",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jpha.2026.101643"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43106894/"
+}
+],
+"au": [
+"xuan|y",
+"luo|j",
+"zhang|m",
+"zhao|y",
+"zhang|s"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"focused ultrasound",
+"permeability",
+"transcytosis"
+],
+"relevance": 5,
+"why": "The blood-brain barrier (BBB) protects the brain; however, it also severely limits drug delivery during glioma therapy. Notably, promising nanotechnology solutions provide biocompatible platforms with improved targeting, enhanced stability, and controlled release. This review outlines the physiological features of the…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://doi.org/10.1016/j.jpha.2026.101643",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43107105",
+"pmid": "43107105",
+"doi": "10.1016/j.pacs.2026.100912",
+"title": "Stereoscopic photoacoustic microscopy reveals impaired glymphatic-mLV-dCLN transport after prolonged isoflurane anesthesia.",
+"authors": "Wang D, Wang M, Wang Z, … Tang Y",
+"journal": "Photoacoustics",
+"journal_iso": "Photoacoustics",
+"date": "2026-11-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.pacs.2026.100912"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43107105/"
+}
+],
+"au": [
+"wang|d",
+"wang|m",
+"wang|z",
+"zhong|m",
+"liu|f",
+"peng|y",
+"ma|q",
+"xu|g",
+"yang|s",
+"tang|y"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aqp4",
+"glymphatic",
+"meningeal lymphatic"
+],
+"relevance": 4,
+"why": "Anesthetic exposure is implicated in perioperative neurocognitive disorders (PND), but tracer transport across the glymphatic-meningeal lymphatic vessel (mLV)-deep cervical lymph node (dCLN) pathway after prolonged anesthesia remains unclear. Dual-contrast functional photoacoustic microscopy (DCF-PAM) was used to…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://www.sciencedirect.com/science/article/pii/S2213597926001187/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43107257",
+"pmid": "43107257",
+"doi": "10.2147/ijn.s644315",
+"title": "Intranasal Delivery of Solid Lipid Nanoparticles and Nanostructured Lipid Carriers in Neurological Disorders: Diagnostic and Therapeutic Potential.",
+"authors": "Zhou X, Yin J, He Z, … Li J",
+"journal": "International journal of nanomedicine",
+"journal_iso": "Int J Nanomedicine",
+"date": "2026-11-29",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2147/ijn.s644315"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43107257/"
+}
+],
+"au": [
+"zhou|x",
+"yin|j",
+"he|z",
+"sander|j",
+"zhou|d",
+"li|j"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"brain delivery",
+"nanoparticle"
+],
+"relevance": 3,
+"why": "Neurological disorders cause serious health problems worldwide. However, the delivery of therapeutic drugs is often limited by the blood-brain barrier and other physiological barriers. Intranasal administration has emerged as a promising strategy for enabling non-invasive, targeted brain delivery and reduced systemic…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://www.dovepress.com/article/download/122720",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43106813",
+"pmid": "43106813",
+"doi": "10.1016/j.ijchp.2026.100735",
+"title": "Decreased diffusivity along the perivascular spaces mediates REM sleep reduction and gray matter atrophy in the default mode network (DMN) among patients with insomnia.",
+"authors": "Lin S, Xing L, Liang W, … Qiu Y",
+"journal": "International journal of clinical and health psychology",
+"journal_iso": "Int J Clin Health Psychol",
+"date": "2026-11-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.ijchp.2026.100735"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43106813/"
+}
+],
+"au": [
+"lin|s",
+"xing|l",
+"liang|w",
+"han|x",
+"chen|q",
+"chen|s",
+"huang|h",
+"xu|z",
+"lin|w",
+"qu|y",
+"zeng|l",
+"hou|g",
+"qiu|y"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular spaces"
+],
+"relevance": 3,
+"why": "Insomnia, characterized by significant reductions in slow-wave sleep and rapid eye movement (REM) sleep, is associated with an increased risk of dementia. However, the underlying neural mechanisms remain incompletely understood. We sought to investigate the interplay among sleep macrostructure alterations, putative…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://www.sciencedirect.com/science/article/pii/S1697260026000712/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43106747",
+"pmid": "43106747",
+"doi": "10.7150/thno.142652",
+"title": "Decoding and regulating hypoxic-ischemic brain injury: smart theranostic materials for precision neurointervention.",
+"authors": "Cui J, Zhou X, Hou Y, … Meng X",
+"journal": "Theranostics",
+"journal_iso": "Theranostics",
+"date": "2026-11-29",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.7150/thno.142652"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43106747/"
+}
+],
+"au": [
+"cui|j",
+"zhou|x",
+"hou|y",
+"yan|j",
+"hua|s",
+"wang|x",
+"ding|q",
+"meng|x"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Hypoxic-ischemic brain injury, such as ischemic stroke and neurological disorders due to hypoxia, is an important cause of death and disability worldwide. The pathophysiological processes of this condition involve oxidative stress, inflammation of the nervous system, and metabolic disturbance but are complicated by…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://doi.org/10.7150/thno.142652",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43106863",
+"pmid": "43106863",
+"doi": "10.34172/bi.33736",
+"title": "Advancements in the detection of emerging chemical contaminants using paper microfluidics enhanced by nanomaterials and artificial intelligence.",
+"authors": "Karimzadeh S, Mahmoudpour M, Mousavi MM, Karimzadeh Z",
+"journal": "BioImpacts",
+"journal_iso": "Bioimpacts",
+"date": "2026-11-29",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.34172/bi.33736"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43106863/"
+}
+],
+"au": [
+"karimzadeh|s",
+"mahmoudpour|m",
+"mousavi|m",
+"karimzadeh|z"
+],
+"topics": [
+"bbb",
+"lab-on-a-chip"
+],
+"keywords": [
+"lab-on-a-chip",
+"microfluidic"
+],
+"relevance": 3,
+"why": "Recent advancements in nanomaterials (NMs) and microfluidic technologies are crucial for improving the detection of chemical contaminants in food and environmental samples. Integrating NMs into microfluidic systems significantly enhances the sensitivity and selectivity of these detection methods, effectively meeting…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://bi.tbzmed.ac.ir/PDF/bi-16-33736.pdf",
+"pdf": true,
+"status": "diamond"
+}
+},
 {
 "id": "pmid-43104518",
 "pmid": "43104518",
@@ -309,6 +614,148 @@ window.PAPER_RADAR_DATA = {
 "source": "auto"
 },
 {
+"id": "pmid-43106495",
+"pmid": "43106495",
+"doi": "10.1002/acn3.70584",
+"title": "Blood- and MRI-Based Biomarkers for Characterizing Mixed Dementia in Clinical Cohorts.",
+"authors": "Adhikari DP, Caprihan A, Vakhtin AA, … MarkVCID Consortium",
+"journal": "Annals of clinical and translational neurology",
+"journal_iso": "Ann Clin Transl Neurol",
+"date": "2026-11-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/acn3.70584"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43106495/"
+}
+],
+"au": [
+"adhikari|d",
+"caprihan|a",
+"vakhtin|a",
+"adair|j",
+"knoefel|j",
+"erhardt|e",
+"hobson|s",
+"bhaskar|k",
+"prestopnik|j",
+"rosenberg|g",
+"consortium|m"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"vascular dementia",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Alzheimer's disease (AD) and cerebrovascular dementia (CVD) can coexist in aging, yet clinical diagnosis alone does not adequately distinguish their relative biological contributions. Herein, we combined blood-based biomarkers (BBMs) with MRI-based vascular measures to classify dementia pathology while bypassing the…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://doi.org/10.1002/acn3.70584",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43106309",
+"pmid": "43106309",
+"doi": "10.1080/14786419.2026.2765754",
+"title": "Identification of metabolites from Baekduia soli NK24 and their in silico pharmacokinetics (ADMET) evaluation.",
+"authors": "Nachimuthu N, Rangasamy K",
+"journal": "Natural product research",
+"journal_iso": "Nat Prod Res",
+"date": "2026-11-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1080/14786419.2026.2765754"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43106309/"
+}
+],
+"au": [
+"nachimuthu|n",
+"rangasamy|k"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Baekduia soli NK24, a Gram-positive soil bacterium with high G + C content, belongs to the Actinomycetota phylum. This bacterium was subjected to phylogenetic analysis and taxonomic identification through 16S ribosomal RNA gene sequencing. Secondary metabolites from Baekduia soli NK24 were extracted using ethyl…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29"
+},
+{
+"id": "pmid-43105505",
+"pmid": "43105505",
+"doi": "10.1016/j.ibneur.2026.10.016",
+"title": "Resorcimoline protects human neuroblastoma cells (SH-SY5Y) against H₂O₂-induced oxidative stress.",
+"authors": "Nagashima R, Ueno K, Mulorz J, … Miyamoto S",
+"journal": "IBRO neuroscience reports",
+"journal_iso": "IBRO Neurosci Rep",
+"date": "2026-11-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.ibneur.2026.10.016"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43105505/"
+}
+],
+"au": [
+"nagashima|r",
+"ueno|k",
+"mulorz|j",
+"kawashima|t",
+"higuchi|a",
+"tokumaru|o",
+"miyamoto|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Oxidative stress is a major contributor to neuronal dysfunction and cell death, and it is deeply involved in the onset and progression of stroke and chronic neurodegenerative diseases. Previous studies have demonstrated the neuroprotective effects of antioxidants; however, limitations related to their in vivo…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://www.ibroneuroreports.org/article/S2667-2421(26)00185-5/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
 "id": "pmid-43105114",
 "pmid": "43105114",
 "doi": "10.3389/fimmu.2026.1984033",
@@ -502,6 +949,108 @@ window.PAPER_RADAR_DATA = {
 "pdf": false,
 "status": "gold"
 }
+},
+{
+"id": "pmid-43106059",
+"pmid": "43106059",
+"doi": "10.1002/mds.70624",
+"title": "TAK-341 in Multiple System Atrophy: A Randomized, Double-Blind, Placebo-Controlled, Phase 2 Study.",
+"authors": "Loonis R, Antonini A, Asgharnejad M, … Rosenstiel PV",
+"journal": "Movement disorders",
+"journal_iso": "Mov Disord",
+"date": "2026-11-28",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/mds.70624"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43106059/"
+}
+],
+"au": [
+"loonis|r",
+"antonini|a",
+"asgharnejad|m",
+"coomaraswamy|j",
+"ehrlich|m",
+"salinas|c",
+"seth|h",
+"tapani|s",
+"vernino|s",
+"zhang|z",
+"han|s",
+"sheikh|s",
+"rosenstiel|p"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"parkinson",
+"randomized"
+],
+"relevance": 2,
+"why": "Multiple system atrophy (MSA) is a rapidly progressing and fatal α-synucleinopathy characterized by parkinsonism, ataxia, and severe autonomic dysfunction, with no available therapies to prevent or slow its progression. We evaluated efficacy, pharmacodynamics, and safety of the anti-α-synuclein antibody TAK-341 in…",
+"addedAt": "2026-11-29",
+"source": "auto",
+"oaChecked": "2026-11-29",
+"oa": {
+"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mds.70624",
+"pdf": true,
+"status": "hybrid"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.11.28.769862",
+"doi": "10.64898/2026.11.28.769862",
+"title": "Neuronal Dysfunction and Isotretinoin-Mediated Modulation in Patient-Derived iPSC Models of Smith Magenis Syndrome: Parallels with Sustained Clinical Improvement in a Patient",
+"authors": "Rosh, I., Hussein, Y., Shemen, A., … Stern, S.",
+"journal": "bioRxiv",
+"date": "2026-11-28",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"rosh|i",
+"hussein|y",
+"shemen|a",
+"nayak|r",
+"tripathi|u",
+"sadis|h",
+"cordeiro|d",
+"garin-shkolnik|t",
+"schlesinger|i",
+"stern|s"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769862v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769862v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"ipsc",
+"parkinson"
+],
+"relevance": 2,
+"why": "Smith-Magenis syndrome (SMS) is a rare neurodevelopmental disorder characterized by intellectual disability, behavioral abnormalities, autistic-like features, sleep disturbances, and distinctive physical characteristics. SMS is primarily caused by a heterozygous deletion of chromosome 17p11.2 encompassing the Retinoic…",
+"addedAt": "2026-11-29",
+"source": "auto"
 },
 {
 "id": "pmid-43104209",
