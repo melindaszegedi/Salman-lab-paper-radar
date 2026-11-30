@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-11-29",
-"lastRunAdded": 11,
-"total": 2044,
+"lastCurated": "2026-11-30",
+"lastRunAdded": 21,
+"total": 2065,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,815 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43109204",
+"pmid": "43109204",
+"doi": "10.1161/hypertensionaha.126.26771",
+"title": "Sleep Health for Possible Dementia Prevention: Epidemiological Evidence and Mechanisms.",
+"authors": "Full KM, Winer JR, Spira AP, Lucey BP",
+"journal": "Hypertension (Dallas, Tex.",
+"journal_iso": "Hypertension",
+"date": "2026-11-30",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1161/hypertensionaha.126.26771"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43109204/"
+}
+],
+"au": [
+"full|k",
+"winer|j",
+"spira|a",
+"lucey|b"
+],
+"topics": [
+"csvd",
+"adtx",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic",
+"randomized",
+"small vessel disease"
+],
+"relevance": 5,
+"why": "Dementia affects >55 million adults worldwide. Effective prevention strategies remain limited, partly due to complex pathophysiology and a decades-long prodromal period. Sleep health has emerged as a potential target for dementia prevention, supported by accumulating epidemiological, biomarker, and experimental…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43109615",
+"pmid": "43109615",
+"doi": "10.1021/acsami.6c18126",
+"title": "Human Preclinical Blood-Brain Barrier Model Reveals Surface Chemistry-Dependent Permeability of Glucose-Derived Carbon Quantum Dots with Antiamyloid Activity.",
+"authors": "Khalil A, Barras A, Cochard M, … Szunerits S",
+"journal": "ACS applied materials & interfaces",
+"journal_iso": "ACS Appl Mater Interfaces",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1021/acsami.6c18126"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43109615/"
+}
+],
+"au": [
+"khalil|a",
+"barras|a",
+"cochard|m",
+"plaisance|v",
+"dehouck|m",
+"abderrahmani|a",
+"szunerits|s"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"antiamyloid",
+"blood-brain barrier",
+"nanoparticle",
+"permeability"
+],
+"relevance": 4,
+"why": "Glucose-derived carbon quantum dots (CQDs) have emerged as promising nanoplatforms for blood-brain barrier (BBB) delivery while also exhibiting intrinsic antiamyloid activity independent of drug loading. Yet, it remains unclear how nanoparticle surface charge and chemistry dictate blood-to-brain transport, amyloid-β42…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43111406",
+"pmid": "43111406",
+"doi": "10.1002/adhm.72048",
+"title": "Human Alveolar-Blood-Brain Barrier Microfluidic Chip Reveals Influenza Virus-Promoted PM2.5 Translocation and Neuroinflammation.",
+"authors": "Huang Y, Yang Y, Zhang S, … Hao R",
+"journal": "Advanced healthcare materials",
+"journal_iso": "Adv Healthc Mater",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/adhm.72048"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43111406/"
+}
+],
+"au": [
+"huang|y",
+"yang|y",
+"zhang|s",
+"chen|k",
+"zhao|j",
+"qiu|y",
+"liu|w",
+"fang|y",
+"wang|z",
+"li|z",
+"zhao|r",
+"hao|r"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"microfluidic"
+],
+"relevance": 3,
+"why": "Influenza virus infection and PM2.5 pollution frequently converge, yet human-relevant models resolving how prior viral infection influences particulate transport across barriers and relevant injury mechanisms remain limited. Here, we engineer a dynamically perfused, sequentially coupled human alveolar-blood-brain…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43111154",
+"pmid": "43111154",
+"doi": "10.1016/j.archger.2026.106499",
+"title": "MRI biomarkers for delirium in hospitalized older adults: A systematic review and meta-analysis.",
+"authors": "Jiang T, Zhao Y, Shu X, … Yue J",
+"journal": "Archives of gerontology and geriatrics",
+"journal_iso": "Arch Gerontol Geriatr",
+"date": "2026-11-30",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.archger.2026.106499"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43111154/"
+}
+],
+"au": [
+"jiang|t",
+"zhao|y",
+"shu|x",
+"tu|x",
+"xu|p",
+"yu|p",
+"yue|j"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"lacunar",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "Research on neuroimaging biomarkers for delirium is accumulating. We aimed to synthesize evidence regarding the association between these biomarkers and delirium. Embase, MEDLINE, Cochrane Central Register of Controlled Trials, Science Citation Index Expanded (SCIE), and Scopus were searched from inception to 4…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43111151",
+"pmid": "43111151",
+"doi": "10.1016/j.pscychresns.2026.112397",
+"title": "Diffusion tensor image analysis along the perivascular space in late-onset bipolar disorder and its association with inflammatory and neurotrophic biomarkers.",
+"authors": "Zafari R, Taherkhani T, Kamroo A, … Aarabi MH",
+"journal": "Psychiatry research. Neuroimaging",
+"journal_iso": "Psychiatry Res Neuroimaging",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.pscychresns.2026.112397"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43111151/"
+}
+],
+"au": [
+"zafari|r",
+"taherkhani|t",
+"kamroo|a",
+"heidari-foroozan|m",
+"cattarinussi|g",
+"aarabi|m"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "Glymphatic system impairment can accelerate neuroinflammation. This study explores an indirect proxy of glymphatic function in late-onset bipolar disorder (BD) and its association with inflammatory and neurotrophic biomarkers. In this cross-sectional study, we compared 18 individuals with late-onset BD and 19 healthy…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30",
+"oa": {
+"url": "https://www.sciencedirect.com/science/article/pii/S0925492726002623/pdf",
+"pdf": true,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43111010",
+"pmid": "43111010",
+"doi": "10.1016/j.neurot.2026.e01125",
+"title": "Adeno-associated virus vector-based gene therapy to modulate CNS microenvironments and reduce disease severity in an animal model of multiple sclerosis.",
+"authors": "Chan C, Gaddie CD, Nabakowski ZC, Keeler GD",
+"journal": "Neurotherapeutics",
+"journal_iso": "Neurotherapeutics",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.neurot.2026.e01125"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43111010/"
+}
+],
+"au": [
+"chan|c",
+"gaddie|c",
+"nabakowski|z",
+"keeler|g"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"gene therapy",
+"permeability"
+],
+"relevance": 3,
+"why": "In multiple sclerosis (MS), disease progression is driven primarily by local microenvironments in the central nervous system (CNS). Unfortunately, therapies specifically targeted at modulating lesion microenvironments within the CNS of patients suffering from MS have remained elusive. This study investigated whether…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30",
+"oa": {
+"url": "https://doi.org/10.1016/j.neurot.2026.e01125",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43110930",
+"pmid": "43110930",
+"doi": "10.1016/j.jpsychires.2026.11.047",
+"title": "Glymphatic dysfunction in Alzheimer's disease: mechanisms and emerging insights.",
+"authors": "Cai W, Zheng H, Xia Q, … Jiang J",
+"journal": "Journal of psychiatric research",
+"journal_iso": "J Psychiatr Res",
+"date": "2026-11-30",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jpsychires.2026.11.047"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43110930/"
+}
+],
+"au": [
+"cai|w",
+"zheng|h",
+"xia|q",
+"liu|y",
+"lu|x",
+"huang|z",
+"li|h",
+"jiang|g",
+"yu|l",
+"guan|y",
+"jiang|j"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic"
+],
+"relevance": 3,
+"why": "",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43110752",
+"pmid": "43110752",
+"doi": "10.1016/j.phymed.2026.158947",
+"title": "Phytochemical characterization and multi-target evaluation of Vaccaria hispanica seed extract against Alzheimer's disease-related targets: In Vitro, In Vivo, and In Silico studies.",
+"authors": "Döndaş NY, Demiray GA, Poyraz S, … Sansano JM",
+"journal": "Phytomedicine",
+"journal_iso": "Phytomedicine",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.phymed.2026.158947"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43110752/"
+}
+],
+"au": [
+"dondas|n",
+"demiray|g",
+"poyraz|s",
+"dondas|h",
+"saglam|a",
+"arslan|b",
+"kochan|s",
+"tamer|m",
+"demir|y",
+"belveren|s",
+"ari|e",
+"ozel|m",
+"cakir|o",
+"yilmaz|m",
+"sirvent|a",
+"sansano|j"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Alzheimer's disease (AD) is a multifactorial neurodegenerative disorder involving oxidative stress, neuroinflammation, and cholinergic dysfunction. Natural products containing diverse bioactive phytochemicals have attracted considerable interest as multi-target therapeutic candidates. This study investigated the…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30",
+"oa": {
+"url": "https://doi.org/10.1016/j.phymed.2026.158947",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43110719",
+"pmid": "43110719",
+"doi": "10.1016/j.nicl.2026.104094",
+"title": "Spatial characterisation of white matter tract microstructural integrity in the sub-acute phase after mild-to-moderate ischaemic stroke.",
+"authors": "Mucida Alvim D, Muñoz Maniega S, Valdés Hernández MDC, … Wardlaw JM",
+"journal": "NeuroImage. Clinical",
+"journal_iso": "Neuroimage Clin",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.nicl.2026.104094"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43110719/"
+}
+],
+"au": [
+"mucida alvim|d",
+"munoz maniega|s",
+"valdes hernandez|m",
+"bastin|m",
+"clancy|u",
+"arteaga-reyes|c",
+"wiseman|s",
+"jochems|a",
+"jaime garcia|d",
+"hamilton|o",
+"backhouse|e",
+"cheng|y",
+"thrippleton|m",
+"stringer|m",
+"chappell|f",
+"doubal|f",
+"wardlaw|j"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "White matter hyperintensities (WMH), a hallmark feature of cerebral small vessel disease, are highly prevalent in ischaemic stroke. Although total WMH volume is associated with cognitive and functional decline, it remains unclear how WMH location affects integrity of adjacent white matter tracts. We investigate…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30",
+"oa": {
+"url": "https://www.sciencedirect.com/science/article/pii/S2213158226001543/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43110506",
+"pmid": "43110506",
+"doi": "10.1016/j.bbrc.2026.154944",
+"title": "Chlorogenic acid carbon quantum dots attenuate macrophage-associated inflammation and protect the neurovascular unit in cerebral ischemia-reperfusion injury.",
+"authors": "Yu Y, Feng J, Jiang J, … Wang Y",
+"journal": "Biochemical and biophysical research communications",
+"journal_iso": "Biochem Biophys Res Commun",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.bbrc.2026.154944"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43110506/"
+}
+],
+"au": [
+"yu|y",
+"feng|j",
+"jiang|j",
+"jia|g",
+"ou|y",
+"hu|f",
+"cui|y",
+"wang|q",
+"tang|x",
+"li|y",
+"wang|y"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit"
+],
+"relevance": 3,
+"why": "Following ischemia-reperfusion (I/R) brain injury, macrophages play a central role in amplifying oxidative stress and inflammation, thereby contributing to secondary brain injury. Chlorogenic acid (CGA) is a natural antioxidant; however, its therapeutic potential is limited by poor bioavailability. Carbon quantum dots…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43110105",
+"pmid": "43110105",
+"doi": "10.1016/j.tox.2026.154644",
+"title": "Cadmium exposure disrupts bioenergetics of differentiated SH-SY5Y neuronal cells by inducing mitochondrial dysfunction.",
+"authors": "Bovio F, Simeoni A, Urani C, … Fusi P",
+"journal": "Toxicology",
+"journal_iso": "Toxicology",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tox.2026.154644"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43110105/"
+}
+],
+"au": [
+"bovio|f",
+"simeoni|a",
+"urani|c",
+"forcella|m",
+"fusi|p"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Cadmium is a non-essential environmental pollutant, massively released by anthropogenic activities, which accumulates inside the human body with a biological half-life of about 30 years. Chronic exposure to sublethal cadmium concentrations is therefore very common and has been shown to promote carcinogenesis; however,…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43110482",
+"pmid": "43110482",
+"doi": "10.1016/j.bioadv.2026.215320",
+"title": "SERS-based microfluidic devices for biomarker detection: From substrate engineering to point-of-care translation.",
+"authors": "Naqvi TK, Singh N",
+"journal": "Biomaterials advances",
+"journal_iso": "Biomater Adv",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.bioadv.2026.215320"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43110482/"
+}
+],
+"au": [
+"naqvi|t",
+"singh|n"
+],
+"topics": [
+"bbb",
+"lab-on-a-chip"
+],
+"keywords": [
+"lab-on-a-chip",
+"microfluidic"
+],
+"relevance": 3,
+"why": "Surface-enhanced Raman spectroscopy (SERS)-integrated microfluidic platforms are emerging as powerful biomaterial-enabled biosensing systems for sensitive, low volume and potentially point-of-care biomarker detection. By coupling plasmonic substrate engineering with lab-on-a-chip sample handling, these platforms can…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43109511",
+"pmid": "43109511",
+"doi": "10.1039/d6lc00983b",
+"title": "Enabling repeated use of digital microfluidic chips through surface regeneration.",
+"authors": "Ozden M, den Toonder JMJ, Gumuscu B",
+"journal": "Lab on a chip",
+"journal_iso": "Lab Chip",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1039/d6lc00983b"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43109511/"
+}
+],
+"au": [
+"ozden|m",
+"den toonder|j",
+"gumuscu|b"
+],
+"topics": [
+"bbb",
+"lab-on-a-chip"
+],
+"keywords": [
+"lab-on-a-chip",
+"microfluidic"
+],
+"relevance": 3,
+"why": "Digital microfluidic (DMF) platforms enable programmable handling of micro- to nanoliter-sized droplets for diagnostic assays and cell-based analysis as lab-on-a-chip, but broader use remains limited by device lifetime, reliability, and sustainability. Dielectric breakdown, hydrophobic-layer damage, and biofouling…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30",
+"oa": {
+"url": "https://pubs.rsc.org/lc/article-pdf/doi/10.1039/D6LC00983B/15110067/d6lc00983b.pdf",
+"pdf": true,
+"status": "hybrid"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.11.29.769913",
+"doi": "10.64898/2026.11.29.769913",
+"title": "Astrocyte-microglia BAFF signaling mediates anxiety in AQP4 autoimmunity",
+"authors": "Qi, F., Lennon, V. A., Guo, Y., … Wu, L.-J.",
+"journal": "bioRxiv",
+"date": "2026-11-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"qi|f",
+"lennon|v",
+"guo|y",
+"liu|c",
+"zheng|j",
+"wang|l",
+"liang|y",
+"zhao|s",
+"chen|x",
+"bartley|w",
+"johnson|a",
+"lucchinetti|c",
+"wu|l"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769913v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769913v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"aqp4",
+"blood-brain barrier"
+],
+"relevance": 3,
+"why": "Neuromyelitis optica (NMO) is a severe inflammatory autoimmune neurological disease in which astrocytes are targeted by a pathogenic IgG autoantibody binding to its antigen, the aquaporin-4 (AQP4) water channel. Neuropsychiatric symptoms are a recognized component of the disease, but underlying pathophysiological…",
+"addedAt": "2026-11-30",
+"source": "auto"
+},
+{
+"id": "pmid-43109201",
+"pmid": "43109201",
+"doi": "10.1161/circresaha.126.329491",
+"title": "Jak2VFClonal Hematopoiesis Worsens Ischemic Stroke Via NETs and Inflammasomes.",
+"authors": "Wang R, Zhang M, Liu W, … Tall AR",
+"journal": "Circulation research",
+"journal_iso": "Circ Res",
+"date": "2026-11-30",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1161/circresaha.126.329491"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43109201/"
+}
+],
+"au": [
+"wang|r",
+"zhang|m",
+"liu|w",
+"chen|m",
+"geissler|r",
+"dou|h",
+"hardaway|b",
+"tavallaie|m",
+"wang|n",
+"yu|z",
+"tall|a"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "JAK2V617F (JAK2VF) clonal hematopoiesis (CH) is strongly associated with ischemic stroke, but its causal relationship and the underlying mechanisms remain unclear. We aimed to determine whether and how murine JAK2VF CH exacerbates ischemic stroke, the influence of cholesterol, clonal burden, and sex, and concordance…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43108412",
+"pmid": "43108412",
+"doi": "10.1177/0271678x261513906",
+"title": "EXPRESS: The Role of Gut Microbiota and Epigenetics in Post-Stroke Delirium: From Mechanisms to Target Identification.",
+"authors": "Tian Y, Chen YL, Jin YJ, … Li J",
+"journal": "Journal of cerebral blood flow and metabolism",
+"journal_iso": "J Cereb Blood Flow Metab",
+"date": "2026-11-30",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/0271678x261513906"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43108412/"
+}
+],
+"au": [
+"tian|y",
+"chen|y",
+"jin|y",
+"wu|x",
+"li|x",
+"du|w",
+"li|w",
+"li|j"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Post-stroke delirium (PSD) is a common and prognostically important complication of stroke, yet its pathogenesis is multifactorial and incompletely understood, and targeted therapies remain scarce. Epigenetic modifications, including DNA methylation and histone modification, are modulated by the gut microbiota and its…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "biorxiv-10.64898_2026.11.27.769633",
+"doi": "10.64898/2026.11.27.769633",
+"title": "Layer-specific transcriptomic changes across astrocyte subtypes in the aging human prefrontal cortex",
+"authors": "Chen, C.-K., Doan, C. P., Sohail, N., … Mavrikaki, M.",
+"journal": "bioRxiv",
+"date": "2026-11-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"chen|c",
+"doan|c",
+"sohail|n",
+"banahan|j",
+"valenzuela-arzeta|i",
+"girardet|c",
+"sui|s",
+"rai|a",
+"mavrikaki|m"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769633v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769633v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "During aging, brain cell types including astrocytes undergo transcriptional changes associated with functional decline. As the most abundant glial cells in the brain, astrocytes form functional and metabolic connections with endothelial cells to maintain blood-brain barrier, provide metabolic and trophic support to…",
+"addedAt": "2026-11-30",
+"source": "auto"
+},
 {
 "id": "pmid-43106894",
 "pmid": "43106894",
@@ -65,6 +874,55 @@ window.PAPER_RADAR_DATA = {
 "pdf": false,
 "status": "gold"
 }
+},
+{
+"id": "pmid-43108327",
+"pmid": "43108327",
+"doi": "10.1007/s11357-026-02636-7",
+"title": "Glymphatic dysfunction contribute to disturbance of Aβ clearance in APOE4-targeted replacement mice.",
+"authors": "Lei J, Yuan Y, Peng W, … Gao L",
+"journal": "GeroScience",
+"journal_iso": "Geroscience",
+"date": "2026-11-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s11357-026-02636-7"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43108327/"
+}
+],
+"au": [
+"lei|j",
+"yuan|y",
+"peng|w",
+"zhao|y",
+"li|y",
+"wang|j",
+"qu|q",
+"gao|l"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"aquaporin-4",
+"astrocytic endfeet",
+"glymphatic"
+],
+"relevance": 5,
+"why": "Alzheimer's disease (AD) is the most common cause of dementia in elderly people, and apolipoprotein E ε4 (APOE4) is widely recognized as one of the most significant genetic risk factors for this disorder. Nevertheless, the precise mechanisms through which APOE4 contributes to AD pathogenesis remain incompletely…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
 },
 {
 "id": "pmid-43107105",
@@ -320,6 +1178,133 @@ window.PAPER_RADAR_DATA = {
 "pdf": true,
 "status": "diamond"
 }
+},
+{
+"id": "pmid-43107611",
+"pmid": "43107611",
+"doi": "10.1007/s11030-026-11798-7",
+"title": "BBB permeability prediction models: characteristic substructure analysis, orthogonal molecular dynamics validation, and rational lead optimization.",
+"authors": "Ren JX, Mao J, Li YL, … Zhang H",
+"journal": "Molecular diversity",
+"journal_iso": "Mol Divers",
+"date": "2026-11-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s11030-026-11798-7"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43107611/"
+}
+],
+"au": [
+"ren|j",
+"mao|j",
+"li|y",
+"cheng|z",
+"zhang|q",
+"zhang|h"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"bbb",
+"permeability"
+],
+"relevance": 3,
+"why": "Although numerous computational models have been developed to predict blood-brain barrier (BBB) permeability of small molecules, the influences of specific molecular substructures on BBB penetration remain insufficiently understood, and substructure-guided lead optimization informed by such models is rarely reported.…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "pmid-43107557",
+"pmid": "43107557",
+"doi": "10.1007/s11030-026-11753-6",
+"title": "Quinoline-based scaffolds as emerging therapeutic candidates for neurodegenerative disorders: medicinal chemistry perspectives and structural activity relationships.",
+"authors": "Veerabhadrappa PB, Shankar NS, Chandramouli MM, … Komalkumar C",
+"journal": "Molecular diversity",
+"journal_iso": "Mol Divers",
+"date": "2026-11-29",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s11030-026-11753-6"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43107557/"
+}
+],
+"au": [
+"veerabhadrappa|p",
+"shankar|n",
+"chandramouli|m",
+"subramanya|s",
+"komalkumar|c"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Quinoline and quinolinone frameworks recur in ligands designed to modulate cholinesterases, monoamine oxidases, amyloid-β aggregation, redox-active metal homeostasis, inflammatory pathways and mitochondrial dysfunction. Their aromatic surface, ring nitrogen, accessible substitution vectors and, in 8-hydroxyquinolines,…",
+"addedAt": "2026-11-30",
+"source": "auto",
+"oaChecked": "2026-11-30"
+},
+{
+"id": "medrxiv-10.64898_2026.11.26.26369099",
+"doi": "10.64898/2026.11.26.26369099",
+"title": "Personalized qEEG-guided tDCS/tRNS in children with autism spectrum disorder: an exploratory randomized sham-controlled trial (NCT02004236)",
+"authors": "Aguilar Domingo, M., Mellado Balanzar, C., Alfaro Madrid, H., Perez Navarro, J.",
+"journal": "medRxiv",
+"date": "2026-11-29",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "psychiatry and clinical psychology",
+"version": "1",
+"au": [
+"aguilar domingo|m",
+"mellado balanzar|c",
+"alfaro madrid|h",
+"perez navarro|j"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369099v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369099v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"frontotemporal",
+"randomized"
+],
+"relevance": 2,
+"why": "Introduction: Autism Spectrum Disorder (ASD) presents marked neurobiological and clinical heterogeneity that limits the efficacy of standardized interventions. Non-invasive transcranial electrical neuromodulation (tDCS/tRNS) guided by quantitative electroencephalography (qEEG) and event-related potentials (ERPs) may…",
+"addedAt": "2026-11-30",
+"source": "auto"
 },
 {
 "id": "pmid-43104518",
