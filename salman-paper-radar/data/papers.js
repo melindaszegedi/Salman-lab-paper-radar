@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-03",
-"lastRunAdded": 39,
-"total": 2135,
+"lastCurated": "2026-12-04",
+"lastRunAdded": 22,
+"total": 2157,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,941 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43131837",
+"pmid": "43131837",
+"doi": "10.1016/j.jneuroim.2026.579142",
+"title": "The glymphatic-meningeal lymphatic axis: A new frontier in brain immune surveillance and disease.",
+"authors": "Maraqah J",
+"journal": "Journal of neuroimmunology",
+"journal_iso": "J Neuroimmunol",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jneuroim.2026.579142"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43131837/"
+}
+],
+"au": [
+"maraqah|j"
+],
+"topics": [
+"csvd",
+"adtx",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aqp4",
+"glymphatic",
+"meningeal lymphatic",
+"parkinson",
+"small vessel disease"
+],
+"relevance": 5,
+"why": "The glymphatic-meningeal lymphatic axis is an integrated brain fluid-clearance and neuroimmune pathway that links metabolic waste removal with peripheral immune surveillance. Its dysfunction may become increasingly important with aging, when impaired glymphatic transport, loss of perivascular AQP4 polarization,…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43130918",
+"pmid": "43130918",
+"doi": "10.1007/s11064-026-04971-9",
+"title": "Angiotensin Signaling in Astrocytes: Mechanisms, Disease Relevance, and Therapeutic Potential.",
+"authors": "Márquez Cadena MP, Corbalán GE, Rossi A, Ramos AJ",
+"journal": "Neurochemical research",
+"journal_iso": "Neurochem Res",
+"date": "2026-12-03",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s11064-026-04971-9"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43130918/"
+}
+],
+"au": [
+"marquez cadena|m",
+"corbalan|g",
+"rossi|a",
+"ramos|a"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aqp4",
+"bbb",
+"glymphatic"
+],
+"relevance": 5,
+"why": "The renin-angiotensin system (RAS), classically known for its peripheral roles in cardiovascular regulation, also operates within the central nervous system as a locally regulated and multicellular signaling network. Astrocytes are important participants in this network because they contribute to angiotensinogen…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43129880",
+"pmid": "43129880",
+"doi": "10.1177/13872877261513160",
+"title": "Predictors of amyloid-related imaging abnormalities in a real-world cohort treated with anti-amyloid therapy.",
+"authors": "Loulida H, Keegan AP, Adams RJ, … Spampinato MV",
+"journal": "Journal of Alzheimer's disease",
+"journal_iso": "J Alzheimers Dis",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/13872877261513160"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43129880/"
+}
+],
+"au": [
+"loulida|h",
+"keegan|a",
+"adams|r",
+"sanders|k",
+"milano|n",
+"spampinato|m"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"amyloid-related imaging abnormalit",
+"apoe ε4",
+"lecanemab",
+"microbleed"
+],
+"relevance": 5,
+"why": "BackgroundAmyloid-related imaging abnormalities (ARIA) are the chief adverse event associated with anti-amyloid monoclonal antibodies for Alzheimer's disease (AD).ObjectiveTo identify clinical, genetic, and imaging predictors of ARIA in routine practice.MethodsWe retrospectively studied consecutive AD patients who…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43129086",
+"pmid": "43129086",
+"doi": "10.1016/j.eclinm.2026.104328",
+"title": "Infection and inflammation as risk factors for post-stroke cognitive impairment and dementia: a systematic review and meta-analysis.",
+"authors": "Milosevich ET, Field TS, Pendlebury ST",
+"journal": "EClinicalMedicine",
+"journal_iso": "EClinicalMedicine",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.eclinm.2026.104328"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43129086/"
+}
+],
+"au": [
+"milosevich|e",
+"field|t",
+"pendlebury|s"
+],
+"topics": [
+"csvd",
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability",
+"randomised",
+"small vessel disease"
+],
+"relevance": 5,
+"why": "In non-stroke populations, infection and inflammation increase dementia risk, predominantly of vascular subtype, but their individual contribution to post-stroke cognitive impairment and dementia (PSCID) remains unclear. One-third of stroke survivors develop infection, and the stroke lesion also impacts…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04",
+"oa": {
+"url": "https://doi.org/10.1016/j.eclinm.2026.104328",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43127839",
+"pmid": "43127839",
+"doi": "10.1002/jcph.70297",
+"title": "Assessment of Donanemab Modified Titration for Alzheimer's Disease in Japanese Patients Using Pharmacokinetic/Pharmacodynamic Modeling and Simulation.",
+"authors": "Uenaka K, Sato S, Hatakeyama N, … Sims JR",
+"journal": "Journal of clinical pharmacology",
+"journal_iso": "J Clin Pharmacol",
+"date": "2026-12-03",
+"type": "journal",
+"kind": "Clinical trial",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/jcph.70297"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43127839/"
+}
+],
+"au": [
+"uenaka|k",
+"sato|s",
+"hatakeyama|n",
+"gueorguieva|i",
+"chow|k",
+"katagiri|h",
+"sims|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"amyloid-related imaging abnormalit",
+"donanemab",
+"phase 3"
+],
+"relevance": 5,
+"why": "Donanemab is an immunoglobulin G1 monoclonal antibody approved for early symptomatic Alzheimer's disease. The Phase 3 TRAILBLAZER-ALZ 6 trial (NCT05738486) demonstrated that a modified dosing regimen reduced the incidence and severity of amyloid-related imaging abnormalities with edema/effusions (ARIA-E) while…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43132736",
+"pmid": "43132736",
+"doi": "10.1002/alz.72034",
+"title": "Research priorities for the neuromodulatory subcortical systems (NSS) at the intersection of sleep-wake regulation and early Alzheimer's disease pathophysiology.",
+"authors": "Ludwig M, André C, Augustinack JC, … Jacobs HIL",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz.72034"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43132736/"
+}
+],
+"au": [
+"ludwig|m",
+"andre|c",
+"augustinack|j",
+"baillet|m",
+"blessing|e",
+"blujus|j",
+"bueicheku|e",
+"dahl|m",
+"d'agostini|m",
+"engels-dominguez|n",
+"falgas|n",
+"franca|g",
+"koops|e",
+"lawn|t",
+"lenzoni|s",
+"lisgaras|c",
+"luthi|a",
+"milanese|p",
+"morin|t",
+"patsyuk|y",
+"prokopiou|p",
+"rakymzhan|a",
+"riley|e",
+"riphagen|j",
+"rothwell|e",
+"satpati|a",
+"sciolino|n",
+"son|g",
+"uriarte huarte|o",
+"van egroo|m",
+"vazey|e",
+"wainstein|g",
+"yi|y",
+"zhunussova|a",
+"nedergaard|m",
+"grinberg|l",
+"jacobs|h"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic"
+],
+"relevance": 3,
+"why": "Recent years have seen major advances in our understanding of the neuromodulatory subcortical systems (NSS) in Alzheimer's disease (AD). The NSS comprises small interconnected nuclei that release critical neurotransmitters throughout the brain, including acetylcholine, norepinephrine, dopamine, and serotonin, and…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43132535",
+"pmid": "43132535",
+"doi": "10.21873/anticanres.18494",
+"title": "Exploratory In Vitro Evaluation of the Antitumor Effects of N-Desmethylazelastine in Glioblastoma Cells.",
+"authors": "Uemichi Y, Kawabata Y, Mabuchi M, … Shimizu T",
+"journal": "Anticancer research",
+"journal_iso": "Anticancer Res",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.21873/anticanres.18494"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43132535/"
+}
+],
+"au": [
+"uemichi|y",
+"kawabata|y",
+"mabuchi|m",
+"nagano|s",
+"nakao|s",
+"shimizu|t"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Drug repositioning is a promising strategy for the development of new therapies for glioblastoma (GBM). We previously reported that azelastine hydrochloride (AZL), an antihistamine with blood-brain barrier permeability, suppresses GBM cell growth. Its major metabolite, N-desmethylazelastine (DM-AZL), has recently…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43132261",
+"pmid": "43132261",
+"doi": "10.1016/j.brainres.2026.150677",
+"title": "Transcriptomic analysis of the effects of amyloid precursor protein deficiency in human brain microvascular endothelial cells.",
+"authors": "He T, Sherman W, O'Brien DR, … Katusic ZS",
+"journal": "Brain research",
+"journal_iso": "Brain Res",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.brainres.2026.150677"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43132261/"
+}
+],
+"au": [
+"he|t",
+"sherman|w",
+"o'brien|d",
+"d'uscio|l",
+"katusic|z"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"brain microvascular endothelial"
+],
+"relevance": 3,
+"why": "The strong evolutionary conservation of amyloid precursor protein (APP) supports the concept that APP serves important neurovascular protective functions. Although cerebrovascular endothelial cells express high levels of APP, endothelial functions of APP remain incompletely understood. To identify previously…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43131455",
+"pmid": "43131455",
+"doi": "10.1212/wnl.0000000000218866",
+"title": "Association of Multimarker Cerebral Small Vessel Disease Score With Antiseizure Medication Resistance in Patients With Late-Onset Epilepsy.",
+"authors": "Zhong R, Zhong B, Zhang K",
+"journal": "Neurology",
+"journal_iso": "Neurology",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1212/wnl.0000000000218866"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43131455/"
+}
+],
+"au": [
+"zhong|r",
+"zhong|b",
+"zhang|k"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "A greater burden of cerebral small vessel disease (CSVD) in early life is associated with an increased risk of late-onset epilepsy (LOE). However, whether the global CSVD burden is associated with epilepsy prognosis remains unknown. We aimed to relate the global CSVD burden, as well as individual CSVD markers on MRI,…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43131133",
+"pmid": "43131133",
+"doi": "10.1093/jpp/rgag162",
+"title": "Breaking new ground: nanocarrier-based strategies for neurodegenerative and neuroinflammatory disorders.",
+"authors": "Mehta D, Kumar D, Dhiman S, … Kumar M",
+"journal": "The Journal of pharmacy and pharmacology",
+"journal_iso": "J Pharm Pharmacol",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1093/jpp/rgag162"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43131133/"
+}
+],
+"au": [
+"mehta|d",
+"kumar|d",
+"dhiman|s",
+"singh|t",
+"kumar|m"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "Neurological disorders represent a major global health burden and include progressive conditions such as Alzheimer's disease, Parkinson's disease, Huntington's disease, and multiple sclerosis. Their treatment remains challenging because the blood-brain barrier (BBB) and blood-cerebrospinal fluid barrier restrict the…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43130665",
+"pmid": "43130665",
+"doi": "10.1007/s11064-026-04972-8",
+"title": "6-Gingerol Protects Against MPTP-Induced Dopaminergic Neurotoxicity in Mice via Suppressing the ALOX5/xCT/GPX4 Ferroptosis Signaling Pathway.",
+"authors": "Huang B, Chen J, Zhang L, … Lin Z",
+"journal": "Neurochemical research",
+"journal_iso": "Neurochem Res",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s11064-026-04972-8"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43130665/"
+}
+],
+"au": [
+"huang|b",
+"chen|j",
+"zhang|l",
+"fang|s",
+"yang|w",
+"dong|q",
+"zhang|t",
+"lin|c",
+"zhang|y",
+"wu|j",
+"wen|z",
+"lin|p",
+"yi|z",
+"lin|z"
+],
+"topics": [
+"delivery"
+],
+"keywords": [
+"parkinson",
+"transferrin receptor"
+],
+"relevance": 3,
+"why": "6-Gingerol, a major phenolic constituent of Zingiber officinale, is a natural small-molecule compound with established pharmacological activity. Parkinson's disease (PD) is a progressive neurodegenerative disorder lacking disease-modifying therapies. Ferroptosis, an iron-dependent lipid peroxidation-driven cell death…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43128811",
+"pmid": "43128811",
+"doi": "10.3389/fnhum.2026.2002065",
+"title": "Application value of CSVD burden combined with virtual reality eye-tracking-based cognitive assessment in identifying mild cognitive impairment in patients with cerebral small vessel disease.",
+"authors": "Li A, Wu Q, Yu H",
+"journal": "Frontiers in human neuroscience",
+"journal_iso": "Front Hum Neurosci",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnhum.2026.2002065"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43128811/"
+}
+],
+"au": [
+"li|a",
+"wu|q",
+"yu|h"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"csvd",
+"vascular cognitive impairment"
+],
+"relevance": 3,
+"why": "Cerebral small vessel disease (CSVD) is the primary cause of vascular cognitive impairment (VCI). It is characterized by mild cognitive impairment (MCI) in the early stages, but MCI is difficult to detect. The CSVD burden is an imaging marker; however, the diagnostic sensitivity and specificity for CSVD-MCI are not…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04",
+"oa": {
+"url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.2002065/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43128436",
+"pmid": "43128436",
+"doi": "10.3389/fneur.2026.1983804",
+"title": "Association of depression and apathy with imaging biomarkers and cognitive function in patients with hypertension-associated cerebral small vessel disease.",
+"authors": "Zhang Y, Cao J, Shen M, … Liu C",
+"journal": "Frontiers in neurology",
+"journal_iso": "Front Neurol",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fneur.2026.1983804"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43128436/"
+}
+],
+"au": [
+"zhang|y",
+"cao|j",
+"shen|m",
+"yao|h",
+"zhang|x",
+"nan|y",
+"zheng|h",
+"wang|t",
+"liu|c"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"lacune",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "To examine the associations of depression and apathy with individual imaging biomarkers and total cerebral small vessel disease (CSVD) burden in patients with hypertension-associated CSVD (HT-CSVD), and their relationships with cognitive performance after accounting for anxiety. This prospective cross-sectional study…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1983804/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43128070",
+"pmid": "43128070",
+"doi": "10.1042/bsr20250033",
+"title": "The role of microRNA regulators of the immune system in the pathogenesis and outcome of stroke.",
+"authors": "Doroshenko O, Winek K",
+"journal": "Bioscience reports",
+"journal_iso": "Biosci Rep",
+"date": "2026-12-03",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1042/bsr20250033"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43128070/"
+}
+],
+"au": [
+"doroshenko|o",
+"winek|k"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Ischemic stroke is a leading cause of disability and mortality globally, with very limited therapeutic options. The immune system is one of the most critical players in stroke prognosis, and non-coding RNAs (ncRNAs), especially microRNAs (miRNAs), have been identified as powerful molecular fine-tuners of immune…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "pmid-43127832",
+"pmid": "43127832",
+"doi": "10.1002/ddr.70421",
+"title": "Dexmedetomidine Protects Blood Brain Barrier Integrity by Inhibiting the ROCK/NF-κB Signaling Pathway to Ameliorate Sleep Deprivation Induced Anxiety-Like Behaviors.",
+"authors": "Li J, Jeevanandam J, Kang T",
+"journal": "Drug development research",
+"journal_iso": "Drug Dev Res",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/ddr.70421"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43127832/"
+}
+],
+"au": [
+"li|j",
+"jeevanandam|j",
+"kang|t"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood brain barrier",
+"permeability",
+"tight junction"
+],
+"relevance": 3,
+"why": "Sleep deprivation is closely related to anxiety disorders, but its underlying mechanism is still unclear. This study explored whether dexmedetomidine could improve sleep deprivation induced anxiety-like behavior by inhibiting the ROCK/NF-κB signaling pathway, protecting the integrity of the blood-brain barrier and…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "biorxiv-10.64898_2026.12.02.770863",
+"doi": "10.64898/2026.12.02.770863",
+"title": "Human Tissue-Informed Physiologically Based Pharmacokinetic Models of Aztreonam and Avibactam: Development and Evaluation Against Systemic and Tissue Data",
+"authors": "Han, L., Liu, Y., Klem, J. F., … Tsuji, B. T.",
+"journal": "bioRxiv",
+"date": "2026-12-03",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "pharmacology and toxicology",
+"version": "1",
+"au": [
+"han|l",
+"liu|y",
+"klem|j",
+"kapoor|s",
+"tangchittsumran|j",
+"zhu|r",
+"dinardo|s",
+"tsuji|b"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770863v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770863v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Background/Objectives: Aztreonam-avibactam (ATM-AVI) is used to treat infections caused by metallo-beta-lactamase-producing Gram-negative bacteria, but human data on its exposure at the site of infection are sparse, and no whole-body physiologically based pharmacokinetic (PBPK) model of the combination has been…",
+"addedAt": "2026-12-04",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.01.26369402",
+"doi": "10.64898/2026.12.01.26369402",
+"title": "Trends and Variations in Prescribing FDA-approved Medications for Alzheimer's Disease: A Multi-Source Cohort Study from 2015-2025",
+"authors": "Meng, W., Song, W., Wang, C., … Yin, R.",
+"journal": "medRxiv",
+"date": "2026-12-03",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "epidemiology",
+"version": "1",
+"au": [
+"meng|w",
+"song|w",
+"wang|c",
+"zhuang|p",
+"li|q",
+"page|j",
+"anton|s",
+"smith|g",
+"dekosky|s",
+"mukamal|k",
+"bates|d",
+"yin|r"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369402v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369402v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"lecanemab"
+],
+"relevance": 3,
+"why": "Background The therapeutic landscape for Alzheimer's disease (AD) has evolved with the introduction of disease-modifying therapies (DMTs). However, longitudinal population-level evidence characterizing prescribing trends across both established symptomatic and emerging disease-modifying therapies remains limited.…",
+"addedAt": "2026-12-04",
+"source": "auto"
+},
+{
+"id": "pmid-43131461",
+"pmid": "43131461",
+"doi": "10.1212/wnl.0000000000219004",
+"title": "Associations Between Cerebral Amyloid Angiopathy, Cognitive Impairment, and Depressive Symptoms.",
+"authors": "Nukala N, Muir RT, Beaudin AE, … Smith EE",
+"journal": "Neurology",
+"journal_iso": "Neurology",
+"date": "2026-12-03",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1212/wnl.0000000000219004"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43131461/"
+}
+],
+"au": [
+"nukala|n",
+"muir|r",
+"beaudin|a",
+"mccreary|c",
+"gee|m",
+"nelles|k",
+"saad|f",
+"valencia|j",
+"jickling|g",
+"guan|d",
+"ismail|z",
+"camicioli|r",
+"smith|e"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"cerebral amyloid angiopathy"
+],
+"relevance": 2,
+"why": "",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04"
+},
+{
+"id": "biorxiv-10.64898_2026.12.02.770954",
+"doi": "10.64898/2026.12.02.770954",
+"title": "APOE3 Christchurch Promotes a Protective Microglial State Through Enhanced Lysosomal Function",
+"authors": "Affaneh, A., Macharia, K. A., Zhang, R., … Karch, C. M.",
+"journal": "bioRxiv",
+"date": "2026-12-03",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"affaneh|a",
+"macharia|k",
+"zhang|r",
+"marsh|j",
+"raulin|a",
+"starr|e",
+"holtzman|d",
+"kanekiyo|t",
+"karch|c"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770954v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770954v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"ipsc"
+],
+"relevance": 2,
+"why": "Protective human genetic variants provide an opportunity to identify cellular mechanisms that promote resilience to disease. Here, we used two independent human iPSC backgrounds with CRISPR-generated isogenic homozygous APOE3 Christchurch (APOE3Ch; R136S) lines to define how this Alzheimers disease-protective variant…",
+"addedAt": "2026-12-04",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.01.26369435",
+"doi": "10.64898/2026.12.01.26369435",
+"title": "Physiological Factors and Agreement Between Plasma Alzheimer Disease Biomarker Assays: A Within-Sample Comparison Across Six Platforms",
+"authors": "Yang, Y., Koychev, I., Begde, A., … Alzheimer's Disease Neuroimaging Initiative,",
+"journal": "medRxiv",
+"date": "2026-12-03",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"yang|y",
+"koychev|i",
+"begde|a",
+"rowe|j",
+"brohier|r",
+"mcewen-smith|r",
+"raymont|v",
+"alzheimer's disease neuroimaging initiative|"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369435v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369435v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "Background Applying corrections for kidney function, body size and anaemia across plasma Alzheimer disease biomarker assays assumes each factor is associated with every assay alike. This cohort study tested that assumption within samples. Methods In 393 Alzheimer's Disease Neuroimaging Initiative participants, 1,179…",
+"addedAt": "2026-12-04",
+"source": "auto"
+},
 {
 "id": "pmid-43126283",
 "pmid": "43126283",
@@ -653,6 +1588,53 @@ window.PAPER_RADAR_DATA = {
 "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1944138/pdf",
 "pdf": true,
 "status": "gold"
+}
+},
+{
+"id": "pmid-43127135",
+"pmid": "43127135",
+"doi": "10.1208/s12249-026-03572-7",
+"title": "Venlafaxine Calcesomes for Efficient Nose-to-Brain Delivery: Formulation, Characterization, Pharmacokinetic and In Vivo Biodistribution Assessment Using a Radioiodinated Tracer.",
+"authors": "Shamsel-Din HA, Selim AA, Ibrahim AB",
+"journal": "AAPS PharmSciTech",
+"journal_iso": "AAPS PharmSciTech",
+"date": "2026-12-02",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1208/s12249-026-03572-7"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43127135/"
+}
+],
+"au": [
+"shamsel-din|h",
+"selim|a",
+"ibrahim|a"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"brain delivery",
+"permeability"
+],
+"relevance": 4,
+"why": "Venlafaxine (VEN), a centrally acting antidepressant, exhibits limited brain bioavailability due to restricted permeability across the blood-brain barrier (BBB). In the present study, calcesomes were successfully developed and evaluated as a nanoplatform to enhance the therapeutic efficacy of VEN. The system was…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04",
+"oa": {
+"url": "https://doi.org/10.1208/s12249-026-03572-7",
+"pdf": false,
+"status": "hybrid"
 }
 },
 {
@@ -1608,6 +2590,54 @@ window.PAPER_RADAR_DATA = {
 "why": "Background: Glial responses may explain why people differ along the Alzheimer's disease cascade: amyloid-beta (Abeta), tau, memory decline. Objective: To determine where along the cascade fluid markers of astrocyte reactivity and microglial response show associations, and their direction. Methods: In the Alzheimer's…",
 "addedAt": "2026-12-03",
 "source": "auto"
+},
+{
+"id": "pmid-43127515",
+"pmid": "43127515",
+"doi": "10.1186/s12974-026-04040-6",
+"title": "The lung-brain axis and neuroinflammation: a convergence model and the role of exercise.",
+"authors": "Liu Y, Guo W, Tang C, … Wang Y",
+"journal": "Journal of neuroinflammation",
+"journal_iso": "J Neuroinflammation",
+"date": "2026-12-02",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s12974-026-04040-6"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43127515/"
+}
+],
+"au": [
+"liu|y",
+"guo|w",
+"tang|c",
+"ping|x",
+"li|x",
+"kang|y",
+"wang|y"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Pulmonary and neurological disorders are increasingly recognized as interconnected manifestations of systemic neuroimmune dysregulation mediated by the lung-brain axis. Diverse pulmonary insults, including acute respiratory distress syndrome, chronic obstructive pulmonary disease, pneumonia, hypoxia, hypercapnia, and…",
+"addedAt": "2026-12-04",
+"source": "auto",
+"oaChecked": "2026-12-04",
+"oa": {
+"url": "https://doi.org/10.1186/s12974-026-04040-6",
+"pdf": false,
+"status": "gold"
+}
 },
 {
 "id": "pmid-43117526",
