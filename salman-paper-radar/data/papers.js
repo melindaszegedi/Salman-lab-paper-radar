@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-05",
-"lastRunAdded": 230,
-"total": 2387,
+"lastCurated": "2026-12-06",
+"lastRunAdded": 15,
+"total": 2402,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,207 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43143727",
+"pmid": "43143727",
+"doi": "10.1007/s44258-026-00102-9",
+"title": "Ultrasound-controllable gene therapy for neurological diseases.",
+"authors": "Huang Y, Zhu Z, Dong X, Wang Y",
+"journal": "Med-X",
+"journal_iso": "Med X",
+"date": "2026-12-06",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s44258-026-00102-9"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43143727/"
+}
+],
+"au": [
+"huang|y",
+"zhu|z",
+"dong|x",
+"wang|y"
+],
+"topics": [
+"bbb",
+"delivery",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"focused ultrasound",
+"gene therapy",
+"parkinson"
+],
+"relevance": 4,
+"why": "Gene therapy enables durable modulation of neural circuit function, but its clinical implementation remains constrained by often constitutive or otherwise poorly tunable transgene expression that lacks temporal flexibility and adaptive control. These limitations are particularly pronounced in neurological disorders…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06",
+"oa": {
+"url": "https://link.springer.com/content/pdf/10.1007/s44258-026-00102-9.pdf",
+"pdf": true,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43142461",
+"pmid": "43142461",
+"doi": "10.1007/s00415-026-14191-4",
+"title": "Longitudinal changes in tau burden and brain function during lecanemab treatment in Alzheimer's disease: a multimodal PET and rs-fMRI study.",
+"authors": "Rong L, Lian T, Li J, … Zhang W",
+"journal": "Journal of neurology",
+"journal_iso": "J Neurol",
+"date": "2026-12-05",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s00415-026-14191-4"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43142461/"
+}
+],
+"au": [
+"rong|l",
+"lian|t",
+"li|j",
+"luo|d",
+"li|x",
+"chen|q",
+"liu|y",
+"ai|l",
+"shen|m",
+"qiao|z",
+"qi|j",
+"zhang|f",
+"liu|z",
+"meng|y",
+"yue|h",
+"zheng|z",
+"zhang|w"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"lecanemab"
+],
+"relevance": 4,
+"why": "While lecanemab, an anti-amyloid-β (Aβ) monoclonal antibody, slows clinical progression in Alzheimer's disease (AD), its longitudinal effects on tau burden and intrinsic brain activity remain unclear. This prospective, single-center study included 81 AD patients (77 with early-stage and 4 with advanced-stage disease)…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06"
+},
+{
+"id": "pmid-43141540",
+"pmid": "43141540",
+"doi": "10.1093/braincomms/fcag430",
+"title": "NOTCH3 cysteine variants alter the white matter lesion-brain volume link in the general population.",
+"authors": "Pluntz M, Lebenberg J, Chabriat H, Leutenegger AL",
+"journal": "Brain communications",
+"journal_iso": "Brain Commun",
+"date": "2026-12-05",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1093/braincomms/fcag430"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43141540/"
+}
+],
+"au": [
+"pluntz|m",
+"lebenberg|j",
+"chabriat|h",
+"leutenegger|a"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"notch3",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "White matter hyperintensities on brain magnetic resonance imaging are established markers of cerebral small vessel disease and typically associate inversely with brain volume in the general population, reflecting irreversible tissue loss. In cerebral autosomal dominant arteriopathy with subcortical infarcts and…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06",
+"oa": {
+"url": "https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcag430/73367254/fcag430.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43141511",
+"pmid": "43141511",
+"doi": "10.3389/fncel.2026.2015857",
+"title": "Advanced vascularized in vitro models for studying glioblastoma and neurodegenerative diseases.",
+"authors": "Ferrero C, Nicorvo E, Pacca P, … Boido M",
+"journal": "Frontiers in cellular neuroscience",
+"journal_iso": "Front Cell Neurosci",
+"date": "2026-12-05",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fncel.2026.2015857"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43141511/"
+}
+],
+"au": [
+"ferrero|c",
+"nicorvo|e",
+"pacca|p",
+"vercelli|a",
+"boido|m"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit",
+"organoid"
+],
+"relevance": 4,
+"why": "Angiogenesis in the central nervous system (CNS) is a context-dependent process whose dysregulation contributes to both brain tumors (as glioblastoma, GBM) and neurodegenerative diseases (NDs). In GBM, pro-angiogenic signaling promotes aberrant tumor vascularization, whereas in NDs it is associated with vascular…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06",
+"oa": {
+"url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2026.2015857/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
 {
 "id": "pmid-43140218",
 "pmid": "43140218",
@@ -59,6 +260,583 @@ window.PAPER_RADAR_DATA = {
 "addedAt": "2026-12-05",
 "source": "auto",
 "oaChecked": "2026-12-05"
+},
+{
+"id": "pmid-43143240",
+"pmid": "43143240",
+"doi": "10.1016/j.neuroscience.2026.11.063",
+"title": "LAMC1 attenuates endothelial apoptosis and blood-brain barrier disruption in moyamoya disease-related cerebrovascular vulnerability.",
+"authors": "Yang J, Deng X, Wang Z, … Zhang D",
+"journal": "Neuroscience",
+"journal_iso": "Neuroscience",
+"date": "2026-12-05",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.neuroscience.2026.11.063"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43143240/"
+}
+],
+"au": [
+"yang|j",
+"deng|x",
+"wang|z",
+"liu|w",
+"xiong|h",
+"huang|w",
+"zhao|y",
+"zhang|d"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"cerebral blood flow",
+"tight junction"
+],
+"relevance": 3,
+"why": "Moyamoya disease is a progressive cerebrovascular disorder associated with chronic cerebral hypoperfusion, endothelial dysfunction, and blood-brain barrier disruption. Laminin subunit gamma 1 (LAMC1) is an essential component of the vascular basement membrane, but its role in moyamoya disease-related cerebrovascular…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06"
+},
+{
+"id": "pmid-43143175",
+"pmid": "43143175",
+"doi": "10.1016/j.addr.2026.116008",
+"title": "Stable isotope tracing in the central nervous system: metabolic and drug tracers, analytical strategies, and kinetic interpretation.",
+"authors": "Wang X, Tan G, Feng R, … Gao F",
+"journal": "Advanced drug delivery reviews",
+"journal_iso": "Adv Drug Deliv Rev",
+"date": "2026-12-05",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.addr.2026.116008"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43143175/"
+}
+],
+"au": [
+"wang|x",
+"tan|g",
+"feng|r",
+"ni|m",
+"chu|h",
+"li|j",
+"gao|f"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"brain delivery"
+],
+"relevance": 3,
+"why": "The blood-brain barrier (BBB), cellular heterogeneity, and intercompartmental exchange collectively shape the metabolic and drug disposition characteristics of the central nervous system (CNS), making it difficult for a single concentration measurement to fully elucidate the processes of molecular origin, metabolic…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06"
+},
+{
+"id": "pmid-43143155",
+"pmid": "43143155",
+"doi": "10.1016/j.jconrel.2026.115609",
+"title": "Brain-wide neuronal gene transduction following focal blood-brain barrier opening and systemic AAV vector delivery in nonhuman primates.",
+"authors": "Esteban-García N, Chica S, Gutierrez M, … Blesa J",
+"journal": "Journal of controlled release",
+"journal_iso": "J Control Release",
+"date": "2026-12-05",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jconrel.2026.115609"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43143155/"
+}
+],
+"au": [
+"esteban-garcia|n",
+"chica|s",
+"gutierrez|m",
+"inoue|k",
+"castillo-ortiz|m",
+"balzano|t",
+"rodriguez-rojas|r",
+"ciorraga|m",
+"mercado|n",
+"trigo-damas|i",
+"pineda-pardo|j",
+"takada|m",
+"blesa|j"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"focused ultrasound"
+],
+"relevance": 3,
+"why": "Low-intensity focused ultrasound combined with microbubbles enables transient, non-invasive blood-brain barrier (BBB) opening and has emerged as a promising strategy for targeted gene delivery using systemically administered adeno-associated virus (AAV) vectors. While previous studies have focused primarily on gene…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06"
+},
+{
+"id": "pmid-43142486",
+"pmid": "43142486",
+"doi": "10.1007/s10735-026-11072-y",
+"title": "Lactobacillus plantarum ZS62 engages a gut-intestinal barrier-blood-brain barrier-microglia axis to attenuate acute seizure burden and post-status epilepticus hippocampal and barrier injury.",
+"authors": "Yi X, Guo X, Xiong H, … Zeng S",
+"journal": "Journal of molecular histology",
+"journal_iso": "J Mol Histol",
+"date": "2026-12-05",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s10735-026-11072-y"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43142486/"
+}
+],
+"au": [
+"yi|x",
+"guo|x",
+"xiong|h",
+"zhang|w",
+"tang|z",
+"shen|y",
+"zhao|x",
+"zeng|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability",
+"tight junction"
+],
+"relevance": 3,
+"why": "To determine whether Lactobacillus plantarum ZS62 attenuates acute seizure burden and post-SE injury together with changes across a gut-brain axis encompassing intestinal barrier, blood-brain barrier (BBB), and microglial activation state, and to identify the candidate effector metabolites. Male C57BL/6J mice received…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06"
+},
+{
+"id": "pmid-43140721",
+"pmid": "43140721",
+"doi": "10.1177/17562864261500513",
+"title": "Real-world effectiveness and safety of satralizumab in AQP4-IgG-seropositive neuromyelitis optica spectrum disorder: Across different clinical scenarios.",
+"authors": "Ji Y, Zhang J, Du J, … Cao S",
+"journal": "Therapeutic advances in neurological disorders",
+"journal_iso": "Ther Adv Neurol Disord",
+"date": "2026-12-05",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/17562864261500513"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43140721/"
+}
+],
+"au": [
+"ji|y",
+"zhang|j",
+"du|j",
+"wei|l",
+"shi|c",
+"wu|t",
+"chen|y",
+"qi|x",
+"xue|q",
+"tian|y",
+"cao|s"
+],
+"topics": [
+"adtx",
+"glymph"
+],
+"keywords": [
+"aqp4",
+"phase i"
+],
+"relevance": 3,
+"why": "Satralizumab, an interleukin-6 receptor monoclonal antibody, is approved for aquaporin-4 IgG (AQP4-IgG)-seropositive neuromyelitis optica spectrum disorder (NMOSD). However, real-world evidence remains limited, particularly regarding treatment initiation during acute attacks, transitions from B-cell-depleting…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06",
+"oa": {
+"url": "https://doi.org/10.1177/17562864261500513",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "medrxiv-10.64898_2026.12.03.26369605",
+"doi": "10.64898/2026.12.03.26369605",
+"title": "Loneliness and White Matter Hyperintensity Burden in Older Adults: An Ancillary Study of the ACE Trial",
+"authors": "Chi, Y., Mizuno, A., Li, J., … Wu, M.",
+"journal": "medRxiv",
+"date": "2026-12-05",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "psychiatry and clinical psychology",
+"version": "1",
+"au": [
+"chi|y",
+"mizuno|a",
+"li|j",
+"li|m",
+"huang|y",
+"rose|m",
+"jacobs|i",
+"minhaj|s",
+"snitz|b",
+"chang|y",
+"hu|x",
+"coccari|m",
+"sekikawa|a",
+"yang|s",
+"aizenstein|h",
+"wu|m"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369605v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369605v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Loneliness is a potentially modifiable psychosocial risk factor for brain aging in late life. White matter hyperintensities (WMH) reflect cerebral small vessel disease (SVD), whereas carotid-femoral pulse wave velocity (cfPWV) reflects aortic stiffness. In this study, we investigated whether loneliness is associated…",
+"addedAt": "2026-12-06",
+"source": "auto"
+},
+{
+"id": "pmid-43141595",
+"pmid": "43141595",
+"doi": "10.1002/dad2.70554",
+"title": "Protocol for the Alzheimer's disease diagnosis and plasma p-tau217 (ADAPT) randomized controlled trial.",
+"authors": "Rodda J, Hazan J, Nawaz T, … Keshavan A",
+"journal": "Alzheimer's & dementia (Amsterdam, Netherlands)",
+"journal_iso": "Alzheimers Dement (Amst)",
+"date": "2026-12-05",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/dad2.70554"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43141595/"
+}
+],
+"au": [
+"rodda|j",
+"hazan|j",
+"nawaz|t",
+"deane|l",
+"hart|m",
+"henderson|c",
+"kelham|c",
+"murray-smith|h",
+"wiltshire|k",
+"hawley|r",
+"pidwill|s",
+"dikomitis|l",
+"wittenberg|r",
+"freemantle|n",
+"howard|r",
+"schott|j",
+"keshavan|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Accurate Alzheimer's disease (AD) diagnosis remains challenging in community memory services, where access to cerebrospinal fluid testing and amyloid positron emission tomography is limited. Plasma phosphorylated tau 217 (p-tau217) has high diagnostic accuracy in research cohorts, but evidence for utility in…",
+"addedAt": "2026-12-06",
+"source": "auto",
+"oaChecked": "2026-12-06",
+"oa": {
+"url": "https://doi.org/10.1002/dad2.70554",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "biorxiv-10.64898_2025.12.12.694029",
+"doi": "10.64898/2025.12.12.694029",
+"title": "GENET: An AI-Assisted Workflow for Exploring Genetic and Literature Evidence in Human Disease",
+"authors": "Kwon, B. C., Mulligan, N., Bettencourt-Silva, J., … Meyer, P.",
+"journal": "bioRxiv",
+"date": "2026-12-05",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioinformatics",
+"version": "2",
+"au": [
+"kwon|b",
+"mulligan|n",
+"bettencourt-silva|j",
+"li|t",
+"dandala|b",
+"lin|f",
+"tsou|c",
+"meyer|p"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2025.12.12.694029v2"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2025.12.12.694029v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"parkinson",
+"randomized"
+],
+"relevance": 2,
+"why": "Background: Interpreting predicted genetic associations requires combining structured resources with literature evidence. GENET (Genomic Evidence Network Exploration Tool) integrates genetic candidate generation, literature mining, embedding-based clustering, and coordinated visual exploration for human disease…",
+"addedAt": "2026-12-06",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.04.771248",
+"doi": "10.64898/2026.12.04.771248",
+"title": "A Longitudinal Comparison of Human iPSC-derived Motor Neurons Against Embryonic and Fetal Neurogenesis Reveals Uneven Transcriptomic Fidelity",
+"authors": "Chun, C., Bae, Y., Smith, J. L., … Mack, D. L.",
+"journal": "bioRxiv",
+"date": "2026-12-05",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"chun|c",
+"bae|y",
+"smith|j",
+"bothwell|m",
+"avnoor|d",
+"ong|s",
+"glass|i",
+"birth defects research laboratory bdrl|",
+"smith|a",
+"mack|d"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771248v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771248v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"amyotrophic",
+"ipsc"
+],
+"relevance": 2,
+"why": "Spinal motor neuron differentiation from human induced pluripotent stem cells (iPSCs) was first demonstrated in 2008 and has since become a cornerstone of in vitro neuromuscular disease mechanistic studies. However, the developmental fidelity of iPSC-derived motor neurons (iPSC-MNs) relative to native spinal ventral…",
+"addedAt": "2026-12-06",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.03.26369586",
+"doi": "10.64898/2026.12.03.26369586",
+"title": "Analysis of Immunologic Biomarkers of Urticaria in Two HIV mRNA Vaccine Trials",
+"authors": "deCamp, A., Moodie, Z., Cohen, K., … Muturi-Kioi, V.",
+"journal": "medRxiv",
+"date": "2026-12-05",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "hiv aids",
+"version": "1",
+"au": [
+"decamp|a",
+"moodie|z",
+"cohen|k",
+"huang|t",
+"lu|h",
+"leav|b",
+"allen|m",
+"peter|j",
+"woodward davis|a",
+"vekemans|j",
+"derosa|s",
+"yates|n",
+"cottrell|c",
+"saini|s",
+"head|s",
+"mcbride|r",
+"paulson|j",
+"hunt|d",
+"naidoo|a",
+"alamuri|p",
+"mcelrath|m",
+"tomaras|g",
+"kublin|j",
+"schief|w",
+"mcnicholl|j",
+"hahn|w",
+"muturi-kioi|v"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369586v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369586v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"nanoparticle",
+"phase 1"
+],
+"relevance": 2,
+"why": "Background Urticaria was reported at higher-than-expected rates in two multicenter phase 1 trials of human immunodeficiency virus (HIV) messenger RNA (mRNA)-lipid nanoparticle vaccines (HVTN 302 and IAVI G002). This was unexpected because this was not observed in clinical testing with closely-related products. This…",
+"addedAt": "2026-12-06",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.02.26369488",
+"doi": "10.64898/2026.12.02.26369488",
+"title": "proGWAS: a new tool from the Global Parkinson's Genetics Program (GP2) to conduct large-scale multi-phenotype genetic association analyses",
+"authors": "Serrano-Asensio, O., Lumley, N., Navarro-Jones, E., … Morris, H. R.",
+"journal": "medRxiv",
+"date": "2026-12-05",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "genetic and genomic medicine",
+"version": "1",
+"au": [
+"serrano-asensio|o",
+"lumley|n",
+"navarro-jones|e",
+"martinez-carrasco|a",
+"ta|m",
+"kuznetsov|n",
+"vitale|d",
+"tan|m",
+"leonard|h",
+"jones|l",
+"makarious|m",
+"vidailhet|m",
+"weintraub|d",
+"fon|e",
+"mir|p",
+"valente|e",
+"chase|b",
+"markopoulou|k",
+"klein|c",
+"balck|a",
+"alcalay|r",
+"zabetian|c",
+"corvol|j",
+"gasser|t",
+"perinan|m",
+"real|r",
+"iwaki|h",
+"morris|h"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369488v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369488v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"delivery"
+],
+"keywords": [
+"lrp1",
+"parkinson"
+],
+"relevance": 2,
+"why": "Objectives: To analyse the genetics of Parkinson's disease (PD) severity and progression in the Global Parkinson's Genetics Program (GP2) release 12 dataset using proGWAS, a novel Nextflow pipeline that makes cross-sectional and longitudinal genome-wide association studies (GWAS) accessible, scalable, and…",
+"addedAt": "2026-12-06",
+"source": "auto"
 },
 {
 "id": "pmid-43137505",
