@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-06",
+"lastCurated": "2026-12-07",
 "lastRunAdded": 15,
-"total": 2402,
+"total": 2417,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,512 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43145857",
+"pmid": "43145857",
+"doi": "10.1002/ana.78419",
+"title": "Large Artery Phenotypes, Cerebrovascular Function, and Progression of Cerebral Small Vessel Disease.",
+"authors": "Han F, Clancy U, Arteaga-Reyes C, … Wardlaw JM",
+"journal": "Annals of neurology",
+"journal_iso": "Ann Neurol",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/ana.78419"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43145857/"
+}
+],
+"au": [
+"han|f",
+"clancy|u",
+"arteaga-reyes|c",
+"thrippleton|m",
+"valdes hernandez|m",
+"garcia|d",
+"stringer|m",
+"backhouse|e",
+"chappell|f",
+"cheng|y",
+"liu|d",
+"zhang|j",
+"jochems|a",
+"sakka|e",
+"jardine|c",
+"barclay|g",
+"mcintyre|d",
+"hamilton|i",
+"brown|r",
+"doubal|f",
+"zhu|y",
+"wardlaw|j"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"cerebrovascular reactivity",
+"lacunar",
+"permeability",
+"small vessel disease"
+],
+"relevance": 5,
+"why": "The objective of this study was to investigate the associations of cranial large artery stenosis (LAS) and dilatation with downstream cerebrovascular function in patients with ischemic stroke. In the prospective Mild Stroke Study 3 (MSS3), we recruited patients with lacunar or mild non-lacunar stroke. At baseline,…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43146712",
+"pmid": "43146712",
+"doi": "10.1111/myc.70253",
+"title": "Potential Therapeutic Role of Luliconazole Against Azole-Resistant Invasive Aspergillosis in a Murine Model.",
+"authors": "Raeisabadi A, Ansari M, Arbabi A, … Badali H",
+"journal": "Mycoses",
+"journal_iso": "Mycoses",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1111/myc.70253"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43146712/"
+}
+],
+"au": [
+"raeisabadi|a",
+"ansari|m",
+"arbabi|a",
+"ebrahimi|r",
+"hedayati|m",
+"abtahian|z",
+"vaseghi|n",
+"ghazanfari|s",
+"haghani|i",
+"ghazaeian|m",
+"meis|j",
+"abastabar|m",
+"badali|h"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"placebo"
+],
+"relevance": 3,
+"why": "Invasive aspergillosis (IA) is associated with significant morbidity and mortality. Although azoles are the first-line treatment for invasive aspergillosis with Aspergillus fumigatus, the overall failure rate due to azole-resistant isolates has markedly increased over the last few decades and this is now considered an…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43146390",
+"pmid": "43146390",
+"doi": "10.1096/fj.202601671rr",
+"title": "Structure and Function of Mitofusin 1 and Its Role in Neurodegenerative Diseases Through the Mediation of Mitochondria-Associated Endoplasmic Reticulum Membranes.",
+"authors": "Chen L, Cheng L, Cao J, … Lv Y",
+"journal": "FASEB journal",
+"journal_iso": "FASEB J",
+"date": "2026-12-07",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1096/fj.202601671rr"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43146390/"
+}
+],
+"au": [
+"chen|l",
+"cheng|l",
+"cao|j",
+"yan|z",
+"peng|f",
+"lv|y"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "Mitofusin 1 (MFN1), a guanosine triphosphatase (GTPase) located on the outer mitochondrial membrane, plays a central role in mitochondrial fusion and contributes to the formation and maintenance of mitochondria-associated endoplasmic reticulum membranes (MAMs). This review systematically summarizes the structural…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43146134",
+"pmid": "43146134",
+"doi": "10.21037/qims-2026-1538",
+"title": "Predictive value of retinal microvascular density for deep white matter hyperintensity progression and cognitive decline: a prospective community-based cohort study.",
+"authors": "Zhou X, Li T, Zhang Y, … Luo X",
+"journal": "Quantitative imaging in medicine and surgery",
+"journal_iso": "Quant Imaging Med Surg",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.21037/qims-2026-1538"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43146134/"
+}
+],
+"au": [
+"zhou|x",
+"li|t",
+"zhang|y",
+"kong|q",
+"wang|z",
+"luo|y",
+"huang|h",
+"qu|w",
+"yu|z",
+"luo|x"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"capillary",
+"svd",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Retinal microvessel density, assessed using optical coherence tomography angiography (OCTA), may indicate cerebral small vessel pathology. This study examined whether baseline retinal vessel density (VD) predicts deep white matter hyperintensity (DWMH) progression and cognitive decline over a 24-month follow-up…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07",
+"oa": {
+"url": "https://qims.amegroups.com/article/download/163189/pdf",
+"pdf": true,
+"status": "diamond"
+}
+},
+{
+"id": "pmid-43145911",
+"pmid": "43145911",
+"doi": "10.2174/0115672050531865261113052433",
+"title": "Alzheimer's Disease, Vascular Dementia, and Cognitive Impairment Disorder in Patients with Diabetes Mellitus: 4 D - A Systematic Review and Meta-Analysis.",
+"authors": "Raza SA, Ahmad I, Sheikh A, … Raza SI",
+"journal": "Current Alzheimer research",
+"journal_iso": "Curr Alzheimer Res",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2174/0115672050531865261113052433"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43145911/"
+}
+],
+"au": [
+"raza|s",
+"ahmad|i",
+"sheikh|a",
+"qureshi|f",
+"rizwan|a",
+"khan|y",
+"hafeez|s",
+"kumar|s",
+"akram|j",
+"rehman|a",
+"mohsin|a",
+"waseem|t",
+"abaidullah|s",
+"iqtadar|s",
+"numan|a",
+"sherin|a",
+"siddiqui|m",
+"shahbaz|n",
+"akhunzada|w",
+"mmuh|a",
+"khan|h",
+"afridi|m",
+"rasool|g",
+"kalra|s",
+"somasundaram|n",
+"abmk|h",
+"shrestha|d",
+"lateef|a",
+"murad|m",
+"sumanatilleke|m",
+"sahay|r",
+"maskey|r",
+"afsana|f",
+"naseri|m"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized",
+"vascular dementia"
+],
+"relevance": 3,
+"why": "Alzheimer's Disease, Vascular Dementia, Cognitive Impairment, and diabetes are commonly reported in aging populations. This meta-analysis aimed to assess the prevalence, etiological factors, diagnostic methods, and management strategies for dementia among patients with diabetes. In accordance with the Preferred…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43145705",
+"pmid": "43145705",
+"doi": "10.1111/bph.70757",
+"title": "C1q/TNF-related protein-mediated activation of AMP-activated protein kinase attenuates zinc-dependent neuronal death and neurovascular dysfunction after epileptic seizures.",
+"authors": "Yang HW, Park MK, Kim DY, … Suh SW",
+"journal": "British journal of pharmacology",
+"journal_iso": "Br J Pharmacol",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1111/bph.70757"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43145705/"
+}
+],
+"au": [
+"yang|h",
+"park|m",
+"kim|d",
+"jeong|h",
+"shin|s",
+"shin|j",
+"choi|h",
+"suh|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit"
+],
+"relevance": 3,
+"why": "Epileptic seizures trigger a cascade of secondary brain injuries, characterised by neuronal degeneration, neuroinflammation and neurovascular dysfunction. Although excitotoxicity and oxidative stress are well-established contributors, the mechanisms linking metabolic dysregulation to zinc-dependent neuronal injury…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43145660",
+"pmid": "43145660",
+"doi": "10.1002/cns.71319",
+"title": "The HMGB1/JAK/STAT3 Axis in Neurological Diseases: Mechanisms and Therapeutic Perspectives.",
+"authors": "Zhang XK, Meng SN, Zhang SL, … Zhang JR",
+"journal": "CNS neuroscience & therapeutics",
+"journal_iso": "CNS Neurosci Ther",
+"date": "2026-12-07",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/cns.71319"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43145660/"
+}
+],
+"au": [
+"zhang|x",
+"meng|s",
+"zhang|s",
+"ding|k",
+"zhou|z",
+"feng|f",
+"zhang|j"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "To critically evaluate the mechanistic evidence supporting the HMGB1/JAK/STAT3 axis in neurological disease, distinguish directly demonstrated relationships from indirect or correlative observations, and assess the translational plausibility of interventions proposed to modulate this network. This is a narrative…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43145586",
+"pmid": "43145586",
+"doi": "10.2174/0113862073497790261116093749",
+"title": "Visual Analysis of Herbal Medicines for Alzheimer's Disease and Experimental Verification.",
+"authors": "Wu H, Li S, Dai W, … Zhang J",
+"journal": "Combinatorial chemistry & high throughput screening",
+"journal_iso": "Comb Chem High Throughput Screen",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2174/0113862073497790261116093749"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43145586/"
+}
+],
+"au": [
+"wu|h",
+"li|s",
+"dai|w",
+"wang|l",
+"wang|c",
+"zhang|j"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic"
+],
+"relevance": 3,
+"why": "This study aimed to explore the research hotspots and dominant herbal medicines for AD. Publications were retrieved from PubMed and Web of Science. VOSviewer was used for bibliometric analysis. Molecular docking explored active ingredient-target interactions in oxidative stress and apoptosis pathways. HUVECs were…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "medrxiv-10.64898_2026.05.03.26352317",
+"doi": "10.64898/2026.05.03.26352317",
+"title": "Calibrated Alzheimer's disease progression simulations to predict phase III power from amyloid clearance dynamics",
+"authors": "Lorenzi, M., Custo, A., Frisoni, G. B., Garibotto, V.",
+"journal": "medRxiv",
+"date": "2026-12-07",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "2",
+"au": [
+"lorenzi|m",
+"custo|a",
+"frisoni|g",
+"garibotto|v"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.05.03.26352317v2"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.05.03.26352317v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"phase iii"
+],
+"relevance": 3,
+"why": "Anti-amyloid immunotherapies have shown slowing cognitive decline in early Alzheimer's disease, with varied clinical benefit depending on the extent of amyloid clearance. To our knowledge, no computational framework for estimating the clinical effect of amyloid clearance has been validated across anti-amyloid phase…",
+"addedAt": "2026-12-07",
+"source": "auto"
+},
+{
+"id": "pmid-43145994",
+"pmid": "43145994",
+"doi": "10.1002/glia.70260",
+"title": "Hyaluronan Depletion Remodels Extracellular Matrix and Glial-Neurovascular Organization in the Adult Rat Cortex.",
+"authors": "Basheer N, Zadran SU, Cirbusová V, … Syková E",
+"journal": "Glia",
+"journal_iso": "Glia",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/glia.70260"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43145994/"
+}
+],
+"au": [
+"basheer|n",
+"zadran|s",
+"cirbusova|v",
+"avila|m",
+"starcuk|z",
+"kratochvila|j",
+"hromadka|t",
+"zilka|n",
+"sykova|e"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aqp4"
+],
+"relevance": 2,
+"why": "Hyaluronan (HA) is the backbone of the brain's extracellular matrix (ECM) where it regulates synaptic signaling, diffusion, and neurovascular communication. Disruption of HA homeostasis has been implicated in aging and neurodegenerative diseases, yet its modulation in the adult brain remains poorly understood. Using…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
 {
 "id": "pmid-43143727",
 "pmid": "43143727",
@@ -66,6 +572,244 @@ window.PAPER_RADAR_DATA = {
 "pdf": true,
 "status": "hybrid"
 }
+},
+{
+"id": "pmid-43145061",
+"pmid": "43145061",
+"doi": "10.1177/17474930261517012",
+"title": "NOTCH3 variant homozygosity is associated with more severe small vessel disease: a CADASIL multinational study.",
+"authors": "Liao Y, Hack RJ, Suh CH, … Lee YC",
+"journal": "International journal of stroke",
+"journal_iso": "Int J Stroke",
+"date": "2026-12-06",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/17474930261517012"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43145061/"
+}
+],
+"au": [
+"liao|y",
+"hack|r",
+"suh|c",
+"chen|c",
+"hsu|s",
+"kim|j",
+"ou yang|w",
+"kang|j",
+"lesnik oberstein|s",
+"tang|s",
+"choi|j",
+"rutten|j",
+"lee|y"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"notch3",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL) is a monogenic cerebral small vessel disease (SVD) characterized by marked interindividual variability in disease severity. The location of the NOTCH3 cysteine-altering variant within the epidermal growth factor-like…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43145235",
+"pmid": "43145235",
+"doi": "10.1007/s11684-026-1240-0",
+"title": "Esculin alleviates early brain injury by inhibiting neuronal ferroptosis via activating the Nrf2/FSP1 pathway after subarachnoid hemorrhage.",
+"authors": "Li C, Yan C, Li J, … Gao C",
+"journal": "MedScience",
+"journal_iso": "MedScience",
+"date": "2026-12-06",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s11684-026-1240-0"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43145235/"
+}
+],
+"au": [
+"li|c",
+"yan|c",
+"li|j",
+"yang|h",
+"ma|s",
+"jiang|g",
+"gong|h",
+"yan|h",
+"jin|b",
+"ye|g",
+"wang|w",
+"liu|n",
+"gao|c"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Early brain injury (EBI) is defined as the acute pathological process that occurs within 72 h after subarachnoid hemorrhage (SAH), directly affecting the prognosis of the patients. Esculin, a coumarin glycoside isolated from Cortex Fraxini, has anti-inflammatory and antioxidant properties; however, whether esculin is…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43144947",
+"pmid": "43144947",
+"doi": "10.5551/jat.66522",
+"title": "Admission Fibrinogen, Acute-Phase Markers, and Cerebral Small Vessel Disease in Relation to Functional Outcome After Acute Ischemic Stroke.",
+"authors": "Kang HG, Noh SM",
+"journal": "Journal of atherosclerosis and thrombosis",
+"journal_iso": "J Atheroscler Thromb",
+"date": "2026-12-06",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.5551/jat.66522"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43144947/"
+}
+],
+"au": [
+"kang|h",
+"noh|s"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Whether the association of fibrinogen with poor outcome after acute ischemic stroke reflects chronic cerebral small vessel disease (SVD), the acute-phase response, or a fibrinogen-specific effect is unclear. From a prospective single-center stroke registry (2020-2025), we analyzed 3,114 patients with acute ischemic…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07",
+"oa": {
+"url": "https://www.jstage.jst.go.jp/article/jat/advpub/0/advpub_66522/_pdf",
+"pdf": true,
+"status": "diamond"
+}
+},
+{
+"id": "pmid-43144475",
+"pmid": "43144475",
+"doi": "10.1007/s11030-026-11799-6",
+"title": "LGBM-BBB: a web-server for blood-brain barrier permeability prediction using winsorized feature engineering and Matthews correlation coefficient based threshold optimisation.",
+"authors": "Mishra G, Yadav V, Jangra J, Kumar R",
+"journal": "Molecular diversity",
+"journal_iso": "Mol Divers",
+"date": "2026-12-06",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s11030-026-11799-6"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43144475/"
+}
+],
+"au": [
+"mishra|g",
+"yadav|v",
+"jangra|j",
+"kumar|r"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"bbb",
+"permeability"
+],
+"relevance": 3,
+"why": "Drug development targeting the central nervous system is complex since most compounds cannot pass through the blood-brain barrier and interact with their neurological targets. Predicting the permeability across the blood-brain barrier therefore serves as a bottleneck in determining the fate of novel substances…",
+"addedAt": "2026-12-07",
+"source": "auto",
+"oaChecked": "2026-12-07",
+"oa": {
+"url": "https://www.researchsquare.com/article/rs-10069539/latest.pdf",
+"pdf": true,
+"status": "green"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.07.06.736880",
+"doi": "10.64898/2026.07.06.736880",
+"title": "Atypical lipopolysaccharide from Akkermansia muciniphila induces host miR-21 to drive Th17 neuroinflammation and blood-brain barrier disruption",
+"authors": "Mallahalli, M. S., Hohjoh, H., Takewaki, D., … Yamamura, T.",
+"journal": "bioRxiv",
+"date": "2026-12-06",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "immunology",
+"version": "2",
+"au": [
+"mallahalli|m",
+"hohjoh|h",
+"takewaki|d",
+"kimura|k",
+"oki|s",
+"mori|h",
+"hosomi|k",
+"kunisawa|j",
+"toyoda|a",
+"sato|w",
+"yamamura|t"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.07.06.736880v2"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.07.06.736880v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Multiple sclerosis (MS) is a chronic inflammatory disease of the central nervous system (CNS). Emerging evidence links the gut microbiome to disease pathogenesis, but how these microbial signals regulate immune programs remains largely unknown. Using the mouse model experimental autoimmune encephalomyelitis (EAE), we…",
+"addedAt": "2026-12-07",
+"source": "auto"
 },
 {
 "id": "pmid-43142461",
