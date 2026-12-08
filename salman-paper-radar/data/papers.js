@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-07",
-"lastRunAdded": 15,
-"total": 2417,
+"lastCurated": "2026-12-08",
+"lastRunAdded": 21,
+"total": 2438,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,262 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "biorxiv-10.64898_2026.12.04.771231",
+"doi": "10.64898/2026.12.04.771231",
+"title": "Comprehensive Characterization of the Brain Endothelial Cell Surface Proteome Identifies Putative Next Generation Brain Delivery Targets",
+"authors": "Wu, L., Borghi, M., Sela, T., … Langen, U. H.",
+"journal": "bioRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"wu|l",
+"borghi|m",
+"sela|t",
+"sun|m",
+"waelchli|v",
+"wirth|t",
+"golling|s",
+"bandinelli|s",
+"mckenzie|c",
+"pigoni|m",
+"zanini|c",
+"simonneau|c",
+"villasenor|r",
+"indlekofer|a",
+"augustin|a",
+"niewoehner|j",
+"langen|u"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771231v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771231v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"brain delivery",
+"cd98hc",
+"transferrin receptor"
+],
+"relevance": 5,
+"why": "Harnessing transferrin receptor (TfR) and its transport mechanisms has transformed drug delivery across the blood-brain barrier (BBB). To further improve central nervous system (CNS) specificity and exposure and peripheral safety, next-generation delivery technologies require the identification of novel brain…",
+"addedAt": "2026-12-08",
+"source": "auto"
+},
+{
+"id": "pmid-43151115",
+"pmid": "43151115",
+"doi": "10.3389/fimmu.2026.1980640",
+"title": "Research progress on the role of gut bacterial secretion systems in central nervous system inflammatory diseases.",
+"authors": "Shen F, Zou X",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1980640"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151115/"
+}
+],
+"au": [
+"shen|f",
+"zou|x"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "The gut microbiota, often regarded as an important \"functional organ,\" contributes to the regulation of brain function through multiple pathways, including neural, immune, endocrine, and metabolic mechanisms. In recent years, the role of the gut-brain axis in neurodegenerative diseases, neuroimmune disorders,…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1980640/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43150473",
+"pmid": "43150473",
+"doi": "10.1097/md.0000000000051722",
+"title": "Systematic review and meta-analysis of the relationship between cerebral iron content and cognitive function in stroke patients.",
+"authors": "Song K, Deng J, He Y, Tao W",
+"journal": "Medicine",
+"journal_iso": "Medicine (Baltimore)",
+"date": "2026-12-08",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1097/md.0000000000051722"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43150473/"
+}
+],
+"au": [
+"song|k",
+"deng|j",
+"he|y",
+"tao|w"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"cadasil",
+"randomized"
+],
+"relevance": 3,
+"why": "Stroke is a leading cause of death and disability worldwide, and poststroke cognitive dysfunction affects quality of life. Brain iron dysregulation has been proposed as a contributor to poststroke cognitive impairment, but the evidence has not been systematically appraised. PubMed, Embase, and Web of Science were…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1097/md.0000000000051722",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "medrxiv-10.64898_2026.12.04.26369689",
+"doi": "10.64898/2026.12.04.26369689",
+"title": "Real-World Use Of Anti-Amyloid Therapies in Latin America: A Multicenter Cohort from Brazil",
+"authors": "Haddad Santos, D., Moura, C. B., Borelli, W. V., … de Freitas, G. R.",
+"journal": "medRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "2",
+"au": [
+"haddad santos|d",
+"moura|c",
+"borelli|w",
+"figueiredo|p",
+"kormanski|m",
+"gomes|a",
+"almeida|s",
+"duque estrada|j",
+"pereira da silva|a",
+"nardelli goncalves|n",
+"avallone|l",
+"cal|h",
+"rezende|n",
+"figueiredo|m",
+"seide cardoso|a",
+"carvalho crelier|v",
+"de aguiar machado|f",
+"molina da costa|r",
+"zimmer|e",
+"okamoto|i",
+"tovar-moll|f",
+"de freitas|g"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v2"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369689v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"anti-amyloid",
+"lecanemab"
+],
+"relevance": 3,
+"why": "Objective: To describe the real-world use and safety of lecanemab and donanemab in Brazil. Methods: Multicenter retrospective cohort of patients who received at least 1 infusion between July 2023 and October 2026 at private memory centers in 3 Brazilian states. The primary outcome was the cumulative incidence of…",
+"addedAt": "2026-12-08",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.04.771431",
+"doi": "10.64898/2026.12.04.771431",
+"title": "Cadmium exposure induces Alzheimer's disease-associated pathology in human cerebral organoid-derived cultures",
+"authors": "Tran, K., Feng, L., Shah, R., … Chan, Y.",
+"journal": "bioRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"tran|k",
+"feng|l",
+"shah|r",
+"kurkela|m",
+"tuck|t",
+"tcw|j",
+"lim|e",
+"chan|y"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771431v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771431v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"amyotrophic",
+"organoid"
+],
+"relevance": 2,
+"why": "Environmental exposure to cadmium (Cd), a neurotoxic heavy metal, has been associated with Alzheimer's disease (AD). However, the molecular mechanisms through which Cd contributes to AD remain understudied. Here, bulk RNA sequencing identified 4,445 upregulated and 638 downregulated genes when comparing CdCl2-treated…",
+"addedAt": "2026-12-08",
+"source": "auto"
+},
 {
 "id": "pmid-43145857",
 "pmid": "43145857",
@@ -78,6 +334,171 @@ window.PAPER_RADAR_DATA = {
 "addedAt": "2026-12-07",
 "source": "auto",
 "oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43147839",
+"pmid": "43147839",
+"doi": "10.1371/journal.pone.0364130",
+"title": "Distinct effects of shear flow and co-culture on blood-brain barrier function in a model of ischemic stroke.",
+"authors": "Kala S, Herbert SC, Helton J, … Katt ME",
+"journal": "PloS one",
+"journal_iso": "PLoS One",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1371/journal.pone.0364130"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43147839/"
+}
+],
+"au": [
+"kala|s",
+"herbert|s",
+"helton|j",
+"strutz|a",
+"markowski|l",
+"katt|m"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"brain microvascular endothelial",
+"induced pluripotent",
+"pericyte",
+"transendothelial electrical resistance"
+],
+"relevance": 5,
+"why": "Ischemic stroke is a leading cause of mortality and long-term disability, yet therapeutic options remain limited. The blood-brain barrier (BBB) plays a critical and often underappreciated role in stroke pathology, offering key insights into disease mechanisms and potential therapeutic targets. However, significant…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1371/journal.pone.0364130",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43149714",
+"pmid": "43149714",
+"doi": "10.1038/s41593-026-02518-3",
+"title": "Molecular signature and functional properties of human pluripotent stem cell-derived brain pericytes.",
+"authors": "Rust R, Sagare AP, Kisler K, … Coba MP",
+"journal": "Nature neuroscience",
+"journal_iso": "Nat Neurosci",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1038/s41593-026-02518-3"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43149714/"
+}
+],
+"au": [
+"rust|r",
+"sagare|a",
+"kisler|k",
+"kim|y",
+"zhang|m",
+"griffin|c",
+"wang|y",
+"clementel|v",
+"shwartz|a",
+"fraser|s",
+"torres-sepulveda|c",
+"spillard|g",
+"tcw|j",
+"zlokovic|b",
+"coba|m"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"apoe4",
+"blood-brain barrier",
+"capillaries",
+"induced pluripotent",
+"pericytes"
+],
+"relevance": 4,
+"why": "Brain pericytes maintain the blood-brain barrier (BBB), secrete neurotrophic factors and clear toxic proteins. Their loss in neurological disease leads to BBB breakdown, contributing to neuronal dysfunction. Therefore, human induced pluripotent stem cell (iPSC) transplantation holds potential to replace lost pericytes…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://www.nature.com/articles/s41593-026-02518-3.pdf",
+"pdf": true,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43148118",
+"pmid": "43148118",
+"doi": "10.1212/wnl.0000000000218862",
+"title": "Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.",
+"authors": "Zhou X, Chen Y, Sun Z, … Markus HS",
+"journal": "Neurology",
+"journal_iso": "Neurology",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1212/wnl.0000000000218862"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43148118/"
+}
+],
+"au": [
+"zhou|x",
+"chen|y",
+"sun|z",
+"tozer|d",
+"harshfield|e",
+"cai|l",
+"de leeuw|f",
+"tuladhar|a",
+"li|h",
+"markus|h"
+],
+"topics": [
+"csvd",
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"microbleed",
+"small vessel disease"
+],
+"relevance": 4,
+"why": "Chronic sinusitis (CS) is a common inflammatory disorder associated with an increased risk of stroke, coronary heart disease (CHD), and dementia, although many studies were cross-sectional design. Increased systemic inflammation has been suggested as mediating pathway, although local infectious spread through nasal…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://www.repository.cam.ac.uk/handle/1810/409297",
+"pdf": false,
+"status": "green"
+}
 },
 {
 "id": "pmid-43146712",
@@ -478,6 +899,410 @@ window.PAPER_RADAR_DATA = {
 "source": "auto"
 },
 {
+"id": "pmid-43150157",
+"pmid": "43150157",
+"doi": "10.1186/s12987-026-00876-5",
+"title": "Neuroimmune buffering reserve at the neurovascular unit: a CLDN5- and microglia-centred view of recurrent peripheral inflammation.",
+"authors": "Nagasawa T",
+"journal": "Fluids and barriers of the CNS",
+"journal_iso": "Fluids Barriers CNS",
+"date": "2026-12-07",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s12987-026-00876-5"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43150157/"
+}
+],
+"au": [
+"nagasawa|t"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit",
+"pericytes"
+],
+"relevance": 3,
+"why": "Recurrent peripheral inflammatory flares are rarely framed as longitudinal stress tests of the neuroimmune interface. Within the neurovascular unit (NVU), endothelial cells, pericytes, astrocytic endfeet, basement membranes, perivascular cells, and glia jointly regulate blood-brain barrier (BBB) function as a dynamic…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1186/s12987-026-00876-5",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43150142",
+"pmid": "43150142",
+"doi": "10.1186/s12916-026-05243-7",
+"title": "Preoperative correlations between glymphatic function and glucose metabolism in drug-resistant temporal lobe epilepsy: divergent patterns and postoperative outcomes.",
+"authors": "Tang G, Zeng C, Cai Q, … Ling X",
+"journal": "BMC medicine",
+"journal_iso": "BMC Med",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s12916-026-05243-7"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43150142/"
+}
+],
+"au": [
+"tang|g",
+"zeng|c",
+"cai|q",
+"luo|j",
+"wu|b",
+"zhang|p",
+"tang|y",
+"li|s",
+"gong|h",
+"jiang|y",
+"wu|h",
+"chen|g",
+"guo|q",
+"xu|h",
+"ling|x"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "Brain glymphatic dysfunction may impair cerebral metabolism and contribute to surgical prognosis in Temporal Lobe Epilepsy (TLE). To evaluate presurgical glymphatic dysfunction in TLE using the diffusion tensor imaging analysis along the perivascular space (DTI-ALPS) index and determine its correlation with cerebral…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1186/s12916-026-05243-7",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43149556",
+"pmid": "43149556",
+"doi": "10.1038/s41467-026-79269-z",
+"title": "Mapping hippocampal subfield heterogeneity across neurological disorders by normative modeling.",
+"authors": "Du X, Gao P, Chai L, … Liu Y",
+"journal": "Nature communications",
+"journal_iso": "Nat Commun",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1038/s41467-026-79269-z"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43149556/"
+}
+],
+"au": [
+"du|x",
+"gao|p",
+"chai|l",
+"zhang|z",
+"zhao|x",
+"wang|w",
+"huang|p",
+"lizhu|y",
+"wang|p",
+"wang|y",
+"ai|l",
+"ao|f",
+"bai|y",
+"bao|h",
+"cai|q",
+"cao|j",
+"chen|f",
+"chen|k",
+"chen|y",
+"cheng|d",
+"cui|z",
+"dai|h",
+"du|y",
+"fan|g",
+"fu|y",
+"gao|z",
+"gou|l",
+"guo|c",
+"guo|m",
+"guo|y",
+"han|x",
+"he|h",
+"hou|y",
+"hu|b",
+"hu|j",
+"huang|c",
+"lei|j",
+"li|h",
+"li|j",
+"li|k",
+"li|s",
+"li|w",
+"li|x",
+"li|y",
+"liang|p",
+"liao|h",
+"lin|c",
+"liu|j",
+"liu|w",
+"liu|y",
+"lu|s",
+"luo|j",
+"luo|y"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"parkinson",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "The hippocampus serves as a hub of cognition, and its subfields differ in their susceptibility to aging and neurological disorders. Here, we established normative references for hippocampal and subfield volumes using 3D T1-weighted magnetic resonance imaging (MRI) scans from 34,789 healthy individuals (range from 4 to…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://www.nature.com/articles/s41467-026-79269-z_reference.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43149471",
+"pmid": "43149471",
+"doi": "10.1016/j.landig.2026.101034",
+"title": "Alzheimer's disease drug repurposing using decentralised electronic health records: a one-shot lossless algorithm for federated target trial emulation (LATTE) and a multisite observational study.",
+"authors": "Li L, Wu Q, Lu Y, … Chen Y",
+"journal": "The Lancet. Digital health",
+"journal_iso": "Lancet Digit Health",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.landig.2026.101034"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43149471/"
+}
+],
+"au": [
+"li|l",
+"wu|q",
+"lu|y",
+"o'brien|k",
+"zhang|b",
+"zhou|t",
+"tong|j",
+"zhang|d",
+"lei|y",
+"tang|h",
+"li|h",
+"xu|z",
+"huang|y",
+"hu|y",
+"zhou|y",
+"lin|f",
+"hong|n",
+"jiang|y",
+"wang|f",
+"bian|j",
+"xu|h",
+"chen|y",
+"williamson|j",
+"wolk|d",
+"asch|d"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"drug repurposing",
+"randomised"
+],
+"relevance": 3,
+"why": "Target trial emulation (TTE) provides a rigorous framework for estimating causal effects from observational real-world data by mimicking key design elements of randomised controlled trials. However, stringent eligibility criteria often yield small analytical cohorts even within large data networks, motivating the need…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1016/j.landig.2026.101034",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43148321",
+"pmid": "43148321",
+"doi": "10.1016/j.biopha.2026.120111",
+"title": "Intranasal cannabidiol restricts glioblastoma progression and remodels the intratumoral microbiome and granulocytic microenvironment.",
+"authors": "Wang LP, Bhandari B, Naeini SE, … Baban B",
+"journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+"journal_iso": "Biomed Pharmacother",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.biopha.2026.120111"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43148321/"
+}
+],
+"au": [
+"wang|l",
+"bhandari|b",
+"naeini|s",
+"earwood|j",
+"marshall|b",
+"wakade|c",
+"el-marakby|a",
+"yu|j",
+"arbab|a",
+"el|s",
+"baban|b"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"randomized"
+],
+"relevance": 3,
+"why": "Glioblastoma (GBM) remains refractory to standard therapies, driven by a profoundly immunosuppressive tumor microenvironment (TME) and restricted blood-brain barrier drug penetration. While intranasal delivery offers direct nose-to-brain access for lipophilic therapeutics, its impact on the intratumoral microbial and…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1016/j.biopha.2026.120111",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43147460",
+"pmid": "43147460",
+"doi": "10.1007/s12031-026-02621-x",
+"title": "Decoding the Neuroimmune Interface: Emerging Mechanisms Linking Chronic Neuroinflammation to Cognitive Decline Across Neurodegenerative Disorders.",
+"authors": "Martins IJ, Hazra M",
+"journal": "Journal of molecular neuroscience",
+"journal_iso": "J Mol Neurosci",
+"date": "2026-12-07",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s12031-026-02621-x"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43147460/"
+}
+],
+"au": [
+"martins|i",
+"hazra|m"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson",
+"trem2"
+],
+"relevance": 3,
+"why": "Chronic neuroinflammation is increasingly recognized as an important component associated with cognitive decline across neurodegenerative disorders, involving complex interactions among immune dysregulation, synaptic dysfunction, neuronal vulnerability, and network alterations. Although Alzheimer's disease,…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08"
+},
+{
+"id": "pmid-43147459",
+"pmid": "43147459",
+"doi": "10.1007/s12010-026-06017-w",
+"title": "Antioxidant and Neuroprotective Effects of Aegle Marmelos Twig Protein Fraction in H₂O₂-Stressed Zebrafish and In Silico Identification of a MAO-B-Targeting Peptide.",
+"authors": "Gunasekaran M, Balachandran L, R M SK",
+"journal": "Applied biochemistry and biotechnology",
+"journal_iso": "Appl Biochem Biotechnol",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s12010-026-06017-w"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43147459/"
+}
+],
+"au": [
+"gunasekaran|m",
+"balachandran|l",
+"r m|s"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"bbb",
+"parkinson"
+],
+"relevance": 3,
+"why": "Oxidative stress, a primary concerns in neurodegenerative disorder such as parkinson, Alzheimer, glioblastoma and others, highlighting the identification of novel neuroprotective molecules in restoring redox balance and neuronal functional protection. The present study investigated the antioxidant and neuroprotective…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08"
+},
+{
 "id": "pmid-43145994",
 "pmid": "43145994",
 "doi": "10.1002/glia.70260",
@@ -521,6 +1346,315 @@ window.PAPER_RADAR_DATA = {
 "addedAt": "2026-12-07",
 "source": "auto",
 "oaChecked": "2026-12-07"
+},
+{
+"id": "pmid-43149342",
+"pmid": "43149342",
+"doi": "10.1523/jneurosci.2189-25.2026",
+"title": "Live imaging of central nervous system toxicity under hyperbaric oxygen.",
+"authors": "Hallakoun A, Forer D, Rabinovitz R, … Appelbaum L",
+"journal": "The Journal of neuroscience",
+"journal_iso": "J Neurosci",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1523/jneurosci.2189-25.2026"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43149342/"
+}
+],
+"au": [
+"hallakoun|a",
+"forer|d",
+"rabinovitz|r",
+"levy|b",
+"rozenblat|r",
+"arieli|y",
+"appelbaum|l"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Oxygen is essential for cellular respiration, yet exposure to high partial pressures (pO₂) can induce central nervous system oxygen toxicity (CNS-OT), a life-threatening condition marked by seizures and loss of consciousness. While divers and patients receiving hyperbaric oxygen (HBO) therapy are at risk, the…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1523/jneurosci.2189-25.2026",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43148565",
+"pmid": "43148565",
+"doi": "10.1016/j.cell.2026.11.019",
+"title": "Engineered T cells extensively populate the healthy brain via calibrated signaling.",
+"authors": "Xie WH, Negahban M, Goktas S, … Yang AC",
+"journal": "Cell",
+"journal_iso": "Cell",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.cell.2026.11.019"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43148565/"
+}
+],
+"au": [
+"xie|w",
+"negahban|m",
+"goktas|s",
+"wen|x",
+"nyberg|w",
+"ding|b",
+"oberhauser|j",
+"pennacchio|a",
+"steele|m",
+"schneider|a",
+"wang|c",
+"kortleve|d",
+"khan|s",
+"kono|e",
+"akula|a",
+"jung|h",
+"dinh|l",
+"domke|l",
+"lo|i",
+"simms|j",
+"yang|m",
+"perla|d",
+"bangera|s",
+"lauderdale|k",
+"palop|j",
+"okada|h",
+"tang|q",
+"marson|a",
+"carnevale|j",
+"eyquem|j",
+"yang|a"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Long considered immune-privileged, the central nervous system (CNS) restricts T cell accumulation through mechanisms that remain incompletely understood. Here, we show that T cell scarcity in the brain parenchyma is governed by a persistence checkpoint that selectively permits stem-like memory T cell states. We…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1016/j.cell.2026.11.019",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43148019",
+"pmid": "43148019",
+"doi": "10.1073/pnas.2632220123",
+"title": "Functional landscape of enhancers that control the blood-brain barrier.",
+"authors": "Li Z, Smallwood PM, Wang Y, Nathans J",
+"journal": "Proceedings of the National Academy of Sciences of the United States of America",
+"journal_iso": "Proc Natl Acad Sci U S A",
+"date": "2026-12-07",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1073/pnas.2632220123"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43148019/"
+}
+],
+"au": [
+"li|z",
+"smallwood|p",
+"wang|y",
+"nathans|j"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Cis-regulatory elements (CREs) that control of the blood-brain barrier (BBB) transcriptional program have been studied by transducing candidate CREs together with a GFP reporter into mouse brain endothelial cells (ECs) in vivo using recombinant Adeno-Associated Viruses (rAAVs). 14/55 DNA segments encompassing regions…",
+"addedAt": "2026-12-08",
+"source": "auto",
+"oaChecked": "2026-12-08",
+"oa": {
+"url": "https://doi.org/10.1073/pnas.2632220123",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.03.770215",
+"doi": "10.64898/2026.12.03.770215",
+"title": "From Property Control to Family-Targeted Domain Recovery in Language-Model Protein Generation",
+"authors": "Bayat, S., Bayat, P., Bateni, F., … Anand, C.",
+"journal": "bioRxiv",
+"date": "2026-12-07",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioinformatics",
+"version": "1",
+"au": [
+"bayat|s",
+"bayat|p",
+"bateni|f",
+"geraili|a",
+"nouredanesh|m",
+"pardee|k",
+"anand|c"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770215v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770215v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"aria"
+],
+"relevance": 2,
+"why": "Protein language models can generate plausible sequences, but reliable control over multiple user-specified properties remains limited. We present Aria, which tunes Llama-3.1-8B-Instruct on ~350k Swiss-Prot proteins described by a random subset of thirteen physicochemical, developability, structural, and functional…",
+"addedAt": "2026-12-08",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.04.771434",
+"doi": "10.64898/2026.12.04.771434",
+"title": "Parkinson's disease-associated VPS35 D620N alters antigen presentation machinery, inflammatory responses, and lipid homeostasis in human iPSC-derived microglia",
+"authors": "Boumpoureka, I., Le Bars, S., Casadei, N., … Krueger, R.",
+"journal": "bioRxiv",
+"date": "2026-12-07",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "immunology",
+"version": "1",
+"au": [
+"boumpoureka|i",
+"le bars|s",
+"casadei|n",
+"tziortziou|m",
+"tiberi|a",
+"gruenewald|a",
+"glaab|e",
+"mellick|g",
+"vandenberghe|w",
+"gorgogietas|v",
+"krueger|r"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771434v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771434v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"ipsc",
+"parkinson"
+],
+"relevance": 2,
+"why": "Background: The D620N mutation in VPS35, a core component of the retromer complex, causes autosomal dominant Parkinson's disease (PD) and is the only VPS35 variant with confirmed pathogenicity. Although VPS35 D620N has been associated with altered endosomal trafficking and increased LRRK2 kinase activity, its…",
+"addedAt": "2026-12-08",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.03.770735",
+"doi": "10.64898/2026.12.03.770735",
+"title": "A non-metabolic role for the glucose transporter GLUT1 in N-Cadherin-dependent adhesion and fate in human radial glia.",
+"authors": "Al Naama, N., Yatskar, N., Wang, C., … Pearson, C. A.",
+"journal": "bioRxiv",
+"date": "2026-12-07",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "developmental biology",
+"version": "1",
+"au": [
+"al naama|n",
+"yatskar|n",
+"wang|c",
+"dyevich|c",
+"fogelman|i",
+"mankaliye|b",
+"singh|s",
+"izumi|a",
+"quaranta|c",
+"graf|r",
+"kriegstein|a",
+"andrews|m",
+"ross|m",
+"pearson|c"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770735v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770735v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"organoid",
+"randomized"
+],
+"relevance": 2,
+"why": "Glucose transporter 1 (GLUT1) is best known for its role in cellular metabolism, yet whether it contributes to cell-fate decisions through non-metabolic mechanisms is unexamined. We found that GLUT1, a canonical glucose transporter, localizes to adherens junctions in apical radial glia (aRG) in the human fetal cortex…",
+"addedAt": "2026-12-08",
+"source": "auto"
 },
 {
 "id": "pmid-43143727",
