@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-08",
-"lastRunAdded": 21,
-"total": 2438,
+"lastCurated": "2026-12-09",
+"lastRunAdded": 35,
+"total": 2473,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,668 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43157087",
+"pmid": "43157087",
+"doi": "10.3389/fimmu.2026.1975066",
+"title": "Coupled glymphatic-meningeal lymphatic dysfunction in Alzheimer's disease: mechanisms, gaps and therapeutic opportunities.",
+"authors": "Dey S, Rachamala HK, Angom RS, Marepally S",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-09",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1975066"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43157087/"
+}
+],
+"au": [
+"dey|s",
+"rachamala|h",
+"angom|r",
+"marepally|s"
+],
+"topics": [
+"adtx",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aquaporin-4",
+"glymphatic",
+"meningeal lymphatic",
+"trem2"
+],
+"relevance": 5,
+"why": "Amyloid-β (Aβ) and tau protein aggregation, in combination with neuroimmune dysregulation, synaptic dysfunction and white matter injury, are prominent pathological hallmarks of Alzheimer's disease (AD). Recent evidence implicates the glymphatic-meningeal lymphatic axis as a critical interface in the interplay between…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1975066/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43158149",
+"pmid": "43158149",
+"doi": "10.1177/13872877261513170",
+"title": "White matter free water in Alzheimer's disease with and without cerebral amyloid angiopathy.",
+"authors": "Laishram D, Du G, Kanekar S, Nagaraja N",
+"journal": "Journal of Alzheimer's disease",
+"journal_iso": "J Alzheimers Dis",
+"date": "2026-12-09",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/13872877261513170"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43158149/"
+}
+],
+"au": [
+"laishram|d",
+"du|g",
+"kanekar|s",
+"nagaraja|n"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"apoe ε4",
+"cerebral amyloid angiopathy",
+"small vessel disease"
+],
+"relevance": 4,
+"why": "BackgroundCerebral amyloid angiopathy (CAA) frequently coexists with Alzheimer's disease (AD). Free water (FW) is a sensitive marker of white matter injury in AD and small vessel disease.ObjectiveTo determine whether FW is elevated in AD and can distinguish AD with CAA from AD without CAA.MethodsFW was measured in…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "pmid-43157906",
+"pmid": "43157906",
+"doi": "10.1161/strokeaha.126.057144",
+"title": "Reframing Central Nervous System Immune Privilege: Implications of Meningeal-Calvarial Immune Crosstalk in Stroke.",
+"authors": "Brewster A, Aguillard AM, Xiang Z, Wolfe SQ",
+"journal": "Stroke",
+"journal_iso": "Stroke",
+"date": "2026-12-09",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1161/strokeaha.126.057144"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43157906/"
+}
+],
+"au": [
+"brewster|a",
+"aguillard|a",
+"xiang|z",
+"wolfe|s"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"blood-brain barrier",
+"glymphatic",
+"meningeal lymphatic"
+],
+"relevance": 4,
+"why": "The concept of immune privilege has long been the framework through which immunologically isolated organ systems, such as the central nervous system, have been understood. The blood-brain barrier, blood-cerebrospinal fluid barrier, and meningeal lymphatic or glymphatic structures compose an integrated system between…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "pmid-43155866",
+"pmid": "43155866",
+"doi": "10.2174/0109298673546070261130175957",
+"title": "Therapeutic Perspectives of Hesperetin in Neurodegenerative Diseases.",
+"authors": "Taheri M, Roghani M",
+"journal": "Current medicinal chemistry",
+"journal_iso": "Curr Med Chem",
+"date": "2026-12-09",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2174/0109298673546070261130175957"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43155866/"
+}
+],
+"au": [
+"taheri|m",
+"roghani|m"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson",
+"permeability"
+],
+"relevance": 4,
+"why": "Neurodegenerative diseases are characterized by progressive neuronal loss driven by neuroinflammation, oxidative stress, protein aggregation, and mitochondrial dysfunction. Current treatments lack disease-modifying efficacy, necessitating the development of novel multifunctional agents. Hesperetin, a flavonoid…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "biorxiv-10.64898_2026.12.07.771569",
+"doi": "10.64898/2026.12.07.771569",
+"title": "TfR-shuttling of Aβ antibodies enhances recruitment of microglia to parenchymal amyloid plaques",
+"authors": "Serweta, A. K., Clarke, M. M., Katrukha, E. A., … Kapitein, L. C.",
+"journal": "bioRxiv",
+"date": "2026-12-09",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"serweta|a",
+"clarke|m",
+"katrukha|e",
+"wolf|a",
+"o'brien|n",
+"bandinelli|s",
+"janssen|n",
+"langen|u",
+"niewoehner|j",
+"smal|i",
+"villasenor|r",
+"kapitein|l"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771569v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771569v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"tfr"
+],
+"relevance": 4,
+"why": "Transferrin Receptor (TfR)-shuttling promotes transport of amyloid-targeting monoclonal antibodies (mAb) across the blood-brain barrier, yet how shuttling changes engagement with amyloid plaques and microglia is unknown. Here we combined light-sheet and super-resolution microscopy to determine the fate of a shuttled…",
+"addedAt": "2026-12-09",
+"source": "auto"
+},
+{
+"id": "pmid-43158634",
+"pmid": "43158634",
+"doi": "10.1002/ardp.70390",
+"title": "Sulfur-Containing Heterocyclic Scaffolds as Cholinesterase Inhibitors in Alzheimer's Disease: Recent Advances and SAR Studies.",
+"authors": "Rakesh KP, Chauhan S, Patre S, … Syed R",
+"journal": "Archiv der Pharmazie",
+"journal_iso": "Arch Pharm (Weinheim)",
+"date": "2026-12-09",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/ardp.70390"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43158634/"
+}
+],
+"au": [
+"rakesh|k",
+"chauhan|s",
+"patre|s",
+"kurre|r",
+"syed|r"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder characterized by cognitive decline and memory impairment. Inhibition of acetylcholinesterase (AChE) and butyrylcholinesterase (BuChE) remains an important therapeutic strategy for symptomatic management. Sulfur-containing heterocyclic scaffolds,…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "pmid-43158317",
+"pmid": "43158317",
+"doi": "10.1093/bioinformatics/btag926",
+"title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery.",
+"authors": "Matsumoto N, Choi H, Freda PJ, … Moore JH",
+"journal": "Bioinformatics (Oxford, England)",
+"journal_iso": "Bioinformatics",
+"date": "2026-12-09",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1093/bioinformatics/btag926"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43158317/"
+}
+],
+"au": [
+"matsumoto|n",
+"choi|h",
+"freda|p",
+"orlenko|a",
+"venkatesan|m",
+"hernandez|m",
+"wang|z",
+"moore|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"drug repurposing",
+"randomized"
+],
+"relevance": 3,
+"why": "As biomedical datasets and knowledge graphs continue to grow in size, complexity, and heterogeneity, navigating and extracting actionable insights from them presents a major bottleneck for researchers. There is a clear need for autonomous analytical solutions that can utilize recent advancements in agentic AI such as…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "pmid-43157602",
+"pmid": "43157602",
+"doi": "10.1093/braincomms/fcag471",
+"title": "Interleukin-6 receptor blockade protects the blood-brain barrier in ischaemic stroke.",
+"authors": "Chu X, Fang M, Wu D, … Wu C",
+"journal": "Brain communications",
+"journal_iso": "Brain Commun",
+"date": "2026-12-09",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1093/braincomms/fcag471"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43157602/"
+}
+],
+"au": [
+"chu|x",
+"fang|m",
+"wu|d",
+"liu|j",
+"fu|y",
+"chen|x",
+"qiu|j",
+"zhou|c",
+"ge|y",
+"wu|y",
+"yao|l",
+"ji|x",
+"lan|j",
+"wu|c"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"placebo",
+"tight junction"
+],
+"relevance": 3,
+"why": "Neuroinflammation driven by interleukin-6 (IL-6) contributes to poor outcomes in acute ischaemic stroke. We hypothesized that blockade of the IL-6 receptor (IL-6R) attenuated ischaemic brain injury by decreasing neutrophil extracellular traps (NETs), thereby preserving blood-brain barrier integrity. To test this…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcag471/74447006/fcag471.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43157278",
+"pmid": "43157278",
+"doi": "10.2147/dddt.s652321",
+"title": "Isatin-Oxadiazole-Triazole Hybrids as Dual GSK-3β/BACE-1 Inhibitors: Design, Synthesis, Biological Evaluation, and Molecular Docking Insights.",
+"authors": "Eldehna WM, Tawfik DA, Elsayed ZM, … Tawfik HO",
+"journal": "Drug design, development and therapy",
+"journal_iso": "Drug Des Devel Ther",
+"date": "2026-12-09",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2147/dddt.s652321"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43157278/"
+}
+],
+"au": [
+"eldehna|w",
+"tawfik|d",
+"elsayed|z",
+"elnagar|m",
+"khaleel|e",
+"abosalim|h",
+"negmeldin|a",
+"el hassab|m",
+"tawfik|h"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Alzheimer's disease is a multifactorial disorder, which limits the effectiveness of single-target therapies and highlights the value of small molecules capable of simultaneously modulating tau- and amyloid-related pathways. A focused series of seven isatin-1,3,4-oxadiazole-1,2,3-triazole hybrids (9a-g) was designed…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.dovepress.com/article/download/123203",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43157243",
+"pmid": "43157243",
+"doi": "10.2147/ijgm.s662239",
+"title": "MRI-Derived Markers for Glymphatic Assessment in Alzheimer's Disease: A Narrative Review of Measured Constructs, Interpretive Limitations, and Levels of Clinical Validation.",
+"authors": "He J, Guo Z",
+"journal": "International journal of general medicine",
+"journal_iso": "Int J Gen Med",
+"date": "2026-12-09",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2147/ijgm.s662239"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43157243/"
+}
+],
+"au": [
+"he|j",
+"guo|z"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic",
+"perivascular spaces"
+],
+"relevance": 3,
+"why": "The glymphatic system (GS) is a brain-wide pathway involved in the clearance of metabolic waste, and its dysfunction has been associated with impaired clearance of pathological products in Alzheimer's disease (AD). This narrative review synthesizes evidence from a prespecified search of five databases covering…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.dovepress.com/article/download/123235",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43157085",
+"pmid": "43157085",
+"doi": "10.3389/fphar.2026.1940751",
+"title": "Pathological mechanisms and therapeutic strategies for cerebral ischemia-reperfusion injury: a review of current status, challenges, and future perspectives.",
+"authors": "Wang L, Xie M, Hu R, … Liu X",
+"journal": "Frontiers in pharmacology",
+"journal_iso": "Front Pharmacol",
+"date": "2026-12-09",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fphar.2026.1940751"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43157085/"
+}
+],
+"au": [
+"wang|l",
+"xie|m",
+"hu|r",
+"hu|q",
+"luo|y",
+"lv|m",
+"li|y",
+"xiang|y",
+"liu|x"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"cerebral blood flow",
+"gene therapy"
+],
+"relevance": 3,
+"why": "Cerebral ischemia-reperfusion injury (CIRI) constitutes a secondary pathology in ischemic stroke (IS), with its underlying mechanisms encompassing oxidative stress, hyperactivated inflammatory responses, calcium overload, excitatory amino acid toxicity, cellular death, and blood-brain barrier (BBB) disruption.…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1940751/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43156550",
+"pmid": "43156550",
+"doi": "10.3389/fnins.2026.1902263",
+"title": "Detection rate and clinical relevance of cerebral microbleeds in early detection of cerebral small vessel disease: 3.0T MRI versus multi-detector CT.",
+"authors": "Yang W, Wu X",
+"journal": "Frontiers in neuroscience",
+"journal_iso": "Front Neurosci",
+"date": "2026-12-09",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnins.2026.1902263"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43156550/"
+}
+],
+"au": [
+"yang|w",
+"wu|x"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"microbleed",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "Cerebral microbleeds (CMBs) are a core imaging marker of cerebral small vessel disease (CSVD). Early recognition of CMBs is important for delaying the progression of cognitive impairment. Although multi-detector computed tomography (MDCT) is widely used for initial brain screening, its performance in detecting CMBs…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1902263/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43156285",
+"pmid": "43156285",
+"doi": "10.1002/anie.8344680",
+"title": "Autonomous Artificial Mitochondria With Extracellular ATP Generation Reprograms the Immunosuppressive Glioblastoma Microenvironment.",
+"authors": "Liu M, Chen Y, Si T, … He Q",
+"journal": "Angewandte Chemie (International ed. in English)",
+"journal_iso": "Angew Chem Int Ed Engl",
+"date": "2026-12-09",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/anie.8344680"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43156285/"
+}
+],
+"au": [
+"liu|m",
+"chen|y",
+"si|t",
+"mao|m",
+"he|q"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"transcytosis"
+],
+"relevance": 3,
+"why": "Glioblastoma immunotherapy has emerged as a crucial therapeutic modality, yet its clinical benefit remains limited due to the highly immunosuppressive glioma microenvironment (GME). As a pivotal immunostimulatory signal for reshaping the GME, extracellular adenosine triphosphate (eATP) has not yet been exploited by…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "pmid-43157054",
+"pmid": "43157054",
+"doi": "10.3389/fimmu.2026.1994274",
+"title": "Autoinflammatory encephalopathy: a proposed conceptual framework for innate immune-mediated brain disorders.",
+"authors": "Geng C, Zhang Y, Peng F, … Guan H",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-09",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1994274"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43157054/"
+}
+],
+"au": [
+"geng|c",
+"zhang|y",
+"peng|f",
+"ren|x",
+"guo|s",
+"li|w",
+"bu|h",
+"chen|x",
+"wang|j",
+"guan|h"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Autoinflammatory encephalopathy is a proposed conceptual framework linking dysregulated innate immunity to brain dysfunction across heterogeneous clinical settings. Although infectious and autoimmune encephalitis provide established diagnostic frameworks, some inflammatory encephalopathies are incompletely explained…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1994274/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
 {
 "id": "biorxiv-10.64898_2026.12.04.771231",
 "doi": "10.64898/2026.12.04.771231",
@@ -72,6 +734,109 @@ window.PAPER_RADAR_DATA = {
 "why": "Harnessing transferrin receptor (TfR) and its transport mechanisms has transformed drug delivery across the blood-brain barrier (BBB). To further improve central nervous system (CNS) specificity and exposure and peripheral safety, next-generation delivery technologies require the identification of novel brain…",
 "addedAt": "2026-12-08",
 "source": "auto"
+},
+{
+"id": "pmid-43151401",
+"pmid": "43151401",
+"doi": "10.3389/fnins.2026.2007926",
+"title": "Heart-brain axis regulation in vascular mild cognitive impairment.",
+"authors": "Cai M, Zhong L, Liu L, … Xiang L",
+"journal": "Frontiers in neuroscience",
+"journal_iso": "Front Neurosci",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnins.2026.2007926"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151401/"
+}
+],
+"au": [
+"cai|m",
+"zhong|l",
+"liu|l",
+"li|f",
+"lu|w",
+"tian|l",
+"su|z",
+"jiang|z",
+"wang|t",
+"xiang|l"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit",
+"small vessel disease",
+"vascular cognitive impairment"
+],
+"relevance": 5,
+"why": "Vascular mild cognitive impairment (VaMCI) represents a mild stage of vascular cognitive impairment characterized by cognitive deficits associated with cerebrovascular pathology and largely preserved functional independence. Cerebral small vessel disease, neurovascular unit (NVU) dysfunction, and chronic cerebral…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.2007926/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43154379",
+"pmid": "43154379",
+"doi": "10.1016/j.neuroscience.2026.12.009",
+"title": "Endogenous α-synuclein and glial responses to chronic acetazolamide or TGN-020 treatment in mice: Partial phenotypic overlap with Aqp4 deficiency.",
+"authors": "Li S, Pan Y, Liu H, … Fan Y",
+"journal": "Neuroscience",
+"journal_iso": "Neuroscience",
+"date": "2026-12-08",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.neuroscience.2026.12.009"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43154379/"
+}
+],
+"au": [
+"li|s",
+"pan|y",
+"liu|h",
+"li|y",
+"chen|q",
+"fan|y"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aqp4",
+"glymphatic"
+],
+"relevance": 4,
+"why": "Aquaporin-4 (AQP4) contributes to perivascular fluid exchange in the glymphatic system, a potential route for extracellular α-synuclein (α-Syn) clearance. We asked whether chronic exposure to acetazolamide (AZA), which reduces cerebrospinal fluid secretion, or TGN-020, used experimentally to study AQP4-related water…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://doi.org/10.2139/ssrn.7417889",
+"pdf": false,
+"status": "green"
+}
 },
 {
 "id": "pmid-43151115",
@@ -226,6 +991,578 @@ window.PAPER_RADAR_DATA = {
 "source": "auto"
 },
 {
+"id": "pmid-43154207",
+"pmid": "43154207",
+"doi": "10.1016/j.jconrel.2026.115614",
+"title": "Long-acting drug delivery systems for the treatment of central nervous system diseases.",
+"authors": "Guo M, Liu Z",
+"journal": "Journal of controlled release",
+"journal_iso": "J Control Release",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jconrel.2026.115614"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43154207/"
+}
+],
+"au": [
+"guo|m",
+"liu|z"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"nanoparticle",
+"parkinson"
+],
+"relevance": 3,
+"why": "The treatment of central nervous system (CNS) diseases continues to face fundamental challenges, notably poor drug penetration across the blood-brain barrier (BBB), short therapeutic half-lives, and suboptimal patient adherence. Long-acting drug delivery systems (LADDS) have emerged as a transformative strategy to…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "pmid-43153724",
+"pmid": "43153724",
+"doi": "10.1016/j.biomaterials.2026.124822",
+"title": "Ultrasound-activated piezoelectric MoS2 nanoflower-microbubble biointerfaces for epilepsy neuromodulation.",
+"authors": "Fan CH, Chou MH, Joshi R, … Yeh CK",
+"journal": "Biomaterials",
+"journal_iso": "Biomaterials",
+"date": "2026-12-08",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.biomaterials.2026.124822"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43153724/"
+}
+],
+"au": [
+"fan|c",
+"chou|m",
+"joshi|r",
+"ray|m",
+"chiang|p",
+"liao|l",
+"lin|z",
+"yeh|c"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"focused ultrasound",
+"nanoparticle"
+],
+"relevance": 3,
+"why": "Drug-resistant epilepsy requires precise noninvasive neuromodulation strategies that circumvent the risks of surgical resection and viral gene delivery. Here we present a novel platform utilizing piezoelectric molybdenum disulfide nanoflowers (MoS2 NFs) conjugated to lipid microbubbles (MoS2-MBs). This system operates…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "pmid-43152798",
+"pmid": "43152798",
+"doi": "10.25259/ijmr_317_2026",
+"title": "The bidirectional relationship between sleep and cognition in stroke recovery: A narrative review.",
+"authors": "Mythirayee S, Roy P, Kumar KJ, Srijithesh PR",
+"journal": "The Indian journal of medical research",
+"journal_iso": "Indian J Med Res",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.25259/ijmr_317_2026"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43152798/"
+}
+],
+"au": [
+"mythirayee|s",
+"roy|p",
+"kumar|k",
+"srijithesh|p"
+],
+"topics": [
+"adtx",
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"randomised"
+],
+"relevance": 3,
+"why": "The relationship between sleep disorder and cognitive impairment and stroke forms an interrelationship that impacts stroke outcomes. This narrative review aggregates evidence for a bidirectional relationship between sleep and cognition in stroke. An extensive search of PubMed, Scopus, and ScienceDirect was conducted…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://ijmr.org.in/content/175/2026/0/1/pdf/IJMR_317_2026.pdf",
+"pdf": true,
+"status": "diamond"
+}
+},
+{
+"id": "pmid-43152047",
+"pmid": "43152047",
+"doi": "10.2147/jir.s658916",
+"title": "Bridging the Gut-Brain Axis and Alzheimer's Disease: Role of Gut Microbiota and Traditional Chinese Medicine.",
+"authors": "Lu J, Tang X, Xu H, … Li H",
+"journal": "Journal of inflammation research",
+"journal_iso": "J Inflamm Res",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2147/jir.s658916"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43152047/"
+}
+],
+"au": [
+"lu|j",
+"tang|x",
+"xu|h",
+"guan|y",
+"han|s",
+"li|h"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"permeability",
+"randomized"
+],
+"relevance": 3,
+"why": "Alzheimer's disease (AD) is a complex neurodegenerative disorder whose pathogenesis involves multiple factors, including gut microbiota dysbiosis. This review critically examines the current evidence for Traditional Chinese Medicine (TCM) as a modulator of the microbiota-gut-brain axis in AD, synthesizing mechanistic…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.dovepress.com/article/download/123151",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43151791",
+"pmid": "43151791",
+"doi": "10.1039/d6ra06778f",
+"title": "Rational design, synthesis, biological evaluation, and molecular modeling of novel dispirooxindole-pyrrolidine conjugates as multifunctional anti-Alzheimer candidates with anticholinesterase and radical scavenging activities.",
+"authors": "Mohamed NM, Abdelglil MI, El-Shiekh RA, … Srour AM",
+"journal": "RSC advances",
+"journal_iso": "RSC Adv",
+"date": "2026-12-08",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1039/d6ra06778f"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151791/"
+}
+],
+"au": [
+"mohamed|n",
+"abdelglil|m",
+"el-shiekh|r",
+"sabry|e",
+"saleh|m",
+"saleh|a",
+"zarie|e",
+"srour|a"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "To address the need for multi-target small-molecule approaches in neurodegenerative research, we designed and synthesized a series of dispiro-dihydronaphthalene-pyrrolidine-indolinedione derivatives (4a-o) via a one-pot multicomponent approach. Systematic in vitro biological evaluation identified five key derivatives…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://pubs.rsc.org/ra/article-pdf/doi/10.1039/d6ra06778f/15225181/d6ra06778f.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43151783",
+"pmid": "43151783",
+"doi": "10.1002/ansa.70118",
+"title": "Metabolomics-Based UPLC‒qTOF‒MS/MS Analysis, Bioactivity and In Silico Assessments of Leaf Extracts From Three Mimusops Species: A Comparative Approach.",
+"authors": "Gamal El-Din MI, Youssef FS, Philo M, … Kroon PA",
+"journal": "Analytical science advances",
+"journal_iso": "Anal Sci Adv",
+"date": "2026-12-08",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/ansa.70118"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151783/"
+}
+],
+"au": [
+"gamal el-din|m",
+"youssef|f",
+"philo|m",
+"zengin|g",
+"ashour|m",
+"kroon|p"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Mimusops is a genus of around 40 edible plants, some of which are known for their nutritional value and diverse bioactivities. The current study aimed to compare the chemical metabolic profile and biological activities of two largely unstudied species, (M. obovata and M. caffra) and to compare these with the most…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ansa.70118",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43151735",
+"pmid": "43151735",
+"doi": "10.3389/fimmu.2026.2025132",
+"title": "Transarterial chemoembolization combined with systemic therapy for intermediate-stage hepatocellular carcinoma: immune remodeling and clinical translation.",
+"authors": "Li H, Weng SY, Kang WD, … Yang ZQ",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.2025132"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151735/"
+}
+],
+"au": [
+"li|h",
+"weng|s",
+"kang|w",
+"yan|z",
+"xi|j",
+"ye|c",
+"chen|b",
+"zhang|h",
+"li|w",
+"yang|z"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"pericyte",
+"phase iii",
+"trem2"
+],
+"relevance": 3,
+"why": "Transarterial chemoembolization (TACE) remains a standard treatment for intermediate-stage hepatocellular carcinoma (HCC), but residual tumors can develop an angiogenic and immunosuppressive microenvironment despite treatment-induced antigen release. This review links post-TACE immune remodeling to the clinical…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2025132/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43151692",
+"pmid": "43151692",
+"doi": "10.3389/fopht.2026.2025815",
+"title": "Glymphatic dysregulation in glaucoma: an updated review of mechanisms, evidence, and clinical translation.",
+"authors": "Gandhi S, Balas M, Mathew D",
+"journal": "Frontiers in ophthalmology",
+"journal_iso": "Front Ophthalmol (Lausanne)",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fopht.2026.2025815"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151692/"
+}
+],
+"au": [
+"gandhi|s",
+"balas|m",
+"mathew|d"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular spaces"
+],
+"relevance": 3,
+"why": "Glaucoma is a progressive optic neuropathy in which intraocular pressure is the most important modifiable risk factor, yet pressure alone does not explain disease onset or progression in all patients. The glymphatic hypothesis offers a complementary framework in which fluid and solute transport across the retina,…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/ophthalmology/articles/10.3389/fopht.2026.2025815/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43151556",
+"pmid": "43151556",
+"doi": "10.3389/fimmu.2026.2027045",
+"title": "The neuro-immune-glymphatic axis in the glioma microenvironment: mechanisms and therapeutic opportunities.",
+"authors": "Wang JB, Qu Y, Zhao QY, … Jin SB",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.2027045"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151556/"
+}
+],
+"au": [
+"wang|j",
+"qu|y",
+"zhao|q",
+"xiao|y",
+"yu|j",
+"li|m",
+"jin|s"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"meningeal lymphatic"
+],
+"relevance": 3,
+"why": "The glioma microenvironment is unique in that neural activity, glial responses and immune regulation are intertwined. Emerging evidence suggests that neurons interact with glioma cells and surrounding glial and immune cells, potentially influencing tumor growth and treatment responses. Neurons and their…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2027045/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43151433",
+"pmid": "43151433",
+"doi": "10.3389/fneur.2026.1978037",
+"title": "Trimethylamine N-oxide in neurological disorders: a review of its role as a gut microbiota-derived biomarker, neuroinflammatory mediator, and therapeutic target.",
+"authors": "Shi H, Chen Y, Cheng L, … Li Z",
+"journal": "Frontiers in neurology",
+"journal_iso": "Front Neurol",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fneur.2026.1978037"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151433/"
+}
+],
+"au": [
+"shi|h",
+"chen|y",
+"cheng|l",
+"mao|z",
+"xu|w",
+"li|z"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "Neurological disorders are regulated by multiple factors including genetics, environment and metabolic disorders, covering neurodegenerative diseases, cerebrovascular diseases and neuropsychiatric disorders. They are characterized by high morbidity, disability and mortality, and there is a lack of sensitive early…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1978037/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43151424",
+"pmid": "43151424",
+"doi": "10.3389/fnut.2026.1987727",
+"title": "Placental iron homeostasis and the regulation of fetal iron supply: uptake, storage, utilization, and export.",
+"authors": "Wu G, Zhang W, Xu H, Feng X",
+"journal": "Frontiers in nutrition",
+"journal_iso": "Front Nutr",
+"date": "2026-12-08",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnut.2026.1987727"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151424/"
+}
+],
+"au": [
+"wu|g",
+"zhang|w",
+"xu|h",
+"feng|x"
+],
+"topics": [
+"delivery"
+],
+"keywords": [
+"capillary",
+"transferrin receptor"
+],
+"relevance": 3,
+"why": "The placenta mediates iron transfer from the maternal circulation to the fetus to support fetal development throughout gestation. Some of this iron is deposited in fetal organs, particularly the liver, creating reserves that sustain postnatal growth and erythropoiesis. Once taken up by the syncytiotrophoblast, iron is…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1987727/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43151346",
+"pmid": "43151346",
+"doi": "10.1177/11795735261513893",
+"title": "The Glymphatic System in Demyelinating Diseases of the Central Nervous System: A Systematic Review and Meta-Analysis.",
+"authors": "Toubasi AA, Al-Sayegh TN",
+"journal": "Journal of central nervous system disease",
+"journal_iso": "J Cent Nerv Syst Dis",
+"date": "2026-12-08",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/11795735261513893"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43151346/"
+}
+],
+"au": [
+"toubasi|a",
+"al-sayegh|t"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "The most common demyelinating diseases of the central nervous system (CNS) are multiple sclerosis (MS), myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD), and neuromyelitis optica spectrum disorders (NMOSD). The glymphatic system has been implicated in several neurological diseases. However,…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09",
+"oa": {
+"url": "https://doi.org/10.1177/11795735261513893",
+"pdf": false,
+"status": "gold"
+}
+},
+{
 "id": "biorxiv-10.64898_2026.12.04.771431",
 "doi": "10.64898/2026.12.04.771431",
 "title": "Cadmium exposure induces Alzheimer's disease-associated pathology in human cerebral organoid-derived cultures",
@@ -270,6 +1607,355 @@ window.PAPER_RADAR_DATA = {
 "relevance": 2,
 "why": "Environmental exposure to cadmium (Cd), a neurotoxic heavy metal, has been associated with Alzheimer's disease (AD). However, the molecular mechanisms through which Cd contributes to AD remain understudied. Here, bulk RNA sequencing identified 4,445 upregulated and 638 downregulated genes when comparing CdCl2-treated…",
 "addedAt": "2026-12-08",
+"source": "auto"
+},
+{
+"id": "pmid-43152665",
+"pmid": "43152665",
+"doi": "10.1093/brain/awag318",
+"title": "Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers.",
+"authors": "Attarian S, Bernard E, Corcia P, … Lauria G",
+"journal": "Brain",
+"journal_iso": "Brain",
+"date": "2026-12-08",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1093/brain/awag318"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43152665/"
+}
+],
+"au": [
+"attarian|s",
+"bernard|e",
+"corcia|p",
+"boutoleau-bretonniere|c",
+"mandrioli|j",
+"filosto|m",
+"cintas|p",
+"morino|s",
+"dalla bella|e",
+"vizziello|m",
+"grapperon|a",
+"padovani|a",
+"tome|s",
+"salvi|e",
+"cattaneo|m",
+"marcuzzo|s",
+"perico|d",
+"de palma|a",
+"mauri|p",
+"leoni|v",
+"guedat|p",
+"miniou|p",
+"abgueguen|e",
+"lejeune|b",
+"grouin|j",
+"visbecq|a",
+"lauria|g"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"amyotrophic",
+"phase 2"
+],
+"relevance": 2,
+"why": "Treatment combining Riluzole and IFB-088 in bulbar Amyotrophic Lateral Sclerosis ((TRIALS); NCT05508074) was an international randomized, double-blind, placebo-controlled phase 2 study in patients with probable or definite bulbar-onset ALS on riluzole (100 mg/day) to test the safety and tolerability of icerguastat, a…",
+"addedAt": "2026-12-09",
+"source": "auto",
+"oaChecked": "2026-12-09"
+},
+{
+"id": "biorxiv-10.64898_2026.09.25.754519",
+"doi": "10.64898/2026.09.25.754519",
+"title": "Enabling subcellular DESI-MSI for broad adoption: Acquisition, analysis, and application",
+"authors": "Boehmler, D. J., Loth, M., Jin, X., … Weljie, A. M.",
+"journal": "bioRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "molecular biology",
+"version": "2",
+"au": [
+"boehmler|d",
+"loth|m",
+"jin|x",
+"zavriyev|a",
+"o'harrow|t",
+"hoang|g",
+"patel|o",
+"akhtar|f",
+"kain|p",
+"sengupta|a",
+"paschos|g",
+"weber|f",
+"gade|t",
+"fitzgerald|g",
+"li|m",
+"weljie|a"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.09.25.754519v2"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.09.25.754519v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic"
+],
+"relevance": 2,
+"why": "Subcellular mass spectrometry imaging is difficult to acquire and interpret. Here we combine a reversible modification of a commercial desorption electrospray ionization (DESI) source with open-source analysis in MSI.EAGLE. We acquire 2x2 m and, as proof-of-principle, 1x1 m pixels. Tissue-edge measurements detect no…",
+"addedAt": "2026-12-09",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.07.26355857",
+"doi": "10.64898/2026.12.07.26355857",
+"title": "A High-Affinity Peptide Nucleic Acid Aptamer Enables Cross-Platform Detection of TDP-43 from Cells to Biofluids",
+"authors": "Spence, H. M., Baklou, M., Waldron, F. M., … Gregory, J. M.",
+"journal": "medRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"spence|h",
+"baklou|m",
+"waldron|f",
+"taso|o",
+"shorthouse|a",
+"langerova|t",
+"dubinski|a",
+"roberts|k",
+"macleod|a",
+"zacco|e",
+"tartaglia|g",
+"llamas|f",
+"vallejo|m",
+"vande velde|c",
+"dall'angelo|s",
+"gregory|j"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26355857v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26355857v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"amyotrophic",
+"induced pluripotent"
+],
+"relevance": 2,
+"why": "TDP-43 aggregation is a defining pathological feature of amyotrophic lateral sclerosis (ALS) and related neurodegenerative diseases, yet its reliable detection across experimental systems remains challenging. Antibody-based approaches are limited by batch variability and epitope masking, often requiring antigen…",
+"addedAt": "2026-12-09",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.05.26369730",
+"doi": "10.64898/2026.12.05.26369730",
+"title": "Standardized Imaging-guided Contact Selection for Deep Brain Stimulation in Parkinson Disease: A Randomized Crossover Trial",
+"authors": "Brandt, G. A., Piotrowsky, L., Petry-Schmelzer, J. N., … Barbe, M. T.",
+"journal": "medRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"brandt|g",
+"piotrowsky|l",
+"petry-schmelzer|j",
+"van der linden|c",
+"schedlich-teufer|c",
+"visser-vandewalle|v",
+"fink|g",
+"dembek|t",
+"barbe|m"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369730v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369730v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"parkinson",
+"randomized"
+],
+"relevance": 2,
+"why": "Importance: Contact selection is a crucial programming step in subthalamic deep brain stimulation for Parkinson disease. Conventional monopolar review is demanding, time consuming, operator-dependent, and acute stimulation effects may not fully represent long-term benefits. Imaging-guided selection has been proposed…",
+"addedAt": "2026-12-09",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.06.26369763",
+"doi": "10.64898/2026.12.06.26369763",
+"title": "Feasibility of Home Based LSVT BIG Training on Quality of Life and Motor Function in Patients with Parkinson's Disease:A Randomized Controlled Feasibility Trial",
+"authors": "Xiu, L. X., Xu, X. J., Dong, X., … Xian, L. Z.",
+"journal": "medRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"xiu|l",
+"xu|x",
+"dong|x",
+"xue|l",
+"qi|l",
+"he|s",
+"wei|x",
+"xian|l"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369763v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369763v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"parkinson",
+"randomized"
+],
+"relevance": 2,
+"why": "Background:The LSVT BIG program is among the most effective amplitude based exercise interventions for Parkinson's disease(PD),yet its home based implementation has repeatedly fallen short of supervised results.A central reason is a perceptual one:many patients with PD cannot accurately sense how much they are…",
+"addedAt": "2026-12-09",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.07.26369854",
+"doi": "10.64898/2026.12.07.26369854",
+"title": "Insomnia, Synucleinopathy Risk, and Orexin Antagonist Treatment",
+"authors": "Sadeghian, S., Cheung, K., Vetter, K., … Howell, M.",
+"journal": "medRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"sadeghian|s",
+"cheung|k",
+"vetter|k",
+"ladner|k",
+"cai|d",
+"lucey|b",
+"zhang|b",
+"howell|m"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369854v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369854v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"parkinson"
+],
+"relevance": 2,
+"why": "Abstract Importance: Synucleinopathies, including Parkinson disease (PD), dementia with Lewy bodies (DLB), and rapid eye movement (REM) sleep behavior disorder (RBD), are characterized by alpha-synuclein aggregation. Sleep fragmentation and glymphatic dysfunction may accelerate this pathology. Dual orexin receptor…",
+"addedAt": "2026-12-09",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.06.26369768",
+"doi": "10.64898/2026.12.06.26369768",
+"title": "LSVT BIG Combined with Repetitive Transcranial Magnetic Stimulation for Gait Function and Neuroplasticity in Parkinson's Disease: A Randomized Controlled Trial",
+"authors": "Xu, X. J., Wei, X. C., Qi, L., … He, S. X.",
+"journal": "medRxiv",
+"date": "2026-12-08",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"xu|x",
+"wei|x",
+"qi|l",
+"xian|l",
+"xiu|l",
+"xue|l",
+"he|s"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369768v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369768v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"parkinson",
+"randomized"
+],
+"relevance": 2,
+"why": "Abstract Background: Gait disturbance is among the most disabling and treatment refractory motor symptoms of Parkinson's disease (PD). Stand alone LSVT BIG improves amplitude and gait performance, yet its benefits often attenuate after training ends, and the program does not directly address the cortical circuit…",
+"addedAt": "2026-12-09",
 "source": "auto"
 },
 {
