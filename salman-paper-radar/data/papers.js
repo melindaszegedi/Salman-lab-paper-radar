@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-11",
-"lastRunAdded": 30,
-"total": 2523,
+"lastCurated": "2026-12-12",
+"lastRunAdded": 14,
+"total": 2537,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,342 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43176617",
+"pmid": "43176617",
+"doi": "10.3390/cells15232186",
+"title": "Zebrafish as a Model for Sleep Regulation: Mechanistic Evidence and Limits of Therapeutic Inference.",
+"authors": "Tan X, Nong Z, Deng X, … Wang L",
+"journal": "Cells",
+"journal_iso": "Cells",
+"date": "2026-12-12",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3390/cells15232186"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43176617/"
+}
+],
+"au": [
+"tan|x",
+"nong|z",
+"deng|x",
+"zhang|j",
+"xie|c",
+"wang|l"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"randomized"
+],
+"relevance": 3,
+"why": "Zebrafish offer a scalable vertebrate system for dissecting the mechanisms that regulate sleep and behavioral states. Although several zebrafish behavioral states share selected features with sleep-wake regulation in other species, these behavioral states differ substantially from mammalian sleep-wake physiology and…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12",
+"oa": {
+"url": "https://www.mdpi.com/2073-4409/15/23/2186/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43176490",
+"pmid": "43176490",
+"doi": "10.3390/ijms272311053",
+"title": "Neuroprotective Mechanisms and Therapeutic Prospects of Ursodeoxycholic Acid and Tauroursodeoxycholic Acid in Neurodegenerative Diseases.",
+"authors": "Quan B, Wang Y, Zhang X, … Guo J",
+"journal": "International journal of molecular sciences",
+"journal_iso": "Int J Mol Sci",
+"date": "2026-12-12",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3390/ijms272311053"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43176490/"
+}
+],
+"au": [
+"quan|b",
+"wang|y",
+"zhang|x",
+"jin|x",
+"zheng|y",
+"guo|j"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "Neurodegenerative diseases (NDs) are a group of diseases characterized primarily by progressive neuronal damage and loss, mainly including Alzheimer's disease (AD), Parkinson's disease (PD), and Huntington's disease (HD). Although understanding of the pathogenesis of neurodegenerative diseases has continued to deepen…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12",
+"oa": {
+"url": "https://www.mdpi.com/1422-0067/27/23/11053/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43176470",
+"pmid": "43176470",
+"doi": "10.3390/ijms272311033",
+"title": "GLP-1 and GLP-1 Receptor Signaling in the Central Nervous System: Mechanisms and Therapeutic Translation.",
+"authors": "Zou Z, Zhou T",
+"journal": "International journal of molecular sciences",
+"journal_iso": "Int J Mol Sci",
+"date": "2026-12-12",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3390/ijms272311033"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43176470/"
+}
+],
+"au": [
+"zou|z",
+"zhou|t"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"glp-1",
+"parkinson"
+],
+"relevance": 3,
+"why": "Glucagon-like peptide-1 (GLP-1) is a nutrient-responsive incretin that also acts within the brain, where it couples peripheral metabolic state to neuronal, glial and vascular function. Brain-derived peptide, circulating physiological GLP-1 and pharmacological receptor agonism differ in origin, kinetics and access to…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12",
+"oa": {
+"url": "https://www.mdpi.com/1422-0067/27/23/11033/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43176179",
+"pmid": "43176179",
+"doi": "10.3390/ijms272310742",
+"title": "The A2A Adenosine Receptor in Multiple Sclerosis: Pathophysiological Mechanisms and Therapeutic Perspectives.",
+"authors": "Nigro M, Caldon F, Mele L, … Fernández M",
+"journal": "International journal of molecular sciences",
+"journal_iso": "Int J Mol Sci",
+"date": "2026-12-12",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3390/ijms272310742"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43176179/"
+}
+],
+"au": [
+"nigro|m",
+"caldon|f",
+"mele|l",
+"borea|p",
+"merighi|s",
+"gessi|s",
+"fernandez|m"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"blood-brain barrier",
+"glymphatic"
+],
+"relevance": 3,
+"why": "Multiple sclerosis (MS) is a chronic autoimmune disorder of the central nervous system (CNS) characterized by demyelination, neuroinflammation, and progressive neurodegeneration, with blood-brain barrier (BBB) disruption playing a central pathogenic role. The A2A adenosine receptor (A2AR), a G protein-coupled receptor…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12",
+"oa": {
+"url": "https://doi.org/10.3390/ijms272310742",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43174965",
+"pmid": "43174965",
+"doi": "10.3390/nu18233999",
+"title": "High-Fat Diet-Associated Constipation Is Accompanied by Gut Dysbiosis, Colonic Barrier and Aquaporin Loss, and Hippocampal Glial Responses in Mice.",
+"authors": "Nam HJ, Kang SJ, Song MK",
+"journal": "Nutrients",
+"journal_iso": "Nutrients",
+"date": "2026-12-12",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3390/nu18233999"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43174965/"
+}
+],
+"au": [
+"nam|h",
+"kang|s",
+"song|m"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aqp4",
+"tight junction"
+],
+"relevance": 3,
+"why": "Background/Objectives: High dietary fat intake is a modifiable risk factor for constipation. In mice, a high-fat diet (HFD) delays gastrointestinal transit, alters the gut microbiota, and independently induces hippocampal glial responses. This study aimed to characterize whether HFD-associated constipation is…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12",
+"oa": {
+"url": "https://www.mdpi.com/2072-6643/18/23/3999/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43174206",
+"pmid": "43174206",
+"doi": "10.3390/nano16231509",
+"title": "WP9QY and S8 Analog in Neuroinflammation.",
+"authors": "Janani S, Acquasaliente L, Abouzeid IA, … Di Liddo R",
+"journal": "Nanomaterials (Basel, Switzerland)",
+"journal_iso": "Nanomaterials (Basel)",
+"date": "2026-12-12",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3390/nano16231509"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43174206/"
+}
+],
+"au": [
+"janani|s",
+"acquasaliente|l",
+"abouzeid|i",
+"peggion|c",
+"di liddo|r"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "In the central nervous system (CNS), elevated concentrations of tumor necrosis factor-alpha (TNFα) drive pathological processes such as neuroinflammation, blood-brain barrier disruption, and neuronal damage. Although monoclonal antibodies and soluble receptors effectively target TNF-α signaling, their clinical utility…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12",
+"oa": {
+"url": "https://doi.org/10.3390/nano16231509",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.07.771217",
+"doi": "10.64898/2026.12.07.771217",
+"title": "APOE4 drives neutrophil immunometabolic dysfunction and bacterial infection susceptibility by impairing copper-glutathione homeostasis",
+"authors": "Millet, A., Areerasd, E. S., Neumann, N. M., … Tavazoie, S. F.",
+"journal": "bioRxiv",
+"date": "2026-12-12",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "immunology",
+"version": "1",
+"au": [
+"millet|a",
+"areerasd|e",
+"neumann|n",
+"wong|b",
+"alexeeva|v",
+"seltzer|e",
+"paulo|j",
+"gygi|s",
+"van der stegen|s",
+"tavazoie|s"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"ipsc"
+],
+"relevance": 3,
+"why": "Common variants of APOE are major risk factors for diverse diseases, including Alzheimer's disease and cancer progression, but the pathophysiological basis for these associations remains elusive. We report that the APOE4 variant reduces the abundance and function of neutrophils, essential mediators of innate pathogen…",
+"addedAt": "2026-12-12",
+"source": "auto"
+},
 {
 "id": "pmid-43169424",
 "pmid": "43169424",
@@ -163,6 +499,53 @@ window.PAPER_RADAR_DATA = {
 "pdf": true,
 "status": "gold"
 }
+},
+{
+"id": "pmid-43171819",
+"pmid": "43171819",
+"doi": "10.1016/j.tice.2026.104241",
+"title": "Chongming Yisun Decoction alleviates retinal neurovascular unit dysfunction following optic nerve injury in association with suppressed STAT3 hyperphosphorylation.",
+"authors": "Wu Q, Wang H, Liu H, … Jiang L",
+"journal": "Tissue & cell",
+"journal_iso": "Tissue Cell",
+"date": "2026-12-11",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tice.2026.104241"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43171819/"
+}
+],
+"au": [
+"wu|q",
+"wang|h",
+"liu|h",
+"zhang|l",
+"wei|q",
+"jiang|l"
+],
+"topics": [
+"bbb",
+"adtx",
+"glymph"
+],
+"keywords": [
+"aqp4",
+"neurovascular unit",
+"randomized",
+"tight junction"
+],
+"relevance": 4,
+"why": "To investigate the neuroprotective mechanism of Chongming Yisun Decoction (CMYS) in rats with traumatic optic neuropathy (TON). Wistar rats were randomized into six groups (n = 15 each): sham-operated, model, low/medium/high-dose CMYS, and AG490 groups. TON was induced via optic nerve transverse quantitative traction…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12"
 },
 {
 "id": "pmid-43170628",
@@ -623,6 +1006,194 @@ window.PAPER_RADAR_DATA = {
 "source": "auto"
 },
 {
+"id": "pmid-43172593",
+"pmid": "43172593",
+"doi": "10.1016/j.ijpharm.2026.127778",
+"title": "M4BBB: interpretable multimodal prediction of blood-brain barrier permeability.",
+"authors": "Liu X, Chen C, Zhong X, … Deng K",
+"journal": "International journal of pharmaceutics",
+"journal_iso": "Int J Pharm",
+"date": "2026-12-11",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.ijpharm.2026.127778"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43172593/"
+}
+],
+"au": [
+"liu|x",
+"chen|c",
+"zhong|x",
+"he|s",
+"zhang|t",
+"su|w",
+"yuan|s",
+"zhang|z",
+"jin|y",
+"lin|h",
+"yan|d",
+"deng|k"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Predicting blood-brain barrier (BBB) permeability is important for central nervous system (CNS) drug discovery, but experimental assays are costly and difficult to scale. We developed M4BBB, a multimodal framework that predicts BBB permeability from complementary molecular representations derived from SMILES. M4BBB…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12"
+},
+{
+"id": "pmid-43172077",
+"pmid": "43172077",
+"doi": "10.1016/j.ebiom.2026.106599",
+"title": "Circulating metabolites, dementia risk, and modifiable risk factors: a prospective cohort and Mendelian randomisation study.",
+"authors": "Liu Y, Abdolkarimi D, Gilchrist L, … Alzheimer's Disease Neuroimaging Initiative",
+"journal": "EBioMedicine",
+"journal_iso": "EBioMedicine",
+"date": "2026-12-11",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.ebiom.2026.106599"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43172077/"
+}
+],
+"au": [
+"liu|y",
+"abdolkarimi|d",
+"gilchrist|l",
+"calhas|s",
+"wretlind|a",
+"velayudhan|l",
+"ashton|n",
+"zetterberg|h",
+"waters|s",
+"legido-quigley|c",
+"marshall|c",
+"proitsi|p",
+"initiative|a"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"vascular dementia",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Dementia poses an escalating global health burden, yet its underlying mechanisms remain incompletely understood. In this prospective cohort study of 269,284 UK Biobank participants, we used Cox proportional hazards models with LASSO regularisation on 327 Nuclear Magnetic Resonance (NMR) metabolite measures (107…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12"
+},
+{
+"id": "pmid-43171940",
+"pmid": "43171940",
+"doi": "10.1016/j.ejmech.2026.119603",
+"title": "Small-molecule substrate mimetics and modulators of blood-brain barrier (BBB) transporters for neurodegenerative diseases.",
+"authors": "Xu Y, Liu J",
+"journal": "European journal of medicinal chemistry",
+"journal_iso": "Eur J Med Chem",
+"date": "2026-12-11",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.ejmech.2026.119603"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43171940/"
+}
+],
+"au": [
+"xu|y",
+"liu|j"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"brain delivery"
+],
+"relevance": 3,
+"why": "Neurodegenerative diseases (NDs) are a heterogeneous group of chronic, progressive disorders characterized by the selective vulnerability and loss of distinct neuronal populations, pathological protein aggregation, and synaptic dysfunction. Currently, clinical therapeutic modalities for NDs remain very limited, and a…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12"
+},
+{
+"id": "pmid-43171729",
+"pmid": "43171729",
+"doi": "10.1021/acsami.6c18603",
+"title": "Temozolomide Polymeric Prodrug Realizes Brain Targeted Delivery of MGMT siRNA to Combat Resistant Glioblastoma.",
+"authors": "Zhang D, Zhu J, He T, … Zou Y",
+"journal": "ACS applied materials & interfaces",
+"journal_iso": "ACS Appl Mater Interfaces",
+"date": "2026-12-11",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1021/acsami.6c18603"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43171729/"
+}
+],
+"au": [
+"zhang|d",
+"zhu|j",
+"he|t",
+"an|q",
+"quan|y",
+"ismail|m",
+"tang|w",
+"li|z",
+"zheng|m",
+"zou|y"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"nanoparticle",
+"permeability"
+],
+"relevance": 3,
+"why": "Glioblastoma multiforme (GBM) represents a relentlessly aggressive primary brain malignancy with a median overall survival of under 15 months. The poor prognosis of GBM is largely attributed to resistance against temozolomide (TMZ), the mainstay of first-line clinical chemotherapeutic agent that exerts antitumor…",
+"addedAt": "2026-12-12",
+"source": "auto",
+"oaChecked": "2026-12-12"
+},
+{
 "id": "pmid-43169701",
 "pmid": "43169701",
 "doi": "10.3389/fimmu.2026.1910755",
@@ -760,6 +1331,108 @@ window.PAPER_RADAR_DATA = {
 "relevance": 2,
 "why": "Single-cell brain atlases enable Alzheimer's disease (AD) drug repurposing, yet classifiers often assign sign-flipped weights to noise-canceling suppressor genes, inverting rankings. We present RescueNet, a four-stage, forward-consistent framework spanning seven cohorts (745 donors) and 2,082 multi-task donors.…",
 "addedAt": "2026-12-11",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.10.773027",
+"doi": "10.64898/2026.12.10.773027",
+"title": "Neutrophil JAK2 modulation improves Alzheimers disease (AD) outcomes in 3xTg female while worsening outcomes in 3xTg male.",
+"authors": "Feldmann, J. W., Woods, C., McGinnis, F., … Coulibaly, A. P.",
+"journal": "bioRxiv",
+"date": "2026-12-11",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"feldmann|j",
+"woods|c",
+"mcginnis|f",
+"tiu|a",
+"sati|n",
+"king|c",
+"weng|e",
+"coulibaly|a"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773027v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Neutrophils infiltrate the AD brain, contributing to blood-brain barrier disruption and neuroinflammation. Neutrophil depletion was shown to improve AD pathology. Our lab has recently shown that neutrophils from AD mice have impaired function; a phenomenon observed in neutrophils isolated from AD patients. Recently,…",
+"addedAt": "2026-12-12",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.09.26370105",
+"doi": "10.64898/2026.12.09.26370105",
+"title": "Beyond amyloid positivity: validation of published plasma p-tau217 cut-offs and the residual of p-tau217 relative to amyloid PET in a real-world memory clinic cohort",
+"authors": "Kudo, T., Okuda, A., Noguchi, K., … Tokuda, T.",
+"journal": "medRxiv",
+"date": "2026-12-11",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "2",
+"au": [
+"kudo|t",
+"okuda|a",
+"noguchi|k",
+"uemura|m",
+"takeda|k",
+"okura|y",
+"nishio|y",
+"sato|s",
+"kudo|a",
+"kanemoto|h",
+"suzuki|k",
+"otsuka|a",
+"ishihara|s",
+"yamazaki|m",
+"ogura|s",
+"miyatake|a",
+"kaneko|h",
+"higashi|k",
+"nakazawa|t",
+"kushida|a",
+"tokuda|t"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370105v2"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370105v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "Background: Plasma p-tau217 was approved in Japan in November 2026 as an in vitro diagnostic to aid assessment of brain amyloid pathology, and how to use it in routine practice is now a practical question. It is unclear whether published two-cutoff schemes hold in Japanese clinical practice, and what the wide…",
+"addedAt": "2026-12-12",
 "source": "auto"
 },
 {
