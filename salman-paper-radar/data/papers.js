@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-12",
-"lastRunAdded": 14,
-"total": 2537,
+"lastCurated": "2026-12-13",
+"lastRunAdded": 13,
+"total": 2550,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,322 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43180780",
+"pmid": "43180780",
+"doi": "10.12669/pjms.42.12.20459",
+"title": "Clinical features and risk factors of vascular cognitive impairment in Cerebral Small Vessel Disease.",
+"authors": "Ren R, Shi Q, Bai Y, Tian T",
+"journal": "Pakistan journal of medical sciences",
+"journal_iso": "Pak J Med Sci",
+"date": "2026-12-13",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.12669/pjms.42.12.20459"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43180780/"
+}
+],
+"au": [
+"ren|r",
+"shi|q",
+"bai|y",
+"tian|t"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"vascular cognitive impairment",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "To investigate the clinical characteristics and related influencing factors of vascular cognitive impairment caused by cerebral small vessel disease (CSVD). Clinical data of 114 patients with CSVD admitted to Yan'an People's Hospital from June 2023 to January 2026 were retrospectively collected. Among them, 52…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13",
+"oa": {
+"url": "https://pjms.org.pk/index.php/pjms/article/download/20459/11787",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43180824",
+"pmid": "43180824",
+"doi": "10.2147/ijn.s648945",
+"title": "Nanomaterial-Enabled Targeting of Methylation-Associated Pathways in Glioma: From Functional Gene Regulation to Emerging Epigenetic and Epitranscriptomic Reprogramming.",
+"authors": "Zhu B, Mao X, Gong X, Li Y",
+"journal": "International journal of nanomedicine",
+"journal_iso": "Int J Nanomedicine",
+"date": "2026-12-13",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2147/ijn.s648945"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43180824/"
+}
+],
+"au": [
+"zhu|b",
+"mao|x",
+"gong|x",
+"li|y"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"brain delivery",
+"nanoparticle"
+],
+"relevance": 3,
+"why": "Glioma therapy remains limited by the blood-brain barrier, diffuse invasion, molecular heterogeneity, and resistance to temozolomide, radiotherapy, and immunotherapy. DNA and RNA methylation have emerged as important regulators of these therapeutic barriers. MGMT promoter methylation and MGMT expression influence…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13",
+"oa": {
+"url": "https://www.dovepress.com/article/download/123355",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43180552",
+"pmid": "43180552",
+"doi": "10.21203/rs.3.rs-11707281/v1",
+"title": "Novel Small Molecules Targeted at Brain Phospholipid Dysregulation for Prevention and Slowing of Alzheimer's Disease Progression.",
+"authors": "Huang M, Duarte ML, Cao J, … Cai D",
+"journal": "Research square",
+"journal_iso": "Res Sq",
+"date": "2026-12-13",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Preprint",
+"url": "https://doi.org/10.21203/rs.3.rs-11707281/v1"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43180552/"
+}
+],
+"au": [
+"huang|m",
+"duarte|m",
+"cao|j",
+"wang|m",
+"zhu|l",
+"ng|s",
+"zhong|m",
+"hornblass|a",
+"murphy|k",
+"geng|j",
+"sadaf|b",
+"won|s",
+"vetter|k",
+"guo|l",
+"chen|d",
+"li|a",
+"zhang|l",
+"kaniskan|h",
+"elder|g",
+"ohlmeyer|m",
+"jin|j",
+"zhang|b",
+"cai|d"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"apoe4"
+],
+"relevance": 3,
+"why": "Background: Although recently Food and Drug Administration (FDA)-approved anti-amyloid antibody therapies have demonstrated clinical efficacy at slowing Alzheimer's disease (AD) progression when administered at early stages, the limited responses in APOE4 + carriers and the notable side-effects associated with this…",
+"addedAt": "2026-12-13",
+"source": "auto"
+},
+{
+"id": "pmid-43180537",
+"pmid": "43180537",
+"doi": "10.21203/rs.3.rs-11436163/v1",
+"title": "CSF Aβ38 tracks brain clearance in advanced amyloid pathology of Alzheimer's disease.",
+"authors": "Rosa-Neto P, Zheng Y, Hosseini SA, … Multhaup G",
+"journal": "Research square",
+"journal_iso": "Res Sq",
+"date": "2026-12-13",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Preprint",
+"url": "https://doi.org/10.21203/rs.3.rs-11436163/v1"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43180537/"
+}
+],
+"au": [
+"rosa-neto|p",
+"zheng|y",
+"hosseini|s",
+"hall|b",
+"rahmouni|n",
+"chan|t",
+"macedo|a",
+"aumont|e",
+"lebrun|a",
+"bezgin|g",
+"servaes|s",
+"therriault|j",
+"trudel|l",
+"pola|i",
+"fernandez-arias|j",
+"quispialaya-socualaya|k",
+"oliva-lopez|d",
+"paes|r",
+"baldasso|g",
+"godoy|j",
+"chawla|s",
+"fonov|v",
+"chamard-witkowski|l",
+"montembeault|m",
+"vitali|p",
+"massarweh|g",
+"soucy|j",
+"rudko|d",
+"blennow|k",
+"karikari|t",
+"benedet|a",
+"ashton|n",
+"zetterberg|h",
+"pascoal|t",
+"klostranec|j",
+"collins|d",
+"woo|m",
+"multhaup|g"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic"
+],
+"relevance": 3,
+"why": "Impaired Amyloid β (Aβ) clearance contributes to the formation of cortical Aβ plaques in Alzheimer's disease (AD). However, the extent to which Aβ plaques affect the dynamics and clearance of soluble Aβ species remains to be determined. We hypothesize that CSF-mediated clearance changes after the formation of…",
+"addedAt": "2026-12-13",
+"source": "auto"
+},
+{
+"id": "pmid-43180131",
+"pmid": "43180131",
+"doi": "10.1016/j.neuroscience.2026.12.018",
+"title": "Stage-dependent AQP4 alterations in the perineuronal compartment in amyotrophic lateral sclerosis and spinal muscular atrophy mouse models.",
+"authors": "Pacca P, Tuninetti A, Vercelli A, Boido M",
+"journal": "Neuroscience",
+"journal_iso": "Neuroscience",
+"date": "2026-12-12",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.neuroscience.2026.12.018"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43180131/"
+}
+],
+"au": [
+"pacca|p",
+"tuninetti|a",
+"vercelli|a",
+"boido|m"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"amyotrophic",
+"aqp4",
+"glymphatic"
+],
+"relevance": 4,
+"why": "The glymphatic system is a fluid transport and waste clearance pathway in the central nervous system in which aquaporin-4 (AQP4)plays a key role. Although AQP4 has been extensively studied invascular compartment, its potential involvement around motor neurons (MNs) in motor neuron diseases (MNDs) remains poorly…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13"
+},
+{
+"id": "pmid-43179901",
+"pmid": "43179901",
+"doi": "10.1016/j.jphotobiol.2026.113628",
+"title": "Surface-enhanced Raman scattering for neurological biomarker detection: Advances in diagnostic platforms and clinical translation.",
+"authors": "Ou CP, Zhang HL, Zhang Q, Tang YH",
+"journal": "Journal of photochemistry and photobiology. B, Biology",
+"journal_iso": "J Photochem Photobiol B",
+"date": "2026-12-12",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jphotobiol.2026.113628"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43179901/"
+}
+],
+"au": [
+"ou|c",
+"zhang|h",
+"zhang|q",
+"tang|y"
+],
+"topics": [
+"bbb",
+"adtx",
+"lab-on-a-chip"
+],
+"keywords": [
+"alzheimer",
+"lab-on-a-chip",
+"microfluidic",
+"parkinson"
+],
+"relevance": 4,
+"why": "Neurological diseases require sensitive and reproducible molecular assays capable of detecting low-abundance biomarkers in accessible biofluids while remaining compatible with clinically defined diagnostic and monitoring workflows. Surface-enhanced Raman scattering (SERS) combines plasmon-enhanced vibrational…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13"
+},
 {
 "id": "pmid-43176617",
 "pmid": "43176617",
@@ -350,6 +666,339 @@ window.PAPER_RADAR_DATA = {
 "relevance": 3,
 "why": "Common variants of APOE are major risk factors for diverse diseases, including Alzheimer's disease and cancer progression, but the pathophysiological basis for these associations remains elusive. We report that the APOE4 variant reduces the abundance and function of neutrophils, essential mediators of innate pathogen…",
 "addedAt": "2026-12-12",
+"source": "auto"
+},
+{
+"id": "pmid-43179949",
+"pmid": "43179949",
+"doi": "10.1016/j.etap.2026.105260",
+"title": "Pyriproxyfen-induced impairment of the subcellular and molecular integrity of the pericyte-endothelial adhesion complex in the developing blood-brain barrier.",
+"authors": "Luckmann MR, Melo MS, Nazari EM",
+"journal": "Environmental toxicology and pharmacology",
+"journal_iso": "Environ Toxicol Pharmacol",
+"date": "2026-12-12",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.etap.2026.105260"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43179949/"
+}
+],
+"au": [
+"luckmann|m",
+"melo|m",
+"nazari|e"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"capillaries",
+"pericyte"
+],
+"relevance": 3,
+"why": "Pyriproxyfen (PPF), a larvicide widely used in drinking water to control disease-transmitting mosquitoes, has been associated with neurodevelopmental toxicity in non-target organisms. Because the developing blood-brain barrier (BBB) is highly permeable during embryogenesis, PPF may reach the embryonic brain. This…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13",
+"oa": {
+"url": "https://doi.org/10.1016/j.etap.2026.105260",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43179423",
+"pmid": "43179423",
+"doi": "10.1007/978-1-0716-5614-3_24",
+"title": "Engineering and Analysis of Human Microvascular Networks in Microfluidic Devices: A Protocol Combining Live Imaging, Permeability Assays, and Machine Learning-Based Vascular Quantification.",
+"authors": "Wong CWT, Wan HY, Jaeschke A, … Blocki A",
+"journal": "Methods in molecular biology (Clifton, N.J.)",
+"journal_iso": "Methods Mol Biol",
+"date": "2026-12-12",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/978-1-0716-5614-3_24"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43179423/"
+}
+],
+"au": [
+"wong|c",
+"wan|h",
+"jaeschke|a",
+"tuan|r",
+"blocki|a"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"microfluidic",
+"pericyte",
+"permeability"
+],
+"relevance": 3,
+"why": "The microvasculature plays a critical role in wound healing and tissue repair. Yet traditional models for studying human microvascular dynamics remain limited. In vitro cultured two-dimensional monolayers oversimplify vascular biology, whereas animal models are constrained by low throughput and interspecies…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13",
+"oa": {
+"url": "https://doi.org/10.1007/978-1-0716-5614-3_24",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43179191",
+"pmid": "43179191",
+"doi": "10.1021/acs.molpharmaceut.6c00934",
+"title": "Therapeutic Delivery of Trilobatin Nanoemulsion Alleviated Cerebral Ischemia/Reperfusion Injury via Suppression of Oxidative Stress and Inflammation.",
+"authors": "Wu C, Gan J, Lv H, … Zhang Y",
+"journal": "Molecular pharmaceutics",
+"journal_iso": "Mol Pharm",
+"date": "2026-12-12",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1021/acs.molpharmaceut.6c00934"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43179191/"
+}
+],
+"au": [
+"wu|c",
+"gan|j",
+"lv|h",
+"lu|w",
+"jin|r",
+"chen|x",
+"lan|w",
+"zhang|x",
+"zhang|y"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"brain delivery",
+"cerebral blood flow"
+],
+"relevance": 3,
+"why": "Cerebral ischemia/reperfusion injury (CI/RI) following ischemic stroke is still one of the top causes of disability and death. Although reperfusion therapy can restore cerebral blood flow, neuroinflammation, delayed oxidative stress, and blood-brain barrier damage all hinder brain recovery. Trilobatin (TLB), a…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13"
+},
+{
+"id": "pmid-43178709",
+"pmid": "43178709",
+"doi": "10.22038/ijbms.2026.94096.20278",
+"title": "Targeted quantum dots: A novel approach for diagnosis and treatment of neurodegenerative diseases.",
+"authors": "Jahazi K, Etemad L, Marouzi S, Hashemi M",
+"journal": "Iranian journal of basic medical sciences",
+"journal_iso": "Iran J Basic Med Sci",
+"date": "2026-12-12",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.22038/ijbms.2026.94096.20278"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43178709/"
+}
+],
+"au": [
+"jahazi|k",
+"etemad|l",
+"marouzi|s",
+"hashemi|m"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "Nanotechnology-based approaches using quantum dots (QDs) are attracting growing attention for neurodegenerative diseases. These include carbon- and graphene-based nanostructures, ZnO QDs, and emerging black phosphorus nanomaterials, all of which serve as multifunctional theranostic platforms. QDs possess unique…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13",
+"oa": {
+"url": "https://doi.org/10.22038/ijbms.2026.94096.20278",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43178482",
+"pmid": "43178482",
+"doi": "10.3389/fneur.2026.1979856",
+"title": "Neural oscillations and glymphatic function in mild cognitive impairment: emerging mechanistic links and therapeutic perspectives.",
+"authors": "Li Y, Sun C, Shan X, … Shi J",
+"journal": "Frontiers in neurology",
+"journal_iso": "Front Neurol",
+"date": "2026-12-12",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fneur.2026.1979856"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43178482/"
+}
+],
+"au": [
+"li|y",
+"sun|c",
+"shan|x",
+"liu|y",
+"yang|j",
+"zhao|l",
+"shi|j"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic"
+],
+"relevance": 3,
+"why": "Mild cognitive impairment (MCI), particularly when attributable to Alzheimer's disease (AD), represents an important stage for early intervention before the development of dementia. Increasing evidence indicates that glymphatic-related alterations and neural oscillatory abnormalities are already present during MCI,…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1979856/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43178195",
+"pmid": "43178195",
+"doi": "10.3389/fnagi.2026.1995137",
+"title": "Regulation of PI3K/Akt/mTOR signaling and inhibition of MAO-B mediate the protective effect of Demethyleneberberine on dopaminergic neurons in Parkinson's disease mice.",
+"authors": "Li C, Gong Y, Ma Z",
+"journal": "Frontiers in aging neuroscience",
+"journal_iso": "Front Aging Neurosci",
+"date": "2026-12-12",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnagi.2026.1995137"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43178195/"
+}
+],
+"au": [
+"li|c",
+"gong|y",
+"ma|z"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"parkinson",
+"permeability"
+],
+"relevance": 3,
+"why": "Parkinson's disease (PD) is a prevalent chronic neurodegenerative disorder marked by progressive dopaminergic neuron loss, elevated monoamine oxidase B (MAO-B) activity, and severe dopamine depletion. Demethyleneberberine (DMB), a demethylated metabolite of berberine (BBR), has good bioavailability and blood-brain…",
+"addedAt": "2026-12-13",
+"source": "auto",
+"oaChecked": "2026-12-13",
+"oa": {
+"url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1995137/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.10.773056",
+"doi": "10.64898/2026.12.10.773056",
+"title": "Inward opening pathway for substrate translocation in MFSD2A transporter and its inhibition by Lithium",
+"authors": "Gil dos Santos Silva Rosa, M. M., Das, A., Alvarenga, O., … Khelashvili, G.",
+"journal": "bioRxiv",
+"date": "2026-12-12",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "biophysics",
+"version": "1",
+"au": [
+"gil dos santos silva rosa|m",
+"das|a",
+"alvarenga|o",
+"ivanic|a",
+"gil-iturbe|e",
+"moon|a",
+"kloss|b",
+"parrott|a",
+"cater|r",
+"mancia|f",
+"quick|m",
+"khelashvili|g"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773056v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773056v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Major Facilitator Superfamily Domain containing 2A (MFSD2A) is a blood-brain barrier transporter mediating sodium-dependent uptake of fatty acids into the brain. During transport, MFSD2A transitions between outward-facing, occluded, and inward-facing states. We previously showed that sodium and substrate binding at…",
+"addedAt": "2026-12-13",
 "source": "auto"
 },
 {
