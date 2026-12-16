@@ -1,8 +1,8 @@
 {
 "meta": {
-"lastCurated": "2026-12-14",
-"lastRunAdded": 141,
-"total": 2691,
+"lastCurated": "2026-12-16",
+"lastRunAdded": 126,
+"total": 2817,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,741 @@
 ]
 },
 "papers": [
+{
+"id": "pmid-43191313",
+"pmid": "43191313",
+"doi": "10.1002/alr.70322",
+"title": "Transnasal Delivery of a BDNF-Targeting Oligonucleotide via an Olfactory Submucosal Depot Improves Parkinsonian Pathology in a Rat Model.",
+"authors": "Dsouza AA, Kulkarni P, Khorkova O, … Bleier BS",
+"journal": "International forum of allergy & rhinology",
+"journal_iso": "Int Forum Allergy Rhinol",
+"date": "2026-12-15",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alr.70322"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43191313/"
+}
+],
+"au": [
+"dsouza|a",
+"kulkarni|p",
+"khorkova|o",
+"ferris|c",
+"amiji|m",
+"bleier|b"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"antisense",
+"blood-brain barrier",
+"parkinson",
+"permeability",
+"placebo"
+],
+"relevance": 4,
+"why": "Oligonucleotide therapies for central nervous system (CNS) diseases are limited by poor blood-brain barrier permeability, often necessitating invasive intrathecal or intracerebroventricular delivery. The nasal route offers a clinically accessible pathway to the CNS via the olfactory region. We evaluated the Minimally…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43191791",
+"pmid": "43191791",
+"doi": "10.1159/dem/aciag020",
+"title": "Transcranial Magnetic Stimulation in Vascular Cognitive Impairment: A Narrative Review of this Diagnostic and Therapeutic Tool.",
+"authors": "Han A, Hamilton RH, Sloane KL",
+"journal": "Dementia and geriatric cognitive disorders",
+"journal_iso": "Dement Geriatr Cogn Disord",
+"date": "2026-12-15",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1159/dem/aciag020"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43191791/"
+}
+],
+"au": [
+"han|a",
+"hamilton|r",
+"sloane|k"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"vascular cognitive impairment"
+],
+"relevance": 3,
+"why": "Vascular cognitive impairment (VCI) encompasses a broad spectrum of cognitive disorders resulting from cerebrovascular pathology and is recognized as a major cause of cognitive decline and dementia in older individuals. Among the underlying mechanisms, cerebral small vessel disease (cSVD) is a predominant contributor;…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43189770",
+"pmid": "43189770",
+"doi": "10.3389/fimmu.2026.2008805",
+"title": "Astrocytic responses in cerebrovascular accidents and vascular dementia: from pathological cascades to therapeutic strategies.",
+"authors": "Wang J, Hou SS, Liu FR, … He DL",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-15",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.2008805"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43189770/"
+}
+],
+"au": [
+"wang|j",
+"hou|s",
+"liu|f",
+"liu|g",
+"zhu|s",
+"he|d"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"vascular dementia"
+],
+"relevance": 3,
+"why": "Astrocytes are pivotal regulators of central nervous system homeostasis and play complex and context-dependent roles in the pathophysiology of cerebrovascular accidents, primarily ischemic stroke, intracerebral hemorrhage, and subarachnoid hemorrhage, as well as in the progression to secondary vascular dementia.…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2008805/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43189719",
+"pmid": "43189719",
+"doi": "10.1002/mco2.71223",
+"title": "Gut Microbiota and Dysbiosis in Neurodegenerative Diseases: Molecular Mechanisms and Therapeutic Interventions.",
+"authors": "Wu W, Jin F, Qi P, … Zhou Y",
+"journal": "MedComm",
+"journal_iso": "MedComm (2020)",
+"date": "2026-12-15",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/mco2.71223"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43189719/"
+}
+],
+"au": [
+"wu|w",
+"jin|f",
+"qi|p",
+"meng|t",
+"li|q",
+"zhou|y"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "Neurodegenerative diseases involve interactions among the brain, gut, immune system, and host metabolism. Growing evidence suggests that gut microbiota dysbiosis is involved in Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, and Huntington's disease, although no universal taxonomic signature…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mco2.71223",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43189519",
+"pmid": "43189519",
+"doi": "10.3389/fimmu.2026.2012420",
+"title": "The CX3CL1/CX3CR1 axis driven microglial activation mediates blood-brain barrier endothelial injury in fatal severe fever with thrombocytopenia syndrome.",
+"authors": "Zhou J, Zhu J, Li L, … Zhang Z",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-15",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.2012420"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43189519/"
+}
+],
+"au": [
+"zhou|j",
+"zhu|j",
+"li|l",
+"hong|x",
+"tao|c",
+"wang|c",
+"xu|g",
+"zhang|z"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability",
+"tight junction"
+],
+"relevance": 3,
+"why": "Neurological symptoms are closely associated with the mortality of severe fever with thrombocytopenia syndrome (SFTS), but the underlying mechanism of SFTS related brain injury and blood-brain barrier (BBB) damage remains unclear. The purpose of this study is to explore the specific mechanism of SFTS related BBB…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2012420/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43189047",
+"pmid": "43189047",
+"doi": "10.1002/alz.72063",
+"title": "Participant attitudes toward returning individual results from CADASIL research.",
+"authors": "Burks DK, Penziner E, Clark LR, … United States CADASIL Consortium",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-15",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz.72063"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43189047/"
+}
+],
+"au": [
+"burks|d",
+"penziner|e",
+"clark|l",
+"ketchum|f",
+"croes|k",
+"paulsen|j",
+"consortium|u"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"cadasil",
+"vascular dementia"
+],
+"relevance": 3,
+"why": "Neurodegenerative research identifies biomarkers to confirm presence of disease and inform about risk for clinical symptoms. Expert guidance advises caution about disclosing individual research results (IRR), but participant interest remains high even when IRR may not inform individual prognosis. Existing studies of…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43191933",
+"pmid": "43191933",
+"doi": "10.1212/wnl.0000000000218877",
+"title": "One-Year Cerebral Atrophy Progression in Patients With Dutch-Type Hereditary and Sporadic Cerebral Amyloid Angiopathy.",
+"authors": "van Dort R, Schipper MR, van der Plas MC, … Wermer MJH",
+"journal": "Neurology",
+"journal_iso": "Neurology",
+"date": "2026-12-15",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1212/wnl.0000000000218877"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43191933/"
+}
+],
+"au": [
+"van dort|r",
+"schipper|m",
+"van der plas|m",
+"van der zwet|r",
+"schriemer|s",
+"voigt|s",
+"hart|e",
+"easwaran|v",
+"sohrabi|h",
+"taddei|k",
+"gardener|s",
+"martins|r",
+"greenberg|s",
+"van osch|m",
+"van etten|e",
+"van walderveen|m",
+"wermer|m"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"cerebral amyloid angiopathy"
+],
+"relevance": 2,
+"why": "Cerebral atrophy is increasingly recognized as an important manifestation of cerebral amyloid angiopathy (CAA), but the frequency of short-term atrophy progression and its clinical and radiologic correlates remain unclear. We investigated 1-year cerebral atrophy progression in patients with sporadic (sCAA) and…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43189715",
+"pmid": "43189715",
+"doi": "10.3389/fimmu.2026.1899898",
+"title": "Case Report: Mycophenolate mofetil maintenance for AQP4-IgG-positive neuromyelitis optica spectrum disorder in a patient with HIV.",
+"authors": "Abudureheman K, Aimudula K, Zhao N, … Li H",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-15",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1899898"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43189715/"
+}
+],
+"au": [
+"abudureheman|k",
+"aimudula|k",
+"zhao|n",
+"lu|m",
+"sha|j",
+"maimaiti|m",
+"li|h"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aqp4"
+],
+"relevance": 2,
+"why": "Aquaporin-4 immunoglobulin G (AQP4-IgG)-positive neuromyelitis optica spectrum disorder (NMOSD) is an autoimmune astrocytopathy that may manifest as optic neuritis, acute myelitis, area postrema syndrome, acute brainstem syndrome, symptomatic narcolepsy or diencephalic syndrome, or a symptomatic cerebral syndrome. Its…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1899898/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43189548",
+"pmid": "43189548",
+"doi": "10.3389/fimmu.2026.2032581",
+"title": "Case report: rapid neurologic improvement followed by fatal sepsis in an elderly patient with brainstem AQP4-IgG-positive NMOSD misdiagnosed as stroke and treated with sequential FcRn blockade and single-dose CD19-depleting therapy.",
+"authors": "Liu X, Li Z, Chen L, … Su J",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-15",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.2032581"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43189548/"
+}
+],
+"au": [
+"liu|x",
+"li|z",
+"chen|l",
+"zhou|f",
+"gong|d",
+"su|j"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aqp4"
+],
+"relevance": 2,
+"why": "Brainstem-onset neuromyelitis optica spectrum disorder (NMOSD) is a well-documented serious chronic condition that often mimics acute ischemic stroke in the elderly. Additionally, the treatment of this condition using sequential neonatal Fc receptor (FcRn) antagonism and CD19+ B-cell depletion in this specific…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2032581/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.11.773356",
+"doi": "10.64898/2026.12.11.773356",
+"title": "Contraction and Methylation of G4C2 Nucleotide Repeat Expansion by dCas9-Dnmt3a Alleviate the Pathology of C9orf72-associated ALS and FTD",
+"authors": "Hwang, J. H., Gonzalez, R., Cao, S., … Liu, X. S.",
+"journal": "bioRxiv",
+"date": "2026-12-15",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"hwang|j",
+"gonzalez|r",
+"cao|s",
+"qian|j",
+"pan|r",
+"mcfarland|i",
+"romano|l",
+"lind|s",
+"halmai|j",
+"carcole|m",
+"shneider|n",
+"isaacs|a",
+"ranum|l",
+"fink|k",
+"liu|x"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773356v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773356v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"als",
+"ipsc"
+],
+"relevance": 2,
+"why": "Nucleotide repeat expansion mutations have emerged as a new category of genetic cause for neurological diseases, so approaches to selectively modify expanded repeats within their genomic context are needed. Focusing on the GGGGCC (G4C2) repeat expansion in C9orf72 locus, the most common genetic cause for ALS and FTD…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.07.23.26358809",
+"doi": "10.64898/2026.07.23.26358809",
+"title": "An Oral Heat-Inactivated Postbiotic Increases Endogenous GLP-1 and Promotes Weight Loss in Adults with Overweight or Obesity: A Randomized Placebo-Controlled Trial",
+"authors": "Pala, O. S. K., Nicola, T., Madhvacharyula, T., … Lal, C. V.",
+"journal": "medRxiv",
+"date": "2026-12-15",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "endocrinology",
+"version": "3",
+"au": [
+"pala|o",
+"nicola|t",
+"madhvacharyula|t",
+"siedman|k",
+"ashok|a",
+"mandot|a",
+"yang|y",
+"gaggar|a",
+"ambalavanan|n",
+"bikman|b",
+"norwitz|n",
+"lal|c"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.07.23.26358809v3"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.07.23.26358809v3.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"glp-1",
+"randomized"
+],
+"relevance": 2,
+"why": "Background: Heat-inactivated postbiotics derived from Lactiplantibacillus plantarum have been proposed to support weight management and metabolic health by acting on the gut-metabolic axis, including endogenous glucagon-like peptide-1 (GLP-1) signaling. resM is an orally delivered formulation combining…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.14.26370426",
+"doi": "10.64898/2026.12.14.26370426",
+"title": "Sodium channel mosaicism links variant burden to cortical malformation, network dysfunction, and antisense oligonucleotide rescue",
+"authors": "Zhao, D., Chen, Q., Hu, R., … Smith, R.",
+"journal": "medRxiv",
+"date": "2026-12-15",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"zhao|d",
+"chen|q",
+"hu|r",
+"burke|m",
+"han|x",
+"golinski|s",
+"cheng|c",
+"yang|e",
+"neil|j",
+"smith|r"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370426v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370426v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"antisense",
+"ipsc"
+],
+"relevance": 2,
+"why": "Prenatal channelopathies are severe disorders caused by abnormal ion channel function in developing tissues associated with germline heterozygous variants. Here we evaluate how the variant allele fraction (VAF) of a pathogenic variant correlates with disease severity in a brain malformation (MCDs) associated gene…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.13.26370371",
+"doi": "10.64898/2026.12.13.26370371",
+"title": "Positive Photo Appreciation for Dementia program to improve mood and well-being in people living with early-stage Alzheimer's disease or mild cognitive impairment and their caregivers: an exploratory randomized controlled trial",
+"authors": "Ishihara, M., Noguchi, T., Osawa, A., … Arai, H.",
+"journal": "medRxiv",
+"date": "2026-12-15",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "psychiatry and clinical psychology",
+"version": "1",
+"au": [
+"ishihara|m",
+"noguchi|t",
+"osawa|a",
+"sakurai|t",
+"arai|h"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370371v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370371v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Background: Psychosocial interventions to improve emotional well-being in people with dementia are not well-established. This study examined the effects of the Positive Photo Appreciation for Dementia (PPA-D) program, combining photography, creative activities, and social interaction, on psychological, cognitive, and…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.15.26366014",
+"doi": "10.64898/2026.12.15.26366014",
+"title": "The Effects of Pembrolizumab Schedule on Combination of Anti-CD3 x Anti-HER2 Armed Activated T Cells and Pembrolizumab in phase II Clinical Trial for Metastatic Breast Cancer: Induction of Cytotoxic T cells and Modulation of Cytokines/Chemokines and Biomarkers.",
+"authors": "Thakur, A., Lum, L. G., Dillon, P., … Liu, Q.",
+"journal": "medRxiv",
+"date": "2026-12-15",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "oncology",
+"version": "1",
+"au": [
+"thakur|a",
+"lum|l",
+"dillon|p",
+"brenin|c",
+"millard|t",
+"begun|z",
+"nguyen|e",
+"kassay-mcallister|j",
+"schalk|d",
+"amy|s",
+"owens|m",
+"hanby|c",
+"liu|q"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26366014v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26366014v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"bispecific",
+"phase ii"
+],
+"relevance": 2,
+"why": "Background: Earlier phase I/II trials suggested that anti-CD3/anti-HER2 bispecific antibody (HER2Bi)-armed activated T cells (HER2 BATs) improved overall survival (OS) and induced endogenous antitumor immunity in metastatic breast cancer (MBC). This study asked whether adding the checkpoint inhibitor pembrolizumab…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.14.26370213",
+"doi": "10.64898/2026.12.14.26370213",
+"title": "Longitudinal effects of Roux-en-Y gastric bypass surgery (Part 1): effects explained by the magnitude of weight loss.",
+"authors": "Ryaboshapkina, M., Hammar, M., Arslan, T., … Karlsson, C.",
+"journal": "medRxiv",
+"date": "2026-12-15",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "endocrinology",
+"version": "1",
+"au": [
+"ryaboshapkina|m",
+"hammar|m",
+"arslan|t",
+"talukdar|h",
+"greasley|p",
+"etal|d",
+"clausen|m",
+"belfield|g",
+"cairns|j",
+"volkov|p",
+"nordstrom|k",
+"hansson|s",
+"bogstedt|a",
+"henricsson|m",
+"maxvall|i",
+"wegler|c",
+"artursson|p",
+"sandbu|r",
+"robertsen|i",
+"johnson|l",
+"hertel|j",
+"asberg|a",
+"jansson-lofmark|r",
+"andersson|s",
+"hjelmesaeth|j",
+"henry|i",
+"karlsson|c"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370213v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370213v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"permeability",
+"randomised"
+],
+"relevance": 2,
+"why": "Bariatric surgery results in substantial metabolic improvements, but the relative contributions of weight loss and of other surgery-related mechanisms remain uncertain. We studied adults with severe obesity in the open, non-randomised COCKTAIL study for two years. Participants underwent matching caloric restriction…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
 {
 "id": "pmid-43184402",
 "pmid": "43184402",
@@ -437,6 +1172,353 @@
 "addedAt": "2026-12-14",
 "source": "auto",
 "oaChecked": "2026-12-14"
+},
+{
+"id": "pmid-43185793",
+"pmid": "43185793",
+"doi": "10.1002/alz71966_009338",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Pedersen TJ, Henning NM, Robinson CG, … Gordon BA",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009338"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185793/"
+}
+],
+"au": [
+"pedersen|t",
+"henning|n",
+"robinson|c",
+"toedebusch|c",
+"hess|a",
+"richardson|r",
+"quigley|a",
+"morris|j",
+"holtzman|d",
+"lucey|b",
+"gordon|b"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aquaporin-4",
+"glymphatic",
+"interstitial fluid",
+"perivascular spaces"
+],
+"relevance": 5,
+"why": "Sleep disturbances are commonly seen in both the \"preclinical\" asymptomatic period of Alzheimer's disease (AD), when AD pathology is accumulating without cognitive dysfunction, and in symptomatic AD. Sleep disturbances are also associated with impaired glymphatic clearance, which is thought of as the brain's 'waste…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185658",
+"pmid": "43185658",
+"doi": "10.1172/jci203517",
+"title": "Intravenous anti-Aβ immunotherapy increases cerebral amyloid angiopathy and vascular damages within days in APOE4 mice.",
+"authors": "Pikus PJ, Farias J, Siddapureddy N, … Rebeck GW",
+"journal": "The Journal of clinical investigation",
+"journal_iso": "J Clin Invest",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1172/jci203517"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185658/"
+}
+],
+"au": [
+"pikus|p",
+"farias|j",
+"siddapureddy|n",
+"shautidze|g",
+"xia|e",
+"healey|g",
+"elias|k",
+"habstritt|m",
+"lee|y",
+"albanese|c",
+"rodriguez|o",
+"turner|r",
+"rebeck|g"
+],
+"topics": [
+"csvd",
+"bbb",
+"adtx",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"amyloid-related imaging abnormalit",
+"apoe4",
+"aquaporin-4",
+"astrocytic endfeet",
+"cerebral amyloid angiopathy"
+],
+"relevance": 5,
+"why": "Anti-Aβ immunotherapies for Alzheimer's Disease (AD) have high rates of Amyloid-Related Imaging Abnormalities (ARIA), an adverse side effect with markedly higher rates in APOE4 carriers. We developed a mouse model of ARIA centered on human APOE3 and APOE4 genotypes with amyloidosis (5xFAD transgenes). We identified…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1172/jci203517",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43185494",
+"pmid": "43185494",
+"doi": "10.1002/alz71966_003216",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Finn EE, Graff-Radford J, Bilgin C, … Ramanan VK",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_003216"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185494/"
+}
+],
+"au": [
+"finn|e",
+"graff-radford|j",
+"bilgin|c",
+"burkett|b",
+"mccarter|s",
+"botha|h",
+"jones|d",
+"johnson|d",
+"cogswell|p",
+"algeciras-schimnich|a",
+"strickler|n",
+"knopman|d",
+"peterson|r",
+"ramanan|v"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"lecanemab",
+"vascular cognitive impairment"
+],
+"relevance": 5,
+"why": "Biomarker confirmation of brain amyloidosis is required for eligibility for new Alzheimer's disease (AD) treatments (e.g., lecanemab and donanemab). A proportion of individuals suspected clinically to have early symptomatic AD may ultimately be biomarker-negative and ineligible for anti-amyloid therapy. Here, we…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_003216",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185037",
+"pmid": "43185037",
+"doi": "10.1002/alz71966_006370",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Vipin A, Elango A, Kandiah N",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006370"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185037/"
+}
+],
+"au": [
+"vipin|a",
+"elango|a",
+"kandiah|n"
+],
+"topics": [
+"csvd",
+"bbb",
+"adtx"
+],
+"keywords": [
+"amyloid-related imaging abnormalit",
+"blood-brain barrier",
+"cerebral amyloid angiopathy",
+"cerebral blood flow",
+"permeability",
+"small vessel disease"
+],
+"relevance": 5,
+"why": "Cerebral amyloid angiopathy (CAA) is characterized by vessel wall injury, blood-brain barrier(BBB) dysfunction, and impaired cerebral perfusion, which contribute to cognitive decline and increase the risk of amyloid-related imaging abnormalities(ARIA) during anti-amyloid therapy. Non-invasive characterization of…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_006370",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185029",
+"pmid": "43185029",
+"doi": "10.1002/alz71966_009020",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Huang CHL, Wong YY, Mori-Fegan DK, … Swardfager W",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009020"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185029/"
+}
+],
+"au": [
+"huang|c",
+"wong|y",
+"mori-fegan|d",
+"ryoo|s",
+"perfetto|s",
+"ruthirakuhan|m",
+"scott|c",
+"gao|f",
+"symons|s",
+"heyn|c",
+"zukotynski|k",
+"bhan|a",
+"swartz|r",
+"masellis|m",
+"rogaeva|e",
+"goubran|m",
+"ottoy|j",
+"macintosh|b",
+"uludag|k",
+"fan|f",
+"ramirez|j",
+"black|s",
+"swardfager|w"
+],
+"topics": [
+"csvd",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"glymphatic",
+"perivascular spaces",
+"vascular dementia"
+],
+"relevance": 5,
+"why": "Perivascular spaces (PVS) are fluid-filled structures surrounding small cerebral blood vessels in the brain. Enlarged PVS are linked to both Alzheimer's disease (AD) and vascular dementia/cognitive impairment (VaD/VCI), in part due to their role in the glymphatic system. While several studies have compared PVS volume…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_009020",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184644",
+"pmid": "43184644",
+"doi": "10.1002/alz71966_010892",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Yang H, Lu J, Wang Y, … Zhang B",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010892"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184644/"
+}
+],
+"au": [
+"yang|h",
+"lu|j",
+"wang|y",
+"zhang|m",
+"shang|x",
+"zhao|q",
+"yang|q",
+"zhang|b"
+],
+"topics": [
+"bbb",
+"adtx",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aria",
+"blood-brain barrier",
+"glymphatic",
+"perivascular space"
+],
+"relevance": 5,
+"why": "Hippocampus is the most vulnerable brain structure to Alzheimer's disease (AD). Neuroinflammation and white matter degeneration within it are critical to AD pathology but poorly understood, as conventional MRI lacks sensitivity for subtle alterations. This study aimed to address thus obstacle by utilizing…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_010892",
+"pdf": false,
+"status": "hybrid"
+}
 },
 {
 "id": "pmid-43184509",
@@ -1812,6 +2894,1078 @@
 "addedAt": "2026-12-14",
 "source": "auto",
 "oaChecked": "2026-12-14"
+},
+{
+"id": "pmid-43187518",
+"pmid": "43187518",
+"doi": "10.1002/adhm.72134",
+"title": "AI-Driven Nanotechnology for Tailored Therapies: Advancing Precision Medicine in Alzheimer's Disease.",
+"authors": "Lei N, Wu W, Sun B, … Hou Y",
+"journal": "Advanced healthcare materials",
+"journal_iso": "Adv Healthc Mater",
+"date": "2026-12-14",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/adhm.72134"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43187518/"
+}
+],
+"au": [
+"lei|n",
+"wu|w",
+"sun|b",
+"xu|l",
+"li|m",
+"liu|b",
+"he|d",
+"hou|y"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"nanoparticle",
+"permeability"
+],
+"relevance": 4,
+"why": "Alzheimer's disease (AD) presents formidable therapeutic challenges arising from blood-brain barrier (BBB) heterogeneity, interconnected pathogenic cascades involving Aβ/tau and metabolic dysfunction, and substantial inter-patient variability. Nanotechnology offers solutions for brain drug delivery, but designing…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43186200",
+"pmid": "43186200",
+"doi": "10.1212/wnl.0000000000218556",
+"title": "Cerebral Amyloid Angiopathy Diagnosis in Patients With Mixed Hemorrhage Locations: Boston Criteria v2.0, Mixed With CAA Features.",
+"authors": "Charidimou A, Boulouis G, Frosch MP, … International CAA Association Boston Criteria v2.0 Group",
+"journal": "Neurology",
+"journal_iso": "Neurology",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1212/wnl.0000000000218556"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43186200/"
+}
+],
+"au": [
+"charidimou|a",
+"boulouis|g",
+"frosch|m",
+"baron|j",
+"pasi|m",
+"banerjee|g",
+"calviere|l",
+"casolla|b",
+"guillamon|m",
+"jaunmuktane|z",
+"linn|j",
+"montaner|j",
+"gurol|m",
+"viswanathan|a",
+"dichgans|m",
+"puy|l",
+"raposo|n",
+"samarasekera|n",
+"schreiber|f",
+"szalardy|l",
+"wardlaw|j",
+"wollenweber|f",
+"zedde|m",
+"schreiber|s",
+"cordonnier|c",
+"al-shahi salman|r",
+"smith|e",
+"werring|d",
+"greenberg|s",
+"group|i"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"cerebral amyloid angiopathy",
+"microbleed",
+"small vessel disease"
+],
+"relevance": 4,
+"why": "The Boston criteria v2.0 incorporate hemorrhagic and nonhemorrhagic MRI markers in lobar/superficial locations to diagnose cerebral amyloid angiopathy (CAA). However, these criteria do not apply to many patients with hemorrhagic MRI markers in both lobar and deep locations, some of whom have underlying CAA. We aimed…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185776",
+"pmid": "43185776",
+"doi": "10.1002/alz71966_009349",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Parihar M, Xu B, Chen Y, … Phuah CL",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009349"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185776/"
+}
+],
+"au": [
+"parihar|m",
+"xu|b",
+"chen|y",
+"khatri|u",
+"strain|j",
+"lee|j",
+"phuah|c"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"apoe ε4",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "White matter hyperintensities (WMH) are central to vascular contributions to cognitive impairment and dementia (VCID), yet most studies emphasize total WMH volume rather than spatial patterns. Data-driven WMH topographies align with distinct vascular and Alzheimer-related networks, suggesting that specific spatial…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185741",
+"pmid": "43185741",
+"doi": "10.1002/alz71966_006289",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Charisis S, Pajewski NM, Price LR, … Habes M",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006289"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185741/"
+}
+],
+"au": [
+"charisis|s",
+"pajewski|n",
+"price|l",
+"ho|n",
+"rashid|t",
+"wang|d",
+"zeng|y",
+"kutty|n",
+"bryan|r",
+"dickerson|b",
+"seshadri|s",
+"nasrallah|i",
+"launer|l",
+"davatzikos|c",
+"williamson|j",
+"habes|m"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"randomized",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "The benefits of improved systolic blood pressure (BP) control on stroke, coronary heart disease, and heart failure are well-established, yet its effect on overall cerebral small vessel disease (SVD), a major contributor to cognitive decline and dementia, remains uncharacterized. We examined the association between…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185621",
+"pmid": "43185621",
+"doi": "10.1002/alz71966_007109",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Wood AC, Kalani R, Kou M, … Hughes T",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_007109"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185621/"
+}
+],
+"au": [
+"wood|a",
+"kalani|r",
+"kou|m",
+"gerszten|r",
+"habes|m",
+"luchsinger|j",
+"rotter|j",
+"heckbert|s",
+"hughes|t"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"vascular cognitive impairment",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "Small vessel disease (SVD), evident on brain magnetic resonance imaging (MRI) and highly prevalent with age, is a major contributor to vascular cognitive impairment and dementia (VCID) and marked by shifts in the plasma proteome. Most proteomic studies of SVD rely on cross-sectional associations, implicitly assuming…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185592",
+"pmid": "43185592",
+"doi": "10.1002/alz71966_000905",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Morgan CA, Elsayed A, Cawston EE, … NZ‐DPRC",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_000905"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185592/"
+}
+],
+"au": [
+"morgan|c",
+"elsayed|a",
+"cawston|e",
+"heyman|c",
+"fisher|j",
+"melzer|t",
+"tippett|l",
+"nzdprc|"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"cerebral blood flow",
+"small vessel disease"
+],
+"relevance": 4,
+"why": "Cerebrovascular dysfunction is emerging as influential in Alzheimer's Disease (AD), with small vessel disease, blood-brain barrier alterations and reduced perfusion linked to the development of AD related cognitive decline. However far less is known about up-stream cerebrovascular health, such as blood flow in the…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185572",
+"pmid": "43185572",
+"doi": "10.1002/alz71966_000970",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Brendel M",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_000970"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185572/"
+}
+],
+"au": [
+"brendel|m"
+],
+"topics": [
+"bbb",
+"delivery",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"brain penetration",
+"parkinson",
+"trem2"
+],
+"relevance": 4,
+"why": "Astroglia are increasingly recognized as early and active contributors to neurodegenerative disease, yet in vivo characterization of astrocytosis has lagged behind microglial imaging. Recent advances in astrocyte-associated PET tracers enable direct assessment of astroglial reactivity and its spatial relationship to…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185556",
+"pmid": "43185556",
+"doi": "10.1002/alz71966_004032",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Cui M, Fan Y, Wang R, … Yu J",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004032"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185556/"
+}
+],
+"au": [
+"cui|m",
+"fan|y",
+"wang|r",
+"li|l",
+"wang|y",
+"xie|x",
+"yu|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"amyloid-related imaging abnormalit",
+"lecanemab"
+],
+"relevance": 4,
+"why": "Lecanemab is an important disease-modifying therapy for Alzheimer's disease (AD) that has been shown to reduce amyloid-β burden. During treatment, quantitative susceptibility mapping (QSM) is primarily used to monitor for amyloid-related imaging abnormalities with hemorrhage (ARIA-H). However, QSM is highly sensitive…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185526",
+"pmid": "43185526",
+"doi": "10.1002/alz71966_004544",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Chen JXY, Vipin A, Kandiah N",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004544"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185526/"
+}
+],
+"au": [
+"chen|j",
+"vipin|a",
+"kandiah|n"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"cerebral blood flow",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "White matter hyperintensities (WMH) are MRI markers of cerebral small vessel disease and predict cognitive impairment. How blood-brain barrier (BBB) dysfunction, transit time and hypoperfusion relate to cognition and WMH burden remains unclear. Multi-echo arterial spin labelling (ASL) enables estimation of arterial…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004544",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185400",
+"pmid": "43185400",
+"doi": "10.1002/alz71966_010812",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Pongpitakmetha T, Taweephol T, Smitasiri T, … Thanapornsangsuth P",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010812"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185400/"
+}
+],
+"au": [
+"pongpitakmetha|t",
+"taweephol|t",
+"smitasiri|t",
+"thanprasertsuk|s",
+"chongsuksantikul|a",
+"oangkhana|p",
+"luechaipanit|w",
+"haethaisong|t",
+"khieukhajee|j",
+"booncharoen|k",
+"likitjaroen|y",
+"thanapornsangsuth|p"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease",
+"vascular cognitive impairment"
+],
+"relevance": 4,
+"why": "Cerebral small vessel disease (CSVD) is one of the main contributing factors to vascular cognitive impairment and dementia (VCID) in the aging population. CSVD can contribute to cognitive decline by itself or worsen cognitive decline as a co-pathology in Alzheimer's disease (AD). Plasma placental growth factor (PlGF),…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185394",
+"pmid": "43185394",
+"doi": "10.1002/alz71966_008930",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Katsumi Y, Chiotis K, Loxton C, … LEADS Consortium",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_008930"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185394/"
+}
+],
+"au": [
+"katsumi|y",
+"chiotis|k",
+"loxton|c",
+"eckbo|r",
+"brickhouse|m",
+"carrillo|m",
+"apostolova|l",
+"joie|r",
+"rabinovici|g",
+"touroutoglou|a",
+"wolk|d",
+"dickerson|b",
+"consortium|l"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"aducanumab",
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 4,
+"why": "In Alzheimer's disease, cortical folding morphology drives the topographical distribution of beta-amyloid accumulation, with sulci typically exhibiting greater amyloid burden. A recent case study provided evidence of greater treatment-related amyloid clearance (TRAC) in neocortical gyri than sulci in an individual…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_008930",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185356",
+"pmid": "43185356",
+"doi": "10.1002/alz71966_004559",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Wang J, Zhong A, Xu Q, … Zuo C",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004559"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185356/"
+}
+],
+"au": [
+"wang|j",
+"zhong|a",
+"xu|q",
+"huang|h",
+"zhu|y",
+"lu|j",
+"wang|m",
+"jiang|j",
+"chengyang|l",
+"ming|n",
+"guan|y",
+"jie|l",
+"mei|t",
+"shen|d",
+"zhang|h",
+"wang|q",
+"zuo|c"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"lecanemab"
+],
+"relevance": 4,
+"why": "Quantitative PET is essential for diagnosis and treatment monitoring in Alzheimer's disease (AD), yet systematic biases between PET-MRI and PET-CT preclude threshold transfer and cross-site comparability. These platform-dependent discrepancies, often exceeding 10-25% in regional quantification, can confound diagnostic…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004559",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185339",
+"pmid": "43185339",
+"doi": "10.1002/alz71966_004101",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Alperin N, Prieto M, Sharghi VK, Burman R",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004101"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185339/"
+}
+],
+"au": [
+"alperin|n",
+"prieto|m",
+"sharghi|v",
+"burman|r"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"blood-brain barrier",
+"glymphatic",
+"meningeal lymphatic"
+],
+"relevance": 4,
+"why": "Elevated toxin load in elderly poor sleepers suggests a link between sleep and toxin clearance, but does not elucidate supporting mechanisms. Current research focuses primarily on intracranial clearance pathways, as soluble toxins initially concentrate in the cranial CSF. The main cranial pathways include the…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004101",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185309",
+"pmid": "43185309",
+"doi": "10.1002/alz71966_004524",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Rugarli G, Coraglia F, Cecchetti G, … Agosta F",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004524"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185309/"
+}
+],
+"au": [
+"rugarli|g",
+"coraglia|f",
+"cecchetti|g",
+"spinelli|e",
+"ghirelli|a",
+"pisano|s",
+"canu|e",
+"caso|f",
+"magnani|g",
+"filippi|m",
+"agosta|f"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"apoe4",
+"vascular cognitive impairment"
+],
+"relevance": 4,
+"why": "To assess whether plasma-based ApoE4 and total ApoE (PanApoE) quantification using the Lumipulse immunoassay, a faster and more accessible alternative to ApoE genotyping, can reliably determine ApoE ε4 carrier status in patients along the Alzheimer's disease (AD) continuum, particularly in the context of emerging…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004524",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185279",
+"pmid": "43185279",
+"doi": "10.1002/alz71966_004537",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Jo S, Han JW, Kim KW",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004537"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185279/"
+}
+],
+"au": [
+"jo|s",
+"han|j",
+"kim|k"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"cadasil",
+"small vessel disease",
+"wmh"
+],
+"relevance": 4,
+"why": "Cerebral small vessel disease (SVD) encompasses a heterogeneous spectrum with distinct etiologies requiring different management. Differentiating genetic arteriopathy such as CADASIL from sporadic SVD is clinically important for prognosis, treatment, and genetic counseling, yet remains challenging on routine…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004537",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185255",
+"pmid": "43185255",
+"doi": "10.1002/alz71966_002381",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Joshy M, Kaur R, Deller G, … Lawrence KS",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002381"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185255/"
+}
+],
+"au": [
+"joshy|m",
+"kaur|r",
+"deller|g",
+"santiesteban|p",
+"lawrence|k"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"cerebral blood flow",
+"glymphatic",
+"interstitial fluid"
+],
+"relevance": 4,
+"why": "The glymphatic system supports brain waste removal through perivascular CSF-interstitial fluid exchange and CSF transport/outflow. Dysfunction of these clearance pathways may promote accumulation of amyloid-β and other metabolites, motivating growing interest in CSF clearance as a therapeutic target in Alzheimer's…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002381",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185249",
+"pmid": "43185249",
+"doi": "10.1002/alz71966_001483",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Li Y, Cui J, Liu W, Chen C",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001483"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185249/"
+}
+],
+"au": [
+"li|y",
+"cui|j",
+"liu|w",
+"chen|c"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "Alzheimer's disease (AD) and cerebral small vessel disease (CSVD) frequently coexist and are primary contributors to cognitive impairment in older adults. While the independent effects of their hallmarks, Aβ and white matter hyperintensities (WMHs), on cognitive deterioration are well documented, whether they drive…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001483",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185162",
+"pmid": "43185162",
+"doi": "10.1002/alz71966_003644",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Bregman N, de Barros NP, Nathan T, … Shiner T",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_003644"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185162/"
+}
+],
+"au": [
+"bregman|n",
+"de barros|n",
+"nathan|t",
+"hay-levy|m",
+"sima|d",
+"eyndhoven|s",
+"bar-david|a",
+"aizenstein|o",
+"niry|d",
+"atlan|l",
+"abu-awad|a",
+"ash|e",
+"omer|n",
+"shiner|t"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"amyloid-related imaging abnormalit",
+"apoe ε4",
+"lecanemab"
+],
+"relevance": 4,
+"why": "Lecanemab, a monoclonal antibody targeting amyloid beta, has demonstrated meaningful clinical benefits in early Alzheimer's disease (AD), yet real-world data is needed to optimize patient selection and enhance safety monitoring, particularly with respect to amyloid-related imaging abnormalities (ARIA). Integration of…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_003644",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184936",
+"pmid": "43184936",
+"doi": "10.1002/alz71966_002809",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Altschuler F, Castro-Laguardia AM, Medel V, Campo CG",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002809"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184936/"
+}
+],
+"au": [
+"altschuler|f",
+"castro-laguardia|a",
+"medel|v",
+"campo|c"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"frontotemporal",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "Cerebral small vessel disease (CSVD) is a major contributor to cognitive decline and dementia worldwide and is closely associated with cardiometabolic risk (CVR) factors, particularly hypertension, diabetes, smoking, and obesity. On MRI, CSVD is primarily reflected by white matter hyperintensities (WMH), lacunes, and…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002809",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184929",
+"pmid": "43184929",
+"doi": "10.1002/alz71966_001980",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Padrela BE, Muller M, Mahroo A, … Mutsaerts HJ",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001980"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184929/"
+}
+],
+"au": [
+"padrela|b",
+"muller|m",
+"mahroo|a",
+"fladby|t",
+"barkhof|f",
+"petr|j",
+"mutsaerts|h"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"cerebral blood flow",
+"csvd",
+"wmh"
+],
+"relevance": 4,
+"why": "Blood-brain barrier (BBB) dysfunction and cerebral hypoperfusion are increasingly implicated in cerebral small-vessel disease (cSVD) and late-life cognitive impairment. Although these processes accelerate after age 60, in vivo characterization of the BBB and vascular physiology in geriatric memory-clinic populations…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001980",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184577",
+"pmid": "43184577",
+"doi": "10.1002/alz71966_003374",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Jiang G, Kennedy KG, Goldstein BI, … MacIntosh BJ",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_003374"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184577/"
+}
+],
+"au": [
+"jiang|g",
+"kennedy|k",
+"goldstein|b",
+"swardfager|w",
+"lin|f",
+"chen|j",
+"black|s",
+"macintosh|b"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"arteriol",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "Cerebral small vessel disease (CSVD) is a pathology affecting the small perforating arterioles and venules in the brain and often co-occurs with Alzheimer's disease (AD). White matter hyperintensities (WMH) of presumed vascular origin are a hallmark of CSVD. Questions arise surrounding the sequence of pathological…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_003374",
+"pdf": false,
+"status": "hybrid"
+}
 },
 {
 "id": "pmid-43184502",
@@ -4097,6 +6251,2462 @@
 "source": "auto"
 },
 {
+"id": "pmid-43187561",
+"pmid": "43187561",
+"doi": "10.1038/s41398-026-04448-x",
+"title": "Cerebral aqueduct CSF dynamics by diffusion tensor imaging and its association with glymphatic function and cognitive decline in alzheimer's spectrum.",
+"authors": "Sun L, Yang X, Kang L, … Ruijin NeuroBank of Alzheimer’s Disease and Dementia",
+"journal": "Translational psychiatry",
+"journal_iso": "Transl Psychiatry",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1038/s41398-026-04448-x"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43187561/"
+}
+],
+"au": [
+"sun|l",
+"yang|x",
+"kang|l",
+"deng|y",
+"xu|w",
+"li|b",
+"xu|x",
+"dementia|r"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic"
+],
+"relevance": 3,
+"why": "Cerebrospinal fluid (CSF) plays a critical role in maintaining brain homeostasis through the clearance of neurotoxic metabolites, yet the relationship between CSF dynamics and cognitive dysfunction remains unclear. This study examined the diffusion metrics of CSF water molecules in the cerebral aqueduct and their…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://www.nature.com/articles/s41398-026-04448-x_reference.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43186465",
+"pmid": "43186465",
+"doi": "10.1016/j.ctrv.2026.103248",
+"title": "Beyond the blood-brain barrier: integrating drug transport and tumour resistance in paediatric diffuse midline glioma.",
+"authors": "Pérez JÁ, Ries MG, Bianco JI",
+"journal": "Cancer treatment reviews",
+"journal_iso": "Cancer Treat Rev",
+"date": "2026-12-14",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.ctrv.2026.103248"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43186465/"
+}
+],
+"au": [
+"ja|p",
+"ries|m",
+"bianco|j"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"focused ultrasound"
+],
+"relevance": 3,
+"why": "Diffuse midline glioma (DMG) H3K27-altered is a devastating paediatric brain tumour with dismal prognosis due to critical anatomic location, diffuse brainstem infiltration, and profound resistance to systemic therapies. The intact blood-brain barrier (BBB) forms a formidable obstacle, excluding an estimated 98% of…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1016/j.ctrv.2026.103248",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185764",
+"pmid": "43185764",
+"doi": "10.1002/alz71966_007170",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "He S, Pelkmans J, Butts B, … Wharton W",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_007170"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185764/"
+}
+],
+"au": [
+"he|s",
+"pelkmans|j",
+"butts|b",
+"verble|d",
+"park|c",
+"watson|j",
+"swatson|e",
+"miners|j",
+"kehoe|p",
+"flynn|e",
+"hu|w",
+"wharton|w"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"pericytes"
+],
+"relevance": 3,
+"why": "The blood-brain barrier (BBB) is a selective layer that surrounds the blood vessels inside the brain, consisting mainly of endothelial cells, pericytes, and astrocytes. Damage to the BBB is associated with neurological disorders, including Alzheimer's disease (AD). Although factors contributing to BBB dysfunction are…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185760",
+"pmid": "43185760",
+"doi": "10.1002/alz71966_006297",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Cheng Y, Liu M, Gong K, … Cruchaga C",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006297"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185760/"
+}
+],
+"au": [
+"cheng|y",
+"liu|m",
+"gong|k",
+"chen|y",
+"lowery|j",
+"xu|y",
+"mu|r",
+"xie|y",
+"funk|s",
+"pottier|c",
+"cruchaga|c"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "White matter hyperintensity (WMH) is increasingly recognized as a major neuroimaging biomarker involved in various neurological disorders, including cerebral small vessel disease (CSVD) and Alzheimer's disease (AD). Despite the high prevalence of WMH, few studies have been conducted to disentangle the underlying…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185750",
+"pmid": "43185750",
+"doi": "10.1002/alz71966_009364",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Feizpour A, Dore V, Bourgeat P, … Rowe CC",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009364"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185750/"
+}
+],
+"au": [
+"feizpour|a",
+"dore|v",
+"bourgeat|p",
+"xia|y",
+"paranawithana|i",
+"fripp|j",
+"weiner|m",
+"sperling|r",
+"villemagne|v",
+"rowe|c"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"anti-tau",
+"apoe ε4",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Older age is linked to lower tau among cognitively impaired amyloid-beta positive (A+) individuals. This is attributed to reduced resilience or increased co-pathologies-factors hypothesized to drive clinical progression at lower tau in older individuals. We aimed to test this hypothesis. We included 188 A+ (>25…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185709",
+"pmid": "43185709",
+"doi": "10.1002/alz71966_001426",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Hyun J, Kantarci K, Mak E",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001426"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185709/"
+}
+],
+"au": [
+"hyun|j",
+"kantarci|k",
+"mak|e"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "To assess whether an association exists between the patient-reported Pittsburgh Sleep Quality Index global score (PSQI) and diffusion tensor imaging (DTI) metrics in a population with normal aging. Peer-reviewed, full-text observational studies of any design and language associating DTI free anisotropy (FA), mean…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001426",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185637",
+"pmid": "43185637",
+"doi": "10.1002/alz71966_008866",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Campitell J, Lee S, Matusz E, … Asken B",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_008866"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185637/"
+}
+],
+"au": [
+"campitell|j",
+"lee|s",
+"matusz|e",
+"desimone|j",
+"wang|w",
+"barker|w",
+"sokol|l",
+"marsiske|m",
+"curiel|r",
+"armstrong|m",
+"loewenstein|d",
+"smith|g",
+"duara|r",
+"vaillancourt|d",
+"saloner|r",
+"rayaprolu|s",
+"asken|b"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Expanding blood biomarker panels can better identify proteomic correlates of structural brain changes in aging and Alzheimer's disease (AD). Increased free water (FW) diffusion is highly sensitive to early neurodegeneration and may have diverse pathophysiological linkages. Mapping brain FW and plasma proteomic…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185635",
+"pmid": "43185635",
+"doi": "10.1002/alz71966_005363",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Caunca MR, Ackley S, Braskie MN, … Yaffe K",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005363"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185635/"
+}
+],
+"au": [
+"caunca|m",
+"ackley|s",
+"braskie|m",
+"borzage|m",
+"yaffe|k"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"apoe ε4",
+"csvd",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "In the context of the Amyloid-Tau-Neurodegeneration (ATN) Framework, it is unclear whether subclinical cerebrovascular disease (sCVD) is correlated with ATN biomarkers or whether it represents a separate pathophysiologic pathway. We evaluated how sCVD may improve model prediction for dementia with biomarker profiles…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185623",
+"pmid": "43185623",
+"doi": "10.1002/alz71966_008875",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Hsieh A, Davidson MH, Johnson A, … Kastelein JJ",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_008875"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185623/"
+}
+],
+"au": [
+"hsieh|a",
+"davidson|m",
+"johnson|a",
+"ditmarsch|m",
+"kastelein|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"phase 3"
+],
+"relevance": 3,
+"why": "Alzheimer's disease (AD) prevention trials require enrichment strategies that identify individuals most likely to demonstrate treatment response. The BROADWAY Phase 3 trial demonstrated that obicetrapib, an oral CETP inhibitor, significantly attenuated p-tau217 progression in ASCVD patients, with effects most…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185516",
+"pmid": "43185516",
+"doi": "10.1002/alz71966_005387",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Villa L, Gueddou A, Borrot M, … Gordon E",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005387"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185516/"
+}
+],
+"au": [
+"villa|l",
+"gueddou|a",
+"borrot|m",
+"su|z",
+"guizard|n",
+"gordon|e"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"phase 3"
+],
+"relevance": 3,
+"why": "Tau and amyloid PET positivity are often an inclusion criteria for Alzheimer's disease (AD) clinical trials. However, this can be costly as patients will often meet trial criteria but fail at PET screening, increasing trial operational burden. This is especially true in pre-symptomatic AD populations, where large…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185514",
+"pmid": "43185514",
+"doi": "10.1002/alz71966_001040",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Li B, Shao X, Group RN",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001040"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185514/"
+}
+],
+"au": [
+"li|b",
+"shao|x",
+"group|r"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"cerebral blood flow"
+],
+"relevance": 3,
+"why": "Juxtacortical white matter free water fraction (FWF) increases in Alzheimer's disease (AD) and correlates with cognitive decline. As the interstitial FWF relates to peri-arterial space fluid production and clearance, we explored whether water exchange rate via the blood-brain barrier (BBB) and blood perfusion drives…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001040",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185509",
+"pmid": "43185509",
+"doi": "10.1002/alz71966_001999",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Russell J, Schlachetzki Z, Rafii M",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001999"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185509/"
+}
+],
+"au": [
+"russell|j",
+"schlachetzki|z",
+"rafii|m"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic",
+"perivascular spaces"
+],
+"relevance": 3,
+"why": "Adults with Down syndrome (DS) display increased amyloid accumulation and early Alzheimer's disease (AD) pathology due to trisomy 21 resulting in an additional APP copy. A normally functioning glymphatic system is important in amyloid and tau clearance from the brain. In sporadic AD, glymphatic dysfunction, measured…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001999",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185404",
+"pmid": "43185404",
+"doi": "10.1002/alz71966_006235",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Tan NI, Tan YJ, Morgenroth E, … Ng ASL",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006235"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185404/"
+}
+],
+"au": [
+"tan|n",
+"tan|y",
+"morgenroth|e",
+"welton|t",
+"ng|k",
+"chiew|h",
+"ting|s",
+"keong|n",
+"kumar|s",
+"ng|a"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "The choroid plexus (ChP) supports the glymphatic system by secreting CSF which facilitates the clearance of neurotoxins, including amyloid-β and Tau implicated in Alzheimer's disease (AD). Although enlarged ChP and impaired glymphatic function has been associated with cognitive impairment and decline, the mediators of…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185363",
+"pmid": "43185363",
+"doi": "10.1002/alz71966_004186",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Bairakdar M, Dinesh D, Wang T, … Palacios N",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004186"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185363/"
+}
+],
+"au": [
+"bairakdar|m",
+"dinesh|d",
+"wang|t",
+"qi|q",
+"huttenhower|c",
+"gonzalez|h",
+"decarli|c",
+"kaplan|r",
+"ma|j",
+"palacios|n"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Cerebral white matter hyperintensities (WMH) are a key marker of cerebral small vessel disease and are associated with cognitive decline and AD/ADRD. Emerging evidence suggests that the gut microbiome may influence brain health through immune, metabolic, and inflammatory pathways; however, data linking gut microbial…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185349",
+"pmid": "43185349",
+"doi": "10.1002/alz71966_005884",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Na HK, Sun Y, Choi YY, … Lee PH",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005884"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185349/"
+}
+],
+"au": [
+"na|h",
+"sun|y",
+"choi|y",
+"lee|j",
+"chung|s",
+"sohn|y",
+"lyoo|c",
+"cho|h",
+"lee|p"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"apoe ε4"
+],
+"relevance": 3,
+"why": "In the pathogenesis of Alzheimer's disease (AD), the conversion from an amyloid-negative to an amyloid-positive state represents a critical inflection point that triggers the downstream pathological cascade of AD biomarkers. Given that anti-amyloid immunotherapy is most likely to be efficacious when administered prior…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_005884",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185346",
+"pmid": "43185346",
+"doi": "10.1002/alz71966_005435",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Casanova M, Barbosa P, Magno R, … ADDIA Consortium Members",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005435"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185346/"
+}
+],
+"au": [
+"casanova|m",
+"barbosa|p",
+"magno|r",
+"scalzitti|n",
+"kul|s",
+"mukesha|d",
+"keller|a",
+"boutillier|s",
+"firat|h",
+"members|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"frontotemporal",
+"lecanemab"
+],
+"relevance": 3,
+"why": "NeuroDeGene 2.0 is a targeted capture next-generation sequencing (NGS) panel developed to support differential diagnosis across clinically overlapping neurodegenerative disorders (NDs). With a primary focus on Alzheimer's disease (AD), it captures both disease-specific and shared genetic architecture across 19 NDs,…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_005435",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185321",
+"pmid": "43185321",
+"doi": "10.1002/alz71966_004567",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Musili LM, Riveros C, Omare D, … Momoh CT",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004567"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185321/"
+}
+],
+"au": [
+"musili|l",
+"riveros|c",
+"omare|d",
+"takam|x",
+"shah|j",
+"ponda|s",
+"nguku|s",
+"thesen|t",
+"blackmon|k",
+"momoh|c"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"lacune",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "Dementia prevention is a global health priority, particularly early detection markers that capture both brain integrity and functional health. The World Health Organization's concept of Intrinsic Capacity (IC) encompasses cognitive, locomotor, psychological, vitality, and sensory domains and offers a framework for…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004567",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185319",
+"pmid": "43185319",
+"doi": "10.1002/alz71966_003687",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Leng L, Chen Y, Peng G",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_003687"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185319/"
+}
+],
+"au": [
+"leng|l",
+"chen|y",
+"peng|g"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "It remains unclear whether and how glymphatic dysfunction mediates the topographically-specific relationship between white matter hyperintensities (WMH) and cognitive impairment along the Alzheimer's disease (AD) clinical spectrum. In a real-world cohort of 56 individuals with cognition unimpaired (CU), 89 mild…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_003687",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185316",
+"pmid": "43185316",
+"doi": "10.1002/alz71966_008946",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Asghariahmadabad M, Metanat P, Thomas M, … Nael K",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_008946"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185316/"
+}
+],
+"au": [
+"asghariahmadabad|m",
+"metanat|p",
+"thomas|m",
+"bonham|l",
+"lam|t",
+"kurt|m",
+"nguyen|h",
+"ellingson|t",
+"rauschecker|a",
+"sugrue|l",
+"savastano|l",
+"stephens|m",
+"rojas|j",
+"boxer|a",
+"miller|b",
+"rabinovici|g",
+"ljubenkov|p",
+"vandevrede|l",
+"nael|k"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"cerebral blood flow",
+"glymphatic"
+],
+"relevance": 3,
+"why": "Glymphatic dysfunction has been implicated in the pathophysiology of Alzheimer disease (AD), yet in vivo assessment remains controversial. Recent studies have leveraged modified arterial spin-labeling (ASL) MRI to quantify CSF signal at the cortical-CSF interface (refer as IF hereafter) as a surrogate of CSF water…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_008946",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185305",
+"pmid": "43185305",
+"doi": "10.1002/alz71966_009393",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Wang L, Lukacsovich D, Young J, … Martin ER",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009393"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185305/"
+}
+],
+"au": [
+"wang|l",
+"lukacsovich|d",
+"young|j",
+"gomez|l",
+"kunkle|b",
+"mao|z",
+"zhang|w",
+"chen|x",
+"oshea|d",
+"rundek|t",
+"martin|e"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"blood-brain barrier"
+],
+"relevance": 3,
+"why": "Cognitive reserve (CR) reflects variability in cognitive adaptability that modifies the impact of Alzheimer's disease (AD) pathology on cognition. However, blood-based biomarkers of CR have not been established in prodromal AD. We operationalized CR as memory reserve, defined by attenuation of the cerebrospinal fluid…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_009393",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185256",
+"pmid": "43185256",
+"doi": "10.1002/alz71966_001432",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Wafa MA, Ramadan NM, Andrade G, … Salama S",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001432"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185256/"
+}
+],
+"au": [
+"wafa|m",
+"ramadan|n",
+"andrade|g",
+"kharoub|r",
+"elshablangy|y",
+"falaky|a",
+"wafa|a",
+"sanad|y",
+"eldeeb|k",
+"salama|s"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"randomized"
+],
+"relevance": 3,
+"why": "Tumor necrosis factor-alpha (TNF-α) plays a central role in neuroinflammation and has been associated with Alzheimer's disease (AD) progression. Although individual studies suggest links between TNF-α levels and cognitive decline, the relationship remains uncertain. To address this gap, the present review correlates…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001432",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185244",
+"pmid": "43185244",
+"doi": "10.1002/alz71966_002337",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Song H, Walker KA, Morrill VN, … Gottesman RF",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002337"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185244/"
+}
+],
+"au": [
+"song|h",
+"walker|k",
+"morrill|v",
+"jack|c",
+"hughes|t",
+"griswold|m",
+"windham|b",
+"gottesman|r"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Systemic inflammation has been implicated in Alzheimer's disease and related dementia but is also associated with cerebral small vessel disease and brain atrophy. However, the long-term cumulative effects and temporal trajectories of systemic inflammation from midlife through late life in relation to later-life…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002337",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185173",
+"pmid": "43185173",
+"doi": "10.1002/alz71966_010443",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Windham BG, Zhu XJ, Senjem ML, … Vemuri P",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010443"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185173/"
+}
+],
+"au": [
+"windham|b",
+"zhu|x",
+"senjem|m",
+"spychalla|a",
+"graff-radford|j",
+"petersen|r",
+"jack|c",
+"cogswell|p",
+"mosley|t",
+"griswold|m",
+"vemuri|p"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Dual impairment in cognition and mobility contributes to poor quality of life and substantial financial costs. We sought to identify brain imaging markers associated with cognitive impairment (CI), mobility impairment (MI), or dual impairment in cognition and mobility (CI-MI), focusing on brain regions previously…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_010443",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185160",
+"pmid": "43185160",
+"doi": "10.1002/alz71966_003709",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Yang B, Earnest T, Bilgel M, … Alzheimer’s Disease Neuroimaging Initiative, for the Preclinical Alzheimer’s Disease Consortium",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_003709"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185160/"
+}
+],
+"au": [
+"yang|b",
+"earnest|t",
+"bilgel|m",
+"albert|m",
+"johnson|s",
+"davatzikos|c",
+"erus|g",
+"masters|c",
+"miller|m",
+"bakker|a",
+"morris|j",
+"benzinger|t",
+"gordon|b",
+"sotiras|a",
+"alzheimers disease neuroimaging initiative|f"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"placebo"
+],
+"relevance": 3,
+"why": "In clinical trials for Alzheimer's disease (AD), stratification and selective enrollment of candidates by known risk factors is commonly employed to potentially improve the likelihood of observing a treatment effect. Recent studies have suggested that machine learning (ML) stratification may provide greater benefits…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_003709",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185155",
+"pmid": "43185155",
+"doi": "10.1002/alz71966_002870",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Kiviniemi V",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002870"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185155/"
+}
+],
+"au": [
+"kiviniemi|v"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic"
+],
+"relevance": 3,
+"why": "Recent findings underlying the multifaceted changes in Alzheimer's disease (AD) pathology indicate an early failure of brain hydrodynamic solute transport leading to cessation of soluble protein exchange prior to protein accumulations, inflammation and neurocognitive changes. Macroscopically the I/CSF solute transport…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002870",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185147",
+"pmid": "43185147",
+"doi": "10.1002/alz71966_010011",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Mirza S, Bronskill S, Ramirez J, … Black S",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010011"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185147/"
+}
+],
+"au": [
+"mirza|s",
+"bronskill|s",
+"ramirez|j",
+"herrmann|n",
+"lanctot|k",
+"masellis|m",
+"black|s"
+],
+"topics": [
+"csvd",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"frontotemporal",
+"vascular dementia",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Disability as assessed by activities of daily living(ADL) is a common feature of all dementias. White matter hyperintensities(WMH) and neuropsychiatric symptoms are prevalent in all neurodegenerative disorders(NDDs) and contribute to morbidity and dependence. However, it remains unexplored how these factors associate…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_010011",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185140",
+"pmid": "43185140",
+"doi": "10.1002/alz71966_002777",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Aimagambetova B",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002777"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185140/"
+}
+],
+"au": [
+"aimagambetova|b"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"csvd",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Arterial stiffness and its surrogate, estimated pulse wave velocity (ePWV), have been consistently linked to cerebral small-vessel disease (CSVD), white matter hyperintensity volume (WMHV), and cognitive impairment. However, the extent to which WMHV explains the association between arterial stiffness and subsequent…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002777",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185137",
+"pmid": "43185137",
+"doi": "10.1002/alz71966_005807",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Baldaranov D, Wang S, Raman R, … Rafii MS",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005807"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185137/"
+}
+],
+"au": [
+"baldaranov|d",
+"wang|s",
+"raman|r",
+"ernstrom|k",
+"jack|c",
+"sperling|r",
+"aisen|p",
+"rafii|m"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"aria"
+],
+"relevance": 3,
+"why": "Cerebral MicroHemorrhages (CMHs) are reported as important adverse event (ARIA H) in clinical trials for Alzheimer's disease (AD) with anti-amyloid drugs. At the same time, they are relevant in the rest of the elderly population as a sign of cerebrovascular disease. This study aims to examine if the number of CMHs…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_005807",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185110",
+"pmid": "43185110",
+"doi": "10.1002/alz71966_002796",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Ramos VG, Carello-Collar G, Mensch AN, … Zimmer ER",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002796"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185110/"
+}
+],
+"au": [
+"ramos|v",
+"carello-collar|g",
+"mensch|a",
+"dahlem|m",
+"bensussan|g",
+"vaz|i",
+"barcellos|l",
+"vanni|i",
+"siebert|m",
+"de bastiani|m",
+"souza|d",
+"zimmer|e"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"apoeε4",
+"blood-brain barrier",
+"huntington"
+],
+"relevance": 3,
+"why": "Neurodegenerative diseases (NDDs), including Alzheimer's disease (AD), Huntington's disease (HD), Multiple Sclerosis (MS), and Parkinson's disease (PD), are primarily characterized by the accumulation of misfolded proteins and progressive neuronal loss. Despite these shared pathological features, common transcriptomic…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002796",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185108",
+"pmid": "43185108",
+"doi": "10.1002/alz71966_004963",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Mishra S, Karimi H, Exell T, … Daugherty AM",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004963"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185108/"
+}
+],
+"au": [
+"mishra|s",
+"karimi|h",
+"exell|t",
+"peltier|s",
+"noll|d",
+"hampstead|b",
+"iordan|a",
+"daugherty|a"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Corpus callosum microstructure (CC) has been proposed as a biomarker for vascular contributions to cognitive impairment. The purpose of this study is to compare CC microstructure measures from the \"Standard Model\" (SM) biophysical model, which discriminates distinct microstructural subcomponents, to diffusion tensor…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004963",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185086",
+"pmid": "43185086",
+"doi": "10.1002/alz71966_001457",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Zhang Z, Le C, Zhang S",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001457"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185086/"
+}
+],
+"au": [
+"zhang|z",
+"le|c",
+"zhang|s"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "Optical coherence tomography angiography (OCTA) has revealed ocular microvascular alterations in both Alzheimer's disease (AD) and cerebral small vessel disease (SVD). However, whether these retinal and choroidal changes reflect disease-specific cerebral pathophysiology remains unclear. In this cross-sectional study,…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001457",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185064",
+"pmid": "43185064",
+"doi": "10.1002/alz71966_000598",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Mendoza S, Yang Z, Zhao C, … Wang DJ",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_000598"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185064/"
+}
+],
+"au": [
+"mendoza|s",
+"yang|z",
+"zhao|c",
+"lamas|j",
+"jann|k",
+"harrington|m",
+"ringman|j",
+"jiang|x",
+"shi|y",
+"wang|d"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"vascular cognitive impairment"
+],
+"relevance": 3,
+"why": "Cerebral Small Vessel Disease (cSVD) is the main cause of Vascular Cognitive Impairment and Dementia (VCID). Existing MRI modalities primarily detect parenchymal lesions of cSVD, which reflect downstream changes rather than directly visualizing small cerebral blood vessels. Here, we developed and applied a novel deep…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_000598",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185056",
+"pmid": "43185056",
+"doi": "10.1002/alz71966_010490",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Watson J, Misiura M, Pelkmans J, … Wharton W",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010490"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185056/"
+}
+],
+"au": [
+"watson|j",
+"misiura|m",
+"pelkmans|j",
+"butts|b",
+"swatson|e",
+"park|c",
+"verble|d",
+"flynn|e",
+"miners|s",
+"kehoe|p",
+"wharton|w"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"bbb",
+"permeability"
+],
+"relevance": 3,
+"why": "With a growing prevalence of Alzheimer's disease (AD), there is an increased need to identify biomarkers that can indicate disease presence at the earliest stage possible. Research suggests that systemic and brain vascular dysfunction, including arterial stiffness and blood-brain-barrier (BBB) breakdown, strongly…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_010490",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185034",
+"pmid": "43185034",
+"doi": "10.1002/alz71966_008982",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Vargas-Gonzalez JC, Martinez-Valbuena I, Janet T, … Tartaglia MC",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_008982"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185034/"
+}
+],
+"au": [
+"vargas-gonzalez|j",
+"martinez-valbuena|i",
+"janet|t",
+"clementi|c",
+"ingelsson|m",
+"masellis|m",
+"sara|m",
+"black|s",
+"zotovic|l",
+"de mayo|j",
+"kumar|s",
+"mccallum|j",
+"morris|f",
+"chertkow|h",
+"lopes-troncoso|l",
+"cortez|k",
+"tang-wai|d",
+"tartaglia|m"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "In vivo biomarkers enable the detection of mixed neurodegenerative pathologies and support precision medicine in clinical practice. Plasma neurofilament light chain (NfL) and Glial Fibrillary Acidic Protein (GFAP) reflect neurodegeneration severity and progression, but their relationship to co-existing Alzheimer's…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185031",
+"pmid": "43185031",
+"doi": "10.1002/alz71966_008999",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Joseph-Mathurin N, Heo G, Timsina J, … Dominantly Inherited Alzheimer Network",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_008999"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185031/"
+}
+],
+"au": [
+"joseph-mathurin|n",
+"heo|g",
+"timsina|j",
+"chen|g",
+"massoumzadeh|p",
+"strain|j",
+"shirzadi|z",
+"gordon|b",
+"llibre-guerra|j",
+"hassenstab|j",
+"ibanez|l",
+"chhatwal|j",
+"morris|j",
+"perrin|r",
+"xiong|c",
+"bateman|r",
+"mcdade|e",
+"benzinger|t",
+"cruchaga|c",
+"network|d"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"cerebral amyloid angiopathy",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Cerebral amyloid angiopathy (CAA) is associated with aging but is seen in Autosomal dominant Alzheimer disease (ADAD) despite its young age of onset. Evaluating proteomic signatures of imaging markers of CAA in ADAD may elucidate shared pathways. We aim to identify proteomic signatures associated with ADAD and CAA…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43184992",
+"pmid": "43184992",
+"doi": "10.1002/alz71966_009489",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Kaye J, Mattek N, Speers A, … Wright K",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009489"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184992/"
+}
+],
+"au": [
+"kaye|j",
+"mattek|n",
+"speers|a",
+"marcoe|j",
+"mar|a",
+"au-yeung|w",
+"beattie|z",
+"hanna|e",
+"pierce|a",
+"silbert|l",
+"shang|y",
+"schwartz|d",
+"steele|j",
+"thomas|c",
+"wright|k"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"placebo"
+],
+"relevance": 3,
+"why": "Conventional cognitive testing and self-report questionnaires used in clinical trials for Alzheimer's disease (AD) especially in prodromal stages are poorly sensitive to detect subtle, gradual clinical change, and lack ecological validity. Digital biomarkers (DBs) can detect salient change objectively, continuously…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_009489",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184970",
+"pmid": "43184970",
+"doi": "10.1002/alz71966_001971",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Nguyen-Hao HT, Maskey D, Sutherland GT",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001971"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184970/"
+}
+],
+"au": [
+"nguyen-hao|h",
+"maskey|d",
+"sutherland|g"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aqp4"
+],
+"relevance": 3,
+"why": "Advancements in molecular and genetic techniques have expanded Alzheimer's disease (AD) neuropathology-centric view to encompass complex molecular and cell-to-cell interactions. Multiplex immunofluorescence (mIF) is a foundational technique enabling the visualisation and quantification of these interactions. Yet,…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001971",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184946",
+"pmid": "43184946",
+"doi": "10.1002/alz71966_002812",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Powles SJT, Friedrichsen K, Flores S, … Benzinger TLS",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002812"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184946/"
+}
+],
+"au": [
+"powles|s",
+"friedrichsen|k",
+"flores|s",
+"rajamanickam|j",
+"keefe|s",
+"hoagey|d",
+"mckay|n",
+"simmons|a",
+"sabaredzovic|e",
+"chen|g",
+"jones|l",
+"soda|a",
+"liu|j",
+"doering|s",
+"jana|n",
+"ibanez|l",
+"morris|j",
+"an|h",
+"brier|m",
+"tu|z",
+"benzinger|t"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"vascular dementia",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Neuroinflammation plays a significant role in Alzheimer's disease (AD) as both a driver and consequence of disease pathology, with peripheral inflammation hypothesized to contribute to neuroinflammation. [11C]-CS1P1 (CS1P1) is a novel PET tracer targeting sphingosine-1-phosphate-receptor-1 (S1PR1), a receptor…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002812",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184944",
+"pmid": "43184944",
+"doi": "10.1002/alz71966_002802",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Vedaei F, Srinivasan D, Erus G, … Nasrallah IM",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002802"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184944/"
+}
+],
+"au": [
+"vedaei|f",
+"srinivasan|d",
+"erus|g",
+"parker|d",
+"yaffe|k",
+"sorond|f",
+"jacobs|d",
+"launer|l",
+"lackland|d",
+"davatzikos|c",
+"bryan|r",
+"nasrallah|i"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Small vessel disease (SVD) is a common age-related brain disorder associated with white matter hyperintensities (WMH) identified by MRI. SVD is heterogeneous across individuals due to differences in genetics and cerebrovascular risk factor (CVRF) exposure. This study explores cross-sectional and longitudinal changes…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002802",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184625",
+"pmid": "43184625",
+"doi": "10.1002/alz71966_008578",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Ryan NS, Şimşekoglu R, Nasir M, … Fox NC",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_008578"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184625/"
+}
+],
+"au": [
+"ryan|n",
+"simsekoglu|r",
+"nasir|m",
+"chemas|p",
+"chappa|e",
+"rice|h",
+"ocal|d",
+"zhang|x",
+"belder|c",
+"aslanyam|a",
+"paterson|r",
+"weston|p",
+"fox|n"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"cerebral amyloid angiopathy",
+"microbleed"
+],
+"relevance": 3,
+"why": "In autosomal dominant familial Alzheimer's disease (ADAD), mutations in PSEN1, PSEN2 and APP alter amyloid-beta (Aβ) processing by gamma-secretase (GSEC), driving production of longer Aβ fragments that deposit in brain tissue as plaques and in blood vessel walls as cerebral amyloid angiopathy (CAA). Age at symptom…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_008578",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184603",
+"pmid": "43184603",
+"doi": "10.1002/alz71966_004241",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Baker SL, Tissot C, Tsai HY, … Pa J",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004241"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184603/"
+}
+],
+"au": [
+"baker|s",
+"tissot|c",
+"tsai|h",
+"lee|j",
+"juarez|a",
+"landau|s",
+"phillips|e",
+"tosun-turgut|d",
+"casaletto|k",
+"gong|z",
+"bouhrara|m",
+"grotzinger|h",
+"jacobs|e",
+"reid|r",
+"pa|j"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"cerebral blood flow",
+"glymphatic"
+],
+"relevance": 3,
+"why": "The cessation of hormones related to menopause signify a change in women's brain health that could make the brain more susceptible to Alzheimer's disease. However, the evidence for how menopause hormone therapy (MHT) impacts the long-term health of the brain is mixed. to understand the short-term impact of MHT and…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004241",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184601",
+"pmid": "43184601",
+"doi": "10.1002/alz71966_006866",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Chen Y, Kwapong WR",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006866"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184601/"
+}
+],
+"au": [
+"chen|y",
+"kwapong|w"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"frontotemporal",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Frontotemporal dementia (FTD) is a neurodegenerative disorder with a suspected vascular component. However, the relationship between retinal and cerebral microvascular alterations in FTD remains underexplored. This study investigates retinal microvasculature and its association with cerebral small vessel disease (SVD)…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_006866",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184595",
+"pmid": "43184595",
+"doi": "10.1002/alz71966_005561",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Penn D, Gill F, Warrington O, Webb A",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005561"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184595/"
+}
+],
+"au": [
+"penn|d",
+"gill|f",
+"warrington|o",
+"webb|a"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"vascular dementia"
+],
+"relevance": 3,
+"why": "Cerebral small vessel disease (cSVD) is implicated in vascular dementia (VaD), yet underlying haemodynamic mechanisms remain incompletely understood. Diastolic blood pressure (DBP) extremes may either compromise cerebral perfusion or drive neurovascular injury. We investigated associations between DBP, resting…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_005561",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184590",
+"pmid": "43184590",
+"doi": "10.1002/alz71966_006325",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Junco B, Tarraf W, DeCarli C, … Ramos AR",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006325"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184590/"
+}
+],
+"au": [
+"junco|b",
+"tarraf|w",
+"decarli|c",
+"gonzalez|h",
+"penedo|f",
+"agudelo|c",
+"kaur|s",
+"gonzalez|k",
+"sotres-alvarez|d",
+"villegas|p",
+"mossavar-rahmani|y",
+"gallo|l",
+"fuentes|a",
+"daviglus|m",
+"testai|f",
+"zhou|h",
+"mcintosh|r",
+"ramos|a"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"microbleed",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "Obstructive sleep apnea (OSA) disproportionately affects Hispanics/Latinos, yet its long-term impact on cerebrovascular brain health is unclear. Cerebral small vessel disease (SVD) is a major contributor to cognitive decline and Alzheimer's disease and related dementias and is characterized by MRI markers including…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43184571",
+"pmid": "43184571",
+"doi": "10.1002/alz71966_006851",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Wang Z, Kwapong WR",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006851"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184571/"
+}
+],
+"au": [
+"wang|z",
+"kwapong|w"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"apoe ε4",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "Retinal vasculature provides a non-invasive window to cerebral microvascular pathology. We investigated whether retinal microvascular alterations are associated with cerebral amyloid burden, small vessel disease (SVD), plasma biomarkers, and cognition in Alzheimer's disease (AD), and whether neuroimaging markers…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_006851",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184570",
+"pmid": "43184570",
+"doi": "10.1002/alz71966_006865",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Qiu Y, Mao C, Li B, … Gao J",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006865"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184570/"
+}
+],
+"au": [
+"qiu|y",
+"mao|c",
+"li|b",
+"jiang|y",
+"bao|j",
+"you|y",
+"wang|t",
+"li|y",
+"wang|w",
+"chu|s",
+"jin|w",
+"fan|p",
+"hou|b",
+"huang|x",
+"wu|m",
+"wang|y",
+"lei|d",
+"sha|l",
+"xu|q",
+"qiu|l",
+"huo|l",
+"feng|f",
+"dong|l",
+"gao|j"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "To characterize spatiotemporal atrophy subtypes in \"pure\" Alzheimer disease (AD) and investigate their associations with specific cognitive profiles, cerebrovascular lesions, and prognostic utility compared to fluid biomarkers. We applied the Subtype and Stage Inference (SuStaIn) algorithm to structural MRI data from…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_006865",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184567",
+"pmid": "43184567",
+"doi": "10.1002/alz71966_005555",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Emanuel JE, Shi R, Farinas MF, … Karikari TK",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005555"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184567/"
+}
+],
+"au": [
+"emanuel|j",
+"shi|r",
+"farinas|m",
+"zeng|x",
+"gildengers|a",
+"lopresti|b",
+"royse|s",
+"karikari|t"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized",
+"trem2"
+],
+"relevance": 3,
+"why": "Lithium is known to inhibit GSK3β, a key kinase involved in tau phosphorylation. Brain lithium levels are reduced in individuals with mild cognitive impairment (MCI) and Alzheimer disease (AD), and lithium exposure has been associated with lower dementia rates, suggesting a potential protective effect against AD.…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_005555",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184542",
+"pmid": "43184542",
+"doi": "10.1002/alz71966_002050",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Bahrami M, Laurienti PJ, Tanley JE, … Hughes TM",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002050"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184542/"
+}
+],
+"au": [
+"bahrami|m",
+"laurienti|p",
+"tanley|j",
+"lyday|r",
+"bateman|j",
+"casanova|r",
+"rudolph|m",
+"habes|m",
+"heckbert|s",
+"bryan|r",
+"nasrallah|i",
+"hughes|t"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"microbleed",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "Cerebral microbleeds (CMB) are a common MRI finding in aging and a marker of cerebral small vessel disease in Alzheimer's disease (AD). Critically, the association between CMB and connectivity in functional brain networks in the context of AD/ADRD remains largely unknown. We used unique data from the Multi-Ethnic…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002050",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
 "id": "pmid-43184450",
 "pmid": "43184450",
 "doi": "10.1002/alz71966_008603",
@@ -6173,6 +10783,1851 @@
 "relevance": 2,
 "why": "ALS/FTD are related fatal neurodegenerative disorders characterized by progressive loss of motor neurons in the spinal cord and motor cortex or excitatory neurons of the frontal cortex. These diseases develop for years with mild or no overt symptoms, and often by the time of diagnosis interventions are too late to…",
 "addedAt": "2026-12-14",
+"source": "auto"
+},
+{
+"id": "pmid-43186460",
+"pmid": "43186460",
+"doi": "10.1016/j.biomaterials.2026.124840",
+"title": "Engineered macrophage exosome-modified lipid nanoparticles enable co-delivery of YTHDF2 siRNA and IFN-γ mRNA for glioblastoma immunotherapy.",
+"authors": "Wang C, Sun Z, Liu J, … Sun C",
+"journal": "Biomaterials",
+"journal_iso": "Biomaterials",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.biomaterials.2026.124840"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43186460/"
+}
+],
+"au": [
+"wang|c",
+"sun|z",
+"liu|j",
+"zhao|q",
+"qiu|c",
+"chi|n",
+"sun|y",
+"zhang|h",
+"deng|g",
+"sun|c"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"nanoparticle"
+],
+"relevance": 2,
+"why": "Glioblastoma (GBM) is characterized by high invasiveness and profound immunosuppression, and its treatment is constrained by both the blood-brain barrier (BBB) and the immunosuppressive tumor microenvironment. Efficient delivery of nucleic acid therapeutics to brain tumors while simultaneously relieving…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185782",
+"pmid": "43185782",
+"doi": "10.1002/alz71966_010334",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Lenér F, Stankeviciute L, Sridhar R, … Schöll M",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010334"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185782/"
+}
+],
+"au": [
+"lener|f",
+"stankeviciute|l",
+"sridhar|r",
+"bosch|i",
+"ohman|f",
+"franzmeier|n",
+"berron|d",
+"kern|s",
+"zetterberg|h",
+"blennow|k",
+"poulakis|k",
+"scholl|m"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"glp-1"
+],
+"relevance": 2,
+"why": "Addressing modifiable risk factors, many of which are pharmacologically treatable, may prevent up to 45% of dementia cases. Antihypertensives, statins, Sodium-glucose cotransporter 2 (SGLT2) inhibitors, and Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) have been associated with reduced dementia risk, whereas…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185775",
+"pmid": "43185775",
+"doi": "10.1002/alz71966_001873",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Bauer CE, Pappas C, Gold BT",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001873"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185775/"
+}
+],
+"au": [
+"bauer|c",
+"pappas|c",
+"gold|b"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease"
+],
+"relevance": 2,
+"why": "Cerebral small vessel disease (cSVD), one of the primary causes of vascular contributions to cognitive impairment and dementia (VCID), is often linked to preceding chronic hyperlipidemia. While cSVD is predictive of numerous cognitive deficits, particularly in the domain of executive function (EF), the direct…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185742",
+"pmid": "43185742",
+"doi": "10.1002/alz71966_007173",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "van Laere K, Lodeweyckx T, Celen S, … Smith RA",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_007173"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185742/"
+}
+],
+"au": [
+"van laere|k",
+"lodeweyckx|t",
+"celen|s",
+"koole|m",
+"porters|k",
+"cohilis|m",
+"serdons|k",
+"chen|m",
+"chen|j",
+"bansal|s",
+"simmons|t",
+"wang|y",
+"xue|y",
+"krakovich|a",
+"schwartz|j",
+"lentz|k",
+"du|s",
+"dines|k",
+"hargreaves|r",
+"thomas|m",
+"gleichmann|m",
+"de hoon|j",
+"smith|r"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"phase 1"
+],
+"relevance": 2,
+"why": "BMS-986368 is a novel, orally administered, CNS-penetrant, dual covalent inhibitor of fatty acid amide hydrolase (FAAH) and monoacylglycerol lipase (MAGL)-key enzymes responsible for the degradation of the endocannabinoids anandamide (AEA) and 2-arachidonoylglycerol (2-AG), respectively. By elevating central and…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185686",
+"pmid": "43185686",
+"doi": "10.1002/alz71966_002706",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Sankhe K, Burhan AM, Campbell B, … Lanctôt K",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002706"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185686/"
+}
+],
+"au": [
+"sankhe|k",
+"burhan|a",
+"campbell|b",
+"desmarais|p",
+"fischer|c",
+"goodarzi|z",
+"herrmann|n",
+"ismail|z",
+"seitz|d",
+"wilchesky|m",
+"lanctot|k"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"frontotemporal",
+"neurovascular unit"
+],
+"relevance": 2,
+"why": "Apathy is a persistent neuropsychiatric symptom (NPS) present across the neurocognitive disorder (NCD) spectrum. Neuronal and astroglial injury contribute to cognitive dysfunction but links to NPS such as apathy remain unknown. Here, we investigated associations between apathy and neuronal and astroglial injury…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185643",
+"pmid": "43185643",
+"doi": "10.1002/alz71966_010710",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Deep G, Kumar A, Su Y, … Craft S",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010710"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185643/"
+}
+],
+"au": [
+"deep|g",
+"kumar|a",
+"su|y",
+"singh|s",
+"hsu|f",
+"register|t",
+"brinkley|t",
+"sutphen|c",
+"risacher|s",
+"sai|k",
+"rundle|m",
+"craft|s"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Modified Mediterranean-Ketogenic diet (MMKD) has shown favorable effects on CSF amyloid beta (Aβ) and cerebral ketone uptake in adults at-risk for or with mild cognitive impairment (MCI), compared with a low-fat American Heart Association diet (AHAD). Neurons rely on GLUT3 for glucose transport that is reduced in…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185639",
+"pmid": "43185639",
+"doi": "10.1002/alz71966_010725",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Ghirardini S, Vicidomini R, Edison P",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010725"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185639/"
+}
+],
+"au": [
+"ghirardini|s",
+"vicidomini|r",
+"edison|p"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"phase i"
+],
+"relevance": 2,
+"why": "Alzheimer's Disease (AD) is characterized by a long preclinical phase initiated by the accumulation of amyloid-beta (Aβ) plaques. Prolonged exposure to Aβ is thought to induce a chronic neuroinflammatory response, primarily mediated by microglial activation. Activated microglia overexpress the 18-kDa translocator…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185631",
+"pmid": "43185631",
+"doi": "10.1002/alz71966_006225",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Das L, Burgon T, Bhatt K, … Valdenor C",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006225"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185631/"
+}
+],
+"au": [
+"das|l",
+"burgon|t",
+"bhatt|k",
+"ferrara|k",
+"paculdo|d",
+"de belen|e",
+"valdenor|c"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Accurate diagnosis and staging of Alzheimer's disease (AD) is increasingly important with the expanding availability of disease-modifying therapies. Blood-based biomarkers (BBMs) offer a less invasive alternative to positron emission tomography (PET) and cerebrospinal fluid (CSF) analysis. Following the July 2025…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185620",
+"pmid": "43185620",
+"doi": "10.1002/alz71966_005374",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Wu Q, Ponleitner M, Shekarchizadeh N, … FTLD Consortium Germany",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005374"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185620/"
+}
+],
+"au": [
+"wu|q",
+"ponleitner|m",
+"shekarchizadeh|n",
+"mueller|k",
+"zhang|x",
+"anderl-straub|s",
+"diehl-schmid|j",
+"fassbender|k",
+"fliessbach|k",
+"kornhuber|j",
+"jahn|h",
+"klassubek|j",
+"lauer|m",
+"levin|j",
+"prudlo|j",
+"schonecker|s",
+"synofzik|m",
+"wiltfang|j",
+"weishaupt|j",
+"otto|m",
+"kohler|w",
+"schroeter|m",
+"germany|f"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"frontotemporal",
+"white matter hyperintensit"
+],
+"relevance": 2,
+"why": "White matter hyperintensities (WMHs) are a common MRI finding and established markers of vascular and neurodegenerative pathology in Alzheimer's disease (AD), yet their role in frontotemporal lobar degeneration (FTLD) remains poorly defined. Existing FTLD studies are sparse, often limited to single syndromes or…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185596",
+"pmid": "43185596",
+"doi": "10.1002/alz71966_003196",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Erickson C, Langlois C, Wood EM, … Langbaum J",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_003196"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185596/"
+}
+],
+"au": [
+"erickson|c",
+"langlois|c",
+"wood|e",
+"egleston|b",
+"harkins|k",
+"mim|r",
+"john|s",
+"ofidis|d",
+"enos|j",
+"salata|h",
+"desantiago|d",
+"largent|e",
+"reiman|e",
+"denkinger|m",
+"ashton|n",
+"roberts|s",
+"karlawish|j",
+"bradbury|a",
+"langbaum|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Regulatory approval of p-Tau217 for the diagnosis of Alzheimer's disease (AD) pathology will broaden use of AD blood-biomarkers (BBM) in clinical diagnosis and management. The growing utility of BBM, a shortage of genetic counselors and dementia specialists, and, in the United States, the 21st Century Cures Act, which…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185593",
+"pmid": "43185593",
+"doi": "10.1002/alz71966_006265",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Thomson S, Graham ME, Global Neurodegeneration Proteomics Consortium, … Finney CA",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006265"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185593/"
+}
+],
+"au": [
+"thomson|s",
+"graham|m",
+"consortium|g",
+"burns|j",
+"slawson|c",
+"swerdlow|r",
+"wilkins|h",
+"shvetcov|a",
+"finney|c"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"induced pluripotent"
+],
+"relevance": 2,
+"why": "Reliable biomarkers that reflect brain pathology are essential for Alzheimer's disease (AD) diagnosis and therapeutic monitoring. Human induced pluripotent stem cell (iPSC)-derived cortical organoids offer a patient-specific, human-relevant model, however, their translational value depends on their ability to…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185584",
+"pmid": "43185584",
+"doi": "10.1002/alz71966_003185",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Langbaum JB, Erickson C, Langlois C, … Bradbury AR",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_003185"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185584/"
+}
+],
+"au": [
+"langbaum|j",
+"erickson|c",
+"langlois|c",
+"wood|e",
+"egleston|b",
+"harkins|k",
+"largent|e",
+"reiman|e",
+"denkinger|m",
+"ashton|n",
+"roberts|j",
+"karlawish|j",
+"bradbury|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Several emerging trends necessitate the development of scalable approaches to returning Alzheimer's disease (AD) genetic and biomarker information to patients and research participants. Multiple ongoing clinical trials of preclinical AD-modifying therapies are expected to report primary outcomes during the next few…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43185495",
+"pmid": "43185495",
+"doi": "10.1002/alz71966_001077",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Leinonen V, Lipponen A, Räsänen J, … Hiltunen M",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_001077"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185495/"
+}
+],
+"au": [
+"leinonen|v",
+"lipponen|a",
+"rasanen|j",
+"heikkinen|s",
+"hiltunen|m"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Normal pressure hydrocephalus (NPH) is a distinct differential diagnostic entity between cognitive and movement disorders. Potentially positive family history is noted in 10-20% of patients with idiopathic NPH. In addition to shunt-treated relatives, occurrence of triad symptoms, other neurological diseases and…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_001077",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185347",
+"pmid": "43185347",
+"doi": "10.1002/alz71966_005406",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Ramos JMP, Garbarino V, Johnson S, … Orr ME",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005406"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185347/"
+}
+],
+"au": [
+"ramos|j",
+"garbarino|v",
+"johnson|s",
+"hendrix|s",
+"craft|s",
+"tchkonia|t",
+"kirkland|j",
+"gonzales|m",
+"orr|m"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"phase 1"
+],
+"relevance": 2,
+"why": "Senescent cell accumulation contributes to the progression of age-related neurodegenerative disorders, including Alzheimer's disease (AD). Clinical trials targeting cellular senescence remain in early stages and have yet to establish reliable outcome measures that reflect senescent cell burden and therapeutic response…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_005406",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185326",
+"pmid": "43185326",
+"doi": "10.1002/alz71966_010393",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Dadsena R, Costa AS, David S, … Haeger A",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010393"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185326/"
+}
+],
+"au": [
+"dadsena|r",
+"costa|a",
+"david|s",
+"haberl|l",
+"schulz|j",
+"reetz|k",
+"haeger|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Physical activity is considered a promising non-pharmacological approach to influence brain and clinical trajectories in early Alzheimer's disease (AD). However, longitudinal effects on hippocampal and amygdalar subfields and their functional connectivity in the context of a physical activity intervention remains…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_010393",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185300",
+"pmid": "43185300",
+"doi": "10.1002/alz71966_006713",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Sloan LJ, Garceau D, Ryan N, … Sasner M",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006713"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185300/"
+}
+],
+"au": [
+"sloan|l",
+"garceau|d",
+"ryan|n",
+"pomeroy-tuck|j",
+"pandey|r",
+"chidambaram|r",
+"ragan|t",
+"bloss|e",
+"carter|g",
+"oblak|a",
+"rizzo|s",
+"sasner|m"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"caa"
+],
+"relevance": 2,
+"why": "The knock-in APPSAA mouse model was developed as a next-generation alternative to transgenic APP models of familial Alzheimer's disease (AD) (Xia et al, 2022). Pre-clinical AD research typically uses transgenic APP mouse models despite confounding variables including genetic drift, sexual dimorphism, and exaggerated…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_006713",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185289",
+"pmid": "43185289",
+"doi": "10.1002/alz71966_004987",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Xu H, Zhu N, Chen C, … Eriksdotter M",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004987"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185289/"
+}
+],
+"au": [
+"xu|h",
+"zhu|n",
+"chen|c",
+"jakob|n",
+"skillback|t",
+"jonsson|l",
+"kern|s",
+"zetterberg|h",
+"garcia-ptacek|s",
+"eriksdotter|m"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Midlife obesity, measured by body mass index (BMI), is associated with an increased risk of dementia, whereas low BMI in late life is linked to late-onset Alzheimer's disease and vascular complications. However, the relationship between BMI and cerebrospinal fluid (CSF) biomarkers of Alzheimer's disease and related…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004987",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185237",
+"pmid": "43185237",
+"doi": "10.1002/alz71966_002344",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Marth L, Schönecker S, Arco JE, … Levin J",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002344"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185237/"
+}
+],
+"au": [
+"marth|l",
+"schonecker|s",
+"arco|j",
+"martinez-murcia|f",
+"wagemann|o",
+"stockbauer|a",
+"prix|c",
+"bernhardt|a",
+"wlasich|e",
+"dogdu|c",
+"priller|j",
+"kuhn|a",
+"petzold|g",
+"spottke|a",
+"falkenburger|b",
+"dinter|e",
+"wiltfang|j",
+"zerr|i",
+"floel|a",
+"duzel|e",
+"prudlo|j",
+"hellmann-regen|j",
+"buerger|k",
+"perneczky|r",
+"lingor|p",
+"teipel|s",
+"synofzik|m",
+"wagner|m",
+"bosseron|f",
+"ramirez|a",
+"hoglinger|g",
+"schneider|a",
+"levin|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"apoe ε4",
+"frontotemporal"
+],
+"relevance": 2,
+"why": "Concomitant Alzheimer disease (AD) pathology is frequent in non-amnestic syndromes typically associated with frontotemporal lobar degeneration (FTLD). Blood-based biomarkers (BBMs), particularly tau phosphorylated at threonine 217 (p-tau217), enable in vivo detection of AD pathology and may influence cognitive…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002344",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185161",
+"pmid": "43185161",
+"doi": "10.1002/alz71966_010439",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Goldstein LE, Lima LCF, Kotredes KP, … Territo P",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010439"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185161/"
+}
+],
+"au": [
+"goldstein|l",
+"lima|l",
+"kotredes|k",
+"minaeva|o",
+"moncaster|j",
+"persohn|s",
+"eldridge|k",
+"lupoli|n",
+"chie|j",
+"herrera-blanc|p",
+"sarica|z",
+"howell|g",
+"territo|p"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"bbb"
+],
+"relevance": 2,
+"why": "Alzheimer's Disease (AD) and related dementias (ADRDs) are aging-related neurodegenerative diseases driven by gene-by-environment (GxE) interactions. Specific AD genetic risk variants (e.g., ApoE-ε4) are modulated by individual life-history of exposures to common environmental toxicants (exposome), including…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_010439",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185159",
+"pmid": "43185159",
+"doi": "10.1002/alz71966_004973",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Boccali A, Crema C, Demaria C, … Redolfi A",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004973"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185159/"
+}
+],
+"au": [
+"boccali|a",
+"crema|c",
+"demaria|c",
+"lombardi|f",
+"almici|m",
+"baronio|c",
+"de francesco|s",
+"archetti|d",
+"redolfi|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "Clinical trials (CTs) results are frequently affected by suboptimal study designs or ineffective recruitment strategies, leading to discrepancies between enrolled participants and the intended target populations. The ALL-EMBRACED project (www.allembraced.eu) seeks to enhance inclusiveness and transparency in CTs…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004973",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185145",
+"pmid": "43185145",
+"doi": "10.1002/alz71966_005824",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Kyani A, Parisi F, Kaliukhovich D, … Steukers L",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_005824"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185145/"
+}
+],
+"au": [
+"kyani|a",
+"parisi|f",
+"kaliukhovich|d",
+"colell|m",
+"demanuele|c",
+"linz|n",
+"troger|j",
+"herrmann|j",
+"slania|s",
+"saad|z",
+"wittenberg|g",
+"simen|a",
+"elwood|f",
+"thornton-wells|t",
+"steukers|l"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"phase 2"
+],
+"relevance": 2,
+"why": "REτAIN (NCT06544616) is a Phase 2b trial evaluating the efficacy, safety, and immunogenicity of a phosphorylated tau-targeted active immunotherapy (JNJ-64042056), developed with AC Immune SA, in preclinical Alzheimer's disease (AD). Although tau PET can quantify tau pathology, its administration is associated with…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_005824",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185131",
+"pmid": "43185131",
+"doi": "10.1002/alz71966_002874",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Jiang J, Zhao K, Duan Y, … Zheng H",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002874"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185131/"
+}
+],
+"au": [
+"jiang|j",
+"zhao|k",
+"duan|y",
+"xu|j",
+"zheng|h"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"cerebral blood flow",
+"perivascular space"
+],
+"relevance": 2,
+"why": "Choroid plexus (ChP) enlargement has been well reported associated with cognition in Alzheimer's disease (AD), but its structural and functional role and potential mechanisms by which ChP impacts neuropsychiatric symptoms (NPS) across AD continuum remains unclear. This prospective cohort study enrolled 565 patients…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002874",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185100",
+"pmid": "43185100",
+"doi": "10.1002/alz71966_002307",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Pedersen TJ, Okar SV, Reich DS, … Gordon BA",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002307"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185100/"
+}
+],
+"au": [
+"pedersen|t",
+"okar|s",
+"reich|d",
+"kipnis|j",
+"gordon|b"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "The central nervous system (CNS) is protected by specialized barriers, including the blood-brain barrier (BBB), limiting interactions with the peripheral immune system. However, communication between the CNS and dura mater is vital for immune surveillance and waste clearance. Animal studies identified arachnoid cutoff…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002307",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185033",
+"pmid": "43185033",
+"doi": "10.1002/alz71966_009472",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Feizpour A, Rowe CC, Dore V",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009472"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185033/"
+}
+],
+"au": [
+"feizpour|a",
+"rowe|c",
+"dore|v"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "Clinical progression along the Alzheimer's disease (AD) continuum is a key secondary endpoint in anti-amyloid and anti-tau therapeutic trials. However, the regional tau burden required to drive transitions between clinical stages remains poorly defined. We included 188 Aβ-positive participants (Centiloid >25) from…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_009472",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43185014",
+"pmid": "43185014",
+"doi": "10.1002/alz71966_009484",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Pyne JD, Alshikho M, Huber B, … Brickman AM",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009484"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43185014/"
+}
+],
+"au": [
+"pyne|j",
+"alshikho|m",
+"huber|b",
+"lippert|r",
+"berroa|j",
+"morel|n",
+"edwards|n",
+"kraal|z",
+"winford|e",
+"renteria|m",
+"lao|p",
+"shao|x",
+"wang|d",
+"manly|j",
+"brickman|a"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood brain barrier",
+"white matter hyperintensit"
+],
+"relevance": 2,
+"why": "Parental history of dementia confers an increased risk of dementia in offspring, yet the underlying pathways of this intergenerational risk transmission remain poorly understood. One potential pathway is through cerebrovascular health. Midlife markers of cerebrovascular health linked to dementia include white matter…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_009484",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184647",
+"pmid": "43184647",
+"doi": "10.1002/alz71966_009896",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Aftab K, Bourke NJ, Farhan R, … Williams S",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_009896"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184647/"
+}
+],
+"au": [
+"aftab|k",
+"bourke|n",
+"farhan|r",
+"hameed|s",
+"zahid|n",
+"mubarak|f",
+"deoni|s",
+"rittman|t",
+"williams|s"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"parkinson",
+"white matter hyperintensit"
+],
+"relevance": 2,
+"why": "Ultra-low-field (ULF) MRI (0.064T) shows promise as a low-cost tool for research and diagnostics for neurodegenerative disorders in lower-middle-income countries (LMICs). We assessed the feasibility of ULF MRI in patients with Parkinson's disease (PD), Parkinson's disease (PDD), Alzheimer's disease (AD), and healthy…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_009896",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184639",
+"pmid": "43184639",
+"doi": "10.1002/alz71966_007243",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Chen Y, Xu B, Khatri U, … Phuah CL",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_007243"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184639/"
+}
+],
+"au": [
+"chen|y",
+"xu|b",
+"khatri|u",
+"parihar|m",
+"wang|y",
+"lee|j",
+"ford|a",
+"an|h",
+"phuah|c"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease"
+],
+"relevance": 2,
+"why": "Brain age gap (BAG) from structural MRI is an emerging marker of biological brain aging, but most studies estimate a single global value and cannot localize selectively vulnerable regions. Voxel-based BAG (VBAG) can instead reveal spatially resolved susceptibility patterns to vascular and neurodegenerative risk…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_007243",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184629",
+"pmid": "43184629",
+"doi": "10.1002/alz71966_010889",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Bauer-Negrini G, Ferreira PCL, Povala G, … Pascoal TA",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_010889"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184629/"
+}
+],
+"au": [
+"bauer-negrini|g",
+"ferreira|p",
+"povala|g",
+"bellaver|b",
+"lussier|f",
+"amaral|l",
+"tudorascu|d",
+"finn|q",
+"masdeu|j",
+"fortea|j",
+"soleimani-meigooni|d",
+"lowe|v",
+"oh|h",
+"pascual|b",
+"gordon|b",
+"rosa-neto|p",
+"pascoal|t"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "Tau-PET tracers are used to identify and monitor tau pathology progression in Alzheimer's disease (AD). However, different tracers exhibit distinct binding properties across the brain, which may affect their utility as outcome measures in clinical trials. Here, we provide a preliminary head-to-head comparison of the…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_010889",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184605",
+"pmid": "43184605",
+"doi": "10.1002/alz71966_004144",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Arnold M, Krumsiek J, Batra R, … Kaddurah-Daouk R",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004144"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184605/"
+}
+],
+"au": [
+"arnold|m",
+"krumsiek|j",
+"batra|r",
+"zhao|n",
+"karu|n",
+"huynh|k",
+"schimmel|l",
+"blach|c",
+"kueider-paisley|a",
+"kastenmuller|g",
+"meikle|p",
+"kaddurah-daouk|r"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Mounting evidence points to a critical need for interdisciplinary research and increased awareness to facilitate a paradigm shift that considers the interconnectedness of the brain and body in clinical diagnosis, prognosis, and treatment of neuropsychiatric diseases including AD. The brain's metabolic health is…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43184597",
+"pmid": "43184597",
+"doi": "10.1002/alz71966_006347",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Xu M, Gao Y, Glodzik L, … Ma G",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006347"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184597/"
+}
+],
+"au": [
+"xu|m",
+"gao|y",
+"glodzik|l",
+"butler|t",
+"chiang|g",
+"wang|y",
+"li|y",
+"zhou|l",
+"ma|g"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"cerebral blood flow",
+"white matter hyperintensit"
+],
+"relevance": 2,
+"why": "Cognitive decline in early Alzheimer's disease (AD) often precedes significant cerebral hypoperfusion, suggesting a failure of hemodynamic efficiency rather than perfusion quantity. We hypothesize that microvascular stagnation, a reduction in perfusion flow velocity independent of cerebral blood flow (CBF), represents…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_006347",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184596",
+"pmid": "43184596",
+"doi": "10.1002/alz71966_006867",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Shuta K, Morimitsu Y, Wildsmith K, … Horie K",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_006867"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184596/"
+}
+],
+"au": [
+"shuta|k",
+"morimitsu|y",
+"wildsmith|k",
+"hirayama|t",
+"tahara|k",
+"sachdev|p",
+"reyderman|l",
+"mukai|y",
+"horie|k"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-tau"
+],
+"relevance": 2,
+"why": "Insoluble tau aggregates in brain are the pathological hallmark of Alzheimer's Disease (AD). Positron Emission Tomography (PET) has been used to detect them, but there are challenges because of the limited access and high cost. Recently, tau microtubule-binding region containing residue 243 with the endogenous…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_006867",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184589",
+"pmid": "43184589",
+"doi": "10.1002/alz71966_004142",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Im JR, Zanze CA, Grothe MJ, … Habes M",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004142"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184589/"
+}
+],
+"au": [
+"im|j",
+"zanze|c",
+"grothe|m",
+"wang|d",
+"dong|m",
+"ho|n",
+"honnorat|n",
+"archer|d",
+"laza|a",
+"hohman|t",
+"habes|m"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"vascular dementia"
+],
+"relevance": 2,
+"why": "Alzheimer's disease (AD), vascular dementia (VD), and Lewy body dementia (LBD) are major causes of late-life dementia and exhibit substantial clinical and biological overlap despite distinct neuropathological hallmarks, complicating diagnosis and disease stratification. The transcriptional and molecular mechanisms…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43184572",
+"pmid": "43184572",
+"doi": "10.1002/alz71966_004168",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Mahmoudiandenhkordi S, Brydges C, Borkowski K, … Kaddurah-Daouk RK",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_004168"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184572/"
+}
+],
+"au": [
+"mahmoudiandenhkordi|s",
+"brydges|c",
+"borkowski|k",
+"karu|n",
+"blach|c",
+"schimmel|l",
+"baker|l",
+"espeland|m",
+"kaddurah-daouk|r"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Metabolomics provides powerful tools to characterize the biological effects of multidomain lifestyle interventions, enabling a precision approach to look into variation of response to interventions and offering deeper insight into underlying mechanisms. The U.S. POINTER study is a multicenter randomized clinical trial…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_004168",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43184546",
+"pmid": "43184546",
+"doi": "10.1002/alz71966_002058",
+"title": "Abstract Supplement: Biomarkers.",
+"authors": "Allen J, Taggett J, Chadwick TA, … Harrison TM",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-14",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71966_002058"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43184546/"
+}
+],
+"au": [
+"allen|j",
+"taggett|j",
+"chadwick|t",
+"chao|y",
+"jagust|w",
+"espeland|m",
+"baker|l",
+"vemuri|p",
+"decarli|c",
+"tangney|c",
+"landau|s",
+"harrison|t"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "The MIND diet, a combination of the Mediterranean and DASH diets, has been associated with improved neurocognitive outcomes. Past studies link higher MIND diet adherence with positive changes in neuroimaging biomarkers of Alzheimer's disease (AD), but generalizability has been limited due to homogeneous study…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1002/alz71966_002058",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.11.773411",
+"doi": "10.64898/2026.12.11.773411",
+"title": "Targeting metabolic dysfunction restores lactate dynamics, reduces microglia, and reverses amyloid-associated NREM sleep loss",
+"authors": "Carroll, C. M., Ashley, C. C., Constantino, N. J., … Macauley, S. L.",
+"journal": "bioRxiv",
+"date": "2026-12-14",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"carroll|c",
+"ashley|c",
+"constantino|n",
+"irmen|r",
+"snipes|j",
+"jacobs|a",
+"stephens|i",
+"vincent|s",
+"johnson|l",
+"gould|r",
+"macauley|s"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773411v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"interstitial fluid"
+],
+"relevance": 2,
+"why": "Sleep loss and metabolic dysfunction emerge early in the progression of Alzheimer's disease (AD), yet the mechanisms linking these processes remain poorly understood. Here, we show that disrupted brain lactate dynamics are associated with microglial metabolic reprogramming and amyloid-associated NREM sleep loss and…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.1101_2024.10.02.616240",
+"doi": "10.1101/2024.10.02.616240",
+"title": "Engineered Whole Lungs for Tissue Biology",
+"authors": "Greaney, A. M., Raredon, M. S. B., Obata, T., … Medzhitov, R.",
+"journal": "bioRxiv",
+"date": "2026-12-14",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioengineering",
+"version": "2",
+"au": [
+"greaney|a",
+"raredon|m",
+"obata|t",
+"wang|j",
+"adams|t",
+"schupp|j",
+"mizoguchi|s",
+"edelstein|s",
+"yuan|y",
+"baevova|p",
+"wang|n",
+"engler|a",
+"leiby|k",
+"kitamura|n",
+"porcaro|o",
+"tsuchiya|t",
+"homer|r",
+"kaminski|n",
+"langer|r",
+"niklason|l",
+"medzhitov|r"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.1101/2024.10.02.616240v2"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.1101/2024.10.02.616240v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [],
+"keywords": [],
+"relevance": 1,
+"why": "End-stage lung diseases significantly contribute to global mortality, and new research strategies are required to uncover fundamental principles of pulmonary biology and repair which might be leveraged therapeutically. Here, we present an engineered whole-lung tissue model that we used to evaluate the effects of…",
+"addedAt": "2026-12-16",
 "source": "auto"
 },
 {
