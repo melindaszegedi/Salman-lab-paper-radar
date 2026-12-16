@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
 "lastCurated": "2026-12-16",
-"lastRunAdded": 126,
-"total": 2817,
+"lastRunAdded": 10,
+"total": 2827,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,376 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43194392",
+"pmid": "43194392",
+"doi": "10.1111/bpa.70177",
+"title": "Distinct patterns of vascular smooth muscle degeneration in CADASIL, HTRA1-related, and sporadic small vessel diseases.",
+"authors": "Saito R, Tainaka K, Hayashi H, … Kakita A",
+"journal": "Brain pathology (Zurich, Switzerland)",
+"journal_iso": "Brain Pathol",
+"date": "2026-12-16",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1111/bpa.70177"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43194392/"
+}
+],
+"au": [
+"saito|r",
+"tainaka|k",
+"hayashi|h",
+"nozaki|h",
+"uemura|m",
+"ozawa|m",
+"toyoshima|y",
+"suzuki|m",
+"hasegawa|a",
+"abe|t",
+"sato|a",
+"hashidate|h",
+"igarashi|s",
+"koike|r",
+"ueda|a",
+"ueda|m",
+"ando|y",
+"akazawa|k",
+"onodera|o",
+"kakita|a"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"cadasil",
+"small vessel disease",
+"vascular dementia"
+],
+"relevance": 4,
+"why": "Cerebral small vessel disease (SVD) is associated with white matter (WM) hyperintensities, contributing to vascular dementia and movement disorders. However, it remains challenging to delineate the spatial distribution of small-vessel degeneration within cerebral vascular networks on the basis of conventional 2D…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43194667",
+"pmid": "43194667",
+"doi": "10.1097/bor.0000000000001219",
+"title": "Neuropsychiatric systemic lupus erythematosus: emerging insights into pathogenesis, diagnosis, and management.",
+"authors": "Dhawan A, Berard R, Knight A",
+"journal": "Current opinion in rheumatology",
+"journal_iso": "Curr Opin Rheumatol",
+"date": "2026-12-16",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1097/bor.0000000000001219"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43194667/"
+}
+],
+"au": [
+"dhawan|a",
+"berard|r",
+"knight|a"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"blood-brain barrier",
+"glymphatic"
+],
+"relevance": 3,
+"why": "Neuropsychiatric systemic lupus erythematosus (NPSLE) encompasses heterogeneous neurological and psychiatric manifestations of systemic lupus erythematosus, representing significant diagnostic and therapeutic challenges. We review recent advances in NPSLE pathogenesis, diagnostics, neuroimaging, and evolving…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43194388",
+"pmid": "43194388",
+"doi": "10.1177/13872877261515139",
+"title": "Sex differences in the clinical efficacy of anti-amyloid monoclonal antibodies: A meta-analysis of phase III trials in Alzheimer's disease.",
+"authors": "Ferrari A, Martinkova JN, Karcher H, … Santuccione Chadha A",
+"journal": "Journal of Alzheimer's disease",
+"journal_iso": "J Alzheimers Dis",
+"date": "2026-12-16",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/13872877261515139"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43194388/"
+}
+],
+"au": [
+"ferrari|a",
+"martinkova|j",
+"karcher|h",
+"aldrete|l",
+"barbato|m",
+"marongiu|r",
+"santuccione chadha|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"phase iii"
+],
+"relevance": 3,
+"why": "We conducted a meta-analysis to determine whether male and female patients with Alzheimer's disease (AD) differ in their clinical response to anti-amyloid monoclonal antibodies (mAbs). We found that treatment benefit was consistently smaller in females across all endpoints. Female sex significantly moderated treatment…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43194162",
+"pmid": "43194162",
+"doi": "10.1186/s13287-026-05322-9",
+"title": "Cell-based therapy for diabetic peripheral neuropathy: from mechanisms to clinical translation.",
+"authors": "Wei W, Wang Z, Zhao S",
+"journal": "Stem cell research & therapy",
+"journal_iso": "Stem Cell Res Ther",
+"date": "2026-12-16",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s13287-026-05322-9"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43194162/"
+}
+],
+"au": [
+"wei|w",
+"wang|z",
+"zhao|s"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"neurovascular unit",
+"pericytes",
+"randomized"
+],
+"relevance": 3,
+"why": "Diabetic peripheral neuropathy (DPN) affects approximately half of all individuals with long-standing diabetes and remains without an approved disease-modifying therapy. Cell-based strategies, including bone marrow mononuclear cells (BM-MNCs) and mesenchymal stromal cells (MSCs) from various sources, have emerged as a…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16",
+"oa": {
+"url": "https://doi.org/10.1186/s13287-026-05322-9",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43194763",
+"pmid": "43194763",
+"doi": "10.1002/advs.79309",
+"title": "An Asymmetric Dual-Material Interface Converting Areal Vertical Heat Flux Directly Into Horizontal Motion for Versatile Fluid Manipulation and Autonomous Waste Heat Recovery.",
+"authors": "Schäfer JN, Carl T, Kühl KEJ, … Schönecker C",
+"journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+"journal_iso": "Adv Sci (Weinh)",
+"date": "2026-12-16",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/advs.79309"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43194763/"
+}
+],
+"au": [
+"schafer|j",
+"carl|t",
+"kuhl|k",
+"kiehren-ehses|s",
+"aurich|j",
+"von freymann|g",
+"schonecker|c"
+],
+"topics": [
+"bbb",
+"lab-on-a-chip"
+],
+"keywords": [
+"capillary",
+"lab-on-a-chip",
+"microfluidic"
+],
+"relevance": 3,
+"why": "The rapid advancement of high-performance computing infrastructure and its extended application produce an increasing amount of waste heat. This heat constitutes an unsustainable loss of energy as well as requires cooling solutions that transcend conventional thermal management. Here, we demonstrate a novel material…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "biorxiv-10.64898_2026.12.15.773975",
+"doi": "10.64898/2026.12.15.773975",
+"title": "Comparing neural and mesenchymal stem cell-derived extracellular vesicles as a cell-free therapy for Alzheimer's disease",
+"authors": "Phelps, J., Kalantarnia, F., Orr, A., … Willerth, S. M.",
+"journal": "bioRxiv",
+"date": "2026-12-16",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "cell biology",
+"version": "1",
+"au": [
+"phelps|j",
+"kalantarnia|f",
+"orr|a",
+"elvira|k",
+"willerth|s"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773975v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773975v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"induced pluripotent",
+"nanoparticle",
+"occludin"
+],
+"relevance": 3,
+"why": "Stem cell-derived extracellular vesicles (EVs) are being investigated as potential cell-free therapeutics for Alzheimer's disease (AD). However, studies outlining the differences between EVs from distinct stem cell sources remain limited. This study compared EV-enriched fractions from human induced pluripotent stem…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.1101_2024.03.18.585481",
+"doi": "10.1101/2024.03.18.585481",
+"title": "Transcriptional profiling of human brain cortices identifies novel lncRNA-mediated networks dysregulated in amyotrophic lateral sclerosis",
+"authors": "Palma, A., Tollis, P., Simula, M., … Ballarino, M.",
+"journal": "bioRxiv",
+"date": "2026-12-16",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "genomics",
+"version": "2",
+"au": [
+"palma|a",
+"tollis|p",
+"simula|m",
+"laneve|p",
+"ballarino|m"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.1101/2024.03.18.585481v2"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.1101/2024.03.18.585481v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"amyotrophic",
+"induced pluripotent"
+],
+"relevance": 2,
+"why": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease for which comprehensive knowledge about the pathological mechanisms is still lacking. Many dysregulated cellular processes and pathways have been linked to ALS so far, including the recent focus on the implication of several classes of non-coding…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.09.772611",
+"doi": "10.64898/2026.12.09.772611",
+"title": "Modeling Degradation of the Capillary Blood-Brain Barrier and Perivascular Space in Glioblastoma",
+"authors": "Dutta, A. B., Bhattacharya, A., Baltz, S., Kumar, C. G.",
+"journal": "bioRxiv",
+"date": "2026-12-15",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioengineering",
+"version": "1",
+"au": [
+"dutta|a",
+"bhattacharya|a",
+"baltz|s",
+"kumar|c"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772611v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772611v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"csvd",
+"bbb",
+"glymph"
+],
+"keywords": [
+"aqp4",
+"astrocyte end-feet",
+"blood-brain barrier",
+"capillary",
+"neurovascular unit",
+"perivascular space"
+],
+"relevance": 5,
+"why": "Glioblastoma (GBM) is a highly aggressive primary brain tumor that progressively disrupts cerebral microvascular and neurovascular-unit integrity. Trimethylamine N-oxide (TMAO) is modeled as a systemic metabolic modifier that may sensitize the neurovascular unit to tumor-associated oxidative, angiogenic, and…",
+"addedAt": "2026-12-16",
+"source": "auto"
+},
 {
 "id": "pmid-43191313",
 "pmid": "43191313",
@@ -294,6 +664,97 @@ window.PAPER_RADAR_DATA = {
 ],
 "relevance": 3,
 "why": "Neurodegenerative research identifies biomarkers to confirm presence of disease and inform about risk for clinical symptoms. Expert guidance advises caution about disclosing individual research results (IRR), but participant interest remains high even when IRR may not inform individual prognosis. Existing studies of…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43192474",
+"pmid": "43192474",
+"doi": "10.1016/j.bioorg.2026.110905",
+"title": "Design, synthesis, biological evaluation, and in silico studies of novel succinimide derivatives as potential antiepileptic agents against seizures and cognitive comorbidity.",
+"authors": "Hu J, Yang Y, Xie Y, … He X",
+"journal": "Bioorganic chemistry",
+"journal_iso": "Bioorg Chem",
+"date": "2026-12-15",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.bioorg.2026.110905"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43192474/"
+}
+],
+"au": [
+"hu|j",
+"yang|y",
+"xie|y",
+"liu|y",
+"sun|y",
+"tian|r",
+"hu|a",
+"xiao|y",
+"wang|x",
+"chen|x",
+"bai|y",
+"he|x"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Epilepsy is a common chronic disorder of the central nervous system (CNS). Current anti-seizure medications (ASMs) primarily target seizure control, but are ineffective against cognitive and anxiety comorbidities, and can cause neurotoxicity or hepatotoxicity. In this study, eighteen succinimide derivatives…",
+"addedAt": "2026-12-16",
+"source": "auto",
+"oaChecked": "2026-12-16"
+},
+{
+"id": "pmid-43192454",
+"pmid": "43192454",
+"doi": "10.1016/j.msard.2026.108114",
+"title": "Complement Inhibition in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): a Systematic Review of Randomized and Real-World Evidence.",
+"authors": "Zengini A, Michailidou I, Tsitsopoulos PP, Mitsikostas DD",
+"journal": "Multiple sclerosis and related disorders",
+"journal_iso": "Mult Scler Relat Disord",
+"date": "2026-12-15",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.msard.2026.108114"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43192454/"
+}
+],
+"au": [
+"zengini|a",
+"michailidou|i",
+"tsitsopoulos|p",
+"mitsikostas|d"
+],
+"topics": [
+"adtx",
+"glymph"
+],
+"keywords": [
+"aquaporin-4",
+"randomized"
+],
+"relevance": 3,
+"why": "Targeting the terminal complement cascade with C5 inhibitors, is a promising strategy for relapse prevention in AQP4-IgG-positive neuromyelitis optica spectrum disorder (NMOSD). MEDLINE, Scopus, and ClinicalTrials.gov were systematically searched for studies published from 2019 to July 2026 evaluating eculizumab or…",
 "addedAt": "2026-12-16",
 "source": "auto",
 "oaChecked": "2026-12-16"
