@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-18",
-"lastRunAdded": 84,
-"total": 2946,
+"lastCurated": "2026-12-19",
+"lastRunAdded": 36,
+"total": 2982,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -69,6 +69,103 @@ window.PAPER_RADAR_DATA = {
 }
 },
 {
+"id": "pmid-43209993",
+"pmid": "43209993",
+"doi": "10.1002/alz71968_002292",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Smith EE",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_002292"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209993/"
+}
+],
+"au": [
+"smith|e"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"arteriol",
+"cerebral amyloid angiopathy",
+"small vessel disease",
+"vci"
+],
+"relevance": 5,
+"why": "Vascular disease is present in the brains of most persons with dementia, according to seminal neuroepidemiology and neuropathology studies. Yet, to date there are no FDA-approved treatments for vascular contributions to cognitive impairment and dementia (VCID). Much as the field of Alzheimer's disease (AD) trials was…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_002292",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.18.775075",
+"doi": "10.64898/2026.12.18.775075",
+"title": "A split-luciferase platform for rapid in vivo screening of blood-brain barrier penetrating proteins",
+"authors": "He, Y., Wan, Q., Zeng, J., … Su, Y.",
+"journal": "bioRxiv",
+"date": "2026-12-18",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "synthetic biology",
+"version": "1",
+"au": [
+"he|y",
+"wan|q",
+"zeng|j",
+"hu|d",
+"qin|q",
+"gao|c",
+"wang|h",
+"zhou|w",
+"ying|t",
+"li|c",
+"shi|h",
+"su|y"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775075v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775075v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"brain delivery",
+"transferrin receptor"
+],
+"relevance": 5,
+"why": "The development of brain-targeted proteins is constrained by the lack of rapid in vivo methods for evaluating blood-brain barrier (BBB) crossing efficiency, as conventional measurements rely on terminal tissue extraction, a labor- and resource-intensive process. To address this, we engineered ACCESS (Assessing…",
+"addedAt": "2026-12-19",
+"source": "auto"
+},
+{
 "id": "pmid-43208651",
 "pmid": "43208651",
 "doi": "10.1039/d6md00923a",
@@ -112,6 +209,259 @@ window.PAPER_RADAR_DATA = {
 "oa": {
 "url": "https://pubs.rsc.org/md/article-pdf/doi/10.1039/D6MD00923A/15242671/d6md00923a.pdf",
 "pdf": true,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43212210",
+"pmid": "43212210",
+"doi": "10.1016/j.bja.2026.08.103",
+"title": "Paediatric anaesthesia and developmental neurotoxicity: emerging mechanistic frameworks and human-relevant cerebral organoid models.",
+"authors": "Pant T, Kim M, Yan Y, … Bai X",
+"journal": "British journal of anaesthesia",
+"journal_iso": "Br J Anaesth",
+"date": "2026-12-18",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.bja.2026.08.103"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43212210/"
+}
+],
+"au": [
+"pant|t",
+"kim|m",
+"yan|y",
+"day|b",
+"juric|m",
+"zielonka|j",
+"solomon|a",
+"bai|x"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit",
+"organoid"
+],
+"relevance": 4,
+"why": "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children. However, concern remains that exposure during vulnerable stages of brain development can contribute to subsequent neurocognitive and behavioural impairment. Interpreting human evidence is…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1016/j.bja.2026.08.103",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43211092",
+"pmid": "43211092",
+"doi": "10.1002/alz71968_006169",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Liu H, Andreozzi E, Gee M, … Monfared AAT",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_006169"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211092/"
+}
+],
+"au": [
+"liu|h",
+"andreozzi|e",
+"gee|m",
+"li|d",
+"hersch|s",
+"dhadda|s",
+"irizarry|m",
+"kramer|l",
+"monfared|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"lecanemab"
+],
+"relevance": 4,
+"why": "The burden of caregivers/study partners in Alzheimer's disease (AD) begins years before formal diagnosis, yet high-quality, prospectively collected caregiver/study partner data remain limited. Understanding caregiver/study partner experience during the earliest symptomatic stages is critical to capture the broader…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_006169",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210504",
+"pmid": "43210504",
+"doi": "10.1002/alz71968_009889",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Hendrix S, Dickson S, Zhao C, … Smith DG",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_009889"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210504/"
+}
+],
+"au": [
+"hendrix|s",
+"dickson|s",
+"zhao|c",
+"youmans-kidder|k",
+"frech|f",
+"smith|d"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"lecanemab",
+"placebo"
+],
+"relevance": 4,
+"why": "Lecanemab significantly slowed Alzheimer's disease (AD) progression at 18 months compared to placebo in the Clarity AD trial. Its benefits continued to expand through 48 months in the open-label extension (OLE), relative to a matched control from the Alzheimer's Disease Neuroimaging Initiative (ADNI). The natural…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_009889",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210478",
+"pmid": "43210478",
+"doi": "10.1002/alz71968_005820",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "O'Donnell AJ, Brown K, Barrett AK, … Cunningham F",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_005820"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210478/"
+}
+],
+"au": [
+"o'donnell|a",
+"brown|k",
+"barrett|a",
+"fuller|m",
+"smith|t",
+"burk|m",
+"zhao|x",
+"holzgang|a",
+"shumunov|a",
+"handler|s",
+"pruskowski|j",
+"cunningham|f"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"amyloid-related imaging abnormalit",
+"lecanemab"
+],
+"relevance": 4,
+"why": "The Food & Drug Administration (FDA) approval of lecanemab and donanemab provided additional treatment options for patients with mild cognitive impairment and mild dementia due to Alzheimer's disease. The VA Center for Medication Safety (VAMedSAFE) developed a pharmacovigilance program that included a Medication Use…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_005820",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210458",
+"pmid": "43210458",
+"doi": "10.1002/alz71968_006497",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Lindauer A, Martinez J, Lingler JH",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_006497"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210458/"
+}
+],
+"au": [
+"lindauer|a",
+"martinez|j",
+"lingler|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"lecanemab"
+],
+"relevance": 4,
+"why": "About 13,000 patients in the US are currently receiving lecanemab, a monoclonal antibody (mAb) medication designed to slow progression of Alzheimer's disease (AD). Infusions occur twice monthly for 18 months at infusion centers. Side effects range from mild to severe. This therapy does not cure AD, but slows…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_006497",
+"pdf": false,
 "status": "hybrid"
 }
 },
@@ -160,6 +510,1236 @@ window.PAPER_RADAR_DATA = {
 "pdf": true,
 "status": "diamond"
 }
+},
+{
+"id": "pmid-43211705",
+"pmid": "43211705",
+"doi": "10.1016/j.neuroimage.2026.122404",
+"title": "Biobank-scale benchmarking of automated white matter hyperintensity segmentation methods.",
+"authors": "Rivier CA, Bueicheku E, Silberfeld A, … Sheth KN",
+"journal": "NeuroImage",
+"journal_iso": "Neuroimage",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.neuroimage.2026.122404"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211705/"
+}
+],
+"au": [
+"rivier|c",
+"bueicheku|e",
+"silberfeld|a",
+"falcone|g",
+"sepulcre|j",
+"sheth|k"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "White matter hyperintensities (WMH) are a core imaging marker of cerebral small vessel disease, and automatic segmentation is routine in large brain-imaging cohorts, yet how the choice of method propagates to downstream results at biobank scale is unclear. We ran eight WMH segmentation methods (one classical, seven…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1016/j.neuroimage.2026.122404",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43210707",
+"pmid": "43210707",
+"doi": "10.1021/acs.molpharmaceut.6c00959",
+"title": "Selenium-Containing Luteolin-Loaded Nanoparticles for the Treatment of Cerebral Ischemia-Reperfusion Injury by Attenuating Oxidative Stress.",
+"authors": "Guo N, Gou J, Sun F, … Zhang S",
+"journal": "Molecular pharmaceutics",
+"journal_iso": "Mol Pharm",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1021/acs.molpharmaceut.6c00959"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210707/"
+}
+],
+"au": [
+"guo|n",
+"gou|j",
+"sun|f",
+"li|z",
+"dou|s",
+"wu|y",
+"zhu|y",
+"zhu|x",
+"zhang|t",
+"yin|w",
+"fan|x",
+"zhang|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"nanoparticle",
+"permeability"
+],
+"relevance": 3,
+"why": "Luteolin (Lut), a natural flavonoid compound, has neuroprotective effects in cerebral ischemia-reperfusion injury (CIRI) due to its antioxidant activity but remains limited by the low blood-brain barrier (BBB) permeability and targeting ability. Herein, we reported selenium-containing, reactive oxygen species…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19"
+},
+{
+"id": "pmid-43210084",
+"pmid": "43210084",
+"doi": "10.1002/alz71968_009831",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Williams LA, Salazar H, Klinger J, … Cohen A",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_009831"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210084/"
+}
+],
+"au": [
+"williams|l",
+"salazar|h",
+"klinger|j",
+"conner|k",
+"mendez|d",
+"karikari|t",
+"lingler|j",
+"shaaban|c",
+"cohen|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"lecanemab"
+],
+"relevance": 3,
+"why": "The burden of Alzheimer's Disease (AD) is disproportionately experienced by Black American adults (BAA). BAA are diagnosed later with advanced disease and greater symptom severity. The use of new disease modifying therapies (e.g., lecanemab) has been proven to be effective when used in patients who are amyloid…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_009831",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210029",
+"pmid": "43210029",
+"doi": "10.1002/alz71968_010389",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Moura CB, Rodrigues AC, Ferreira YD, … Santos DH",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_010389"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210029/"
+}
+],
+"au": [
+"moura|c",
+"rodrigues|a",
+"ferreira|y",
+"zanin|g",
+"gomes|a",
+"ammp|s",
+"santos|d"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"lecanemab"
+],
+"relevance": 3,
+"why": "Amyloid-targeting therapies (ATT), such as lecanemab and donanemab, have changed the therapeutic paradigm of Alzheimer's disease (AD), offering disease-modifying benefits for patients with early-stage AD and confirmed amyloid pathology. Although eligibility criteria are stringent, a substantial proportion of…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_010389",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43211108",
+"pmid": "43211108",
+"doi": "10.1002/alz71968_004986",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Gratão ACM, Barbosa GC, Martins G, … Oliveira D",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": "Clinical trial",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_004986"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211108/"
+}
+],
+"au": [
+"gratao|a",
+"barbosa|g",
+"martins|g",
+"monteiro|d",
+"ottaviani|a",
+"ferreira|c",
+"correa|l",
+"de souza alves|l",
+"rocha|l",
+"acsl|s",
+"porcatti|l",
+"silva|k",
+"de souza orlandi|f",
+"da cruz|k",
+"barham|l",
+"pavarini|s",
+"oliveira|d"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Introduction: Informal caregivers of people living with dementia are exposed to significant physical and emotional health challenges resulting from disease progression and increasing dependence in activities of daily living. The lack of adequate support may intensify perceived burden and contribute to anxiety and…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_004986",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43211102",
+"pmid": "43211102",
+"doi": "10.1002/alz71968_003975",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Zhao H, Chen H, Xu Y",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_003975"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211102/"
+}
+],
+"au": [
+"zhao|h",
+"chen|h",
+"xu|y"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease"
+],
+"relevance": 2,
+"why": "As a non-invasive brain modulation technique, repetitive transcranial magnetic stimulation (rTMS) is increasingly utilized for intervention in the early phase of mild cognitive impairment (MCI). However, the mechanisms governing changes in brain Network following rTMS therapy have not been fully explored. A total of…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_003975",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43211100",
+"pmid": "43211100",
+"doi": "10.1002/alz71968_009827",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Padermprach S, Rattanabannakit C, Senanarong V",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_009827"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211100/"
+}
+],
+"au": [
+"padermprach|s",
+"rattanabannakit|c",
+"senanarong|v"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "The approval of anti-amyloid-beta monoclonal antibodies (mAbs) represents a paradigm shift toward disease-modifying therapies for early-stage Alzheimer's disease (AD). This study aimed to evaluate attitudes, perceived barriers, and institutional capacity among primary providers in Thailand responsible for prescribing…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_009827",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43211099",
+"pmid": "43211099",
+"doi": "10.1002/alz71968_009524",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Singh N",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_009524"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211099/"
+}
+],
+"au": [
+"singh|n"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"cerebral amyloid angiopathy"
+],
+"relevance": 2,
+"why": "Cerebral microvascular disease frequently coexists with Alzheimer's dementia. Two cases are presented with patients with mild or moderate Alzheimer's dementia, presenting with acute stroke symptoms but with NIHSS < 3. Although both were potential candidates for intravenous (IV) thrombolysis, consideration of risks and…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_009524",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43211058",
+"pmid": "43211058",
+"doi": "10.1002/alz71968_001893",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Musyimi C, Mutiso V, Nyamai P, … Farina N",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": "Clinical trial",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_001893"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211058/"
+}
+],
+"au": [
+"musyimi|c",
+"mutiso|v",
+"nyamai|p",
+"ndetei|d",
+"farina|n"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "In many Sub-Saharan African contexts, dementia misconceptions, often attributing dementia to normal aging or supernatural causes like witchcraft create significant barriers to early diagnosis and prevention. The social and structural stigma result in delayed healthcare seeking and reduced engagement with modifiable…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_001893",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210506",
+"pmid": "43210506",
+"doi": "10.1002/alz71968_010724",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Perilla NC, WIlk EJ, Vik-Mo AO, … Aarsland D",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": "Clinical trial",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_010724"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210506/"
+}
+],
+"au": [
+"perilla|n",
+"wilk|e",
+"vik-mo|a",
+"lange|j",
+"greig|n",
+"ballard|c",
+"aarsland|d"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Phenserine is a next-generation acetylcholinesterase inhibitor (AChEI) with additional proposed neuroprotective and disease-modifying mechanisms. Prior clinical development was limited by suboptimal dosing and lack of biomarker-confirmed Alzheimer's disease (AD). The PATH-1 study evaluated safety, pharmacodynamic…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_010724",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210502",
+"pmid": "43210502",
+"doi": "10.1002/alz71968_005926",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Wu W, Choi ES, Liu LY, … Bao X",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_005926"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210502/"
+}
+],
+"au": [
+"wu|w",
+"choi|e",
+"liu|l",
+"thamilselvan|v",
+"liu|e",
+"li|d",
+"lee|i",
+"zhao|y",
+"fang|x",
+"bao|x"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"induced pluripotent"
+],
+"relevance": 2,
+"why": "Microglia, the primary immune cells of the brain, are essential for maintaining neural homeostasis. Their dysfunction is strongly associated with neurodegenerative diseases, including Alzheimer's disease (AD), though the underlying mechanisms remain unclear. In this study, we prepared microglia derived from induced…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_005926",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210476",
+"pmid": "43210476",
+"doi": "10.1002/alz71968_005043",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Assad D, Ariyo R, Bantoft E, … Stott J",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_005043"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210476/"
+}
+],
+"au": [
+"assad|d",
+"ariyo|r",
+"bantoft|e",
+"thomas|i",
+"kurana|s",
+"zimmermann|n",
+"mansfield|v",
+"rossi-harries|s",
+"hayes|o",
+"gonzalez|a",
+"brotherhood|e",
+"stott|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"frontotemporal",
+"randomised"
+],
+"relevance": 2,
+"why": "Carers of people living with behavioural variant frontotemporal dementia (bvFTD) report higher levels of stress compared with carers of individuals with typical Alzheimer's disease (Wong et al., 2012). Despite their distinct symptom profiles, most carer interventions have been designed for typical memory-led dementias…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_005043",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210430",
+"pmid": "43210430",
+"doi": "10.1002/alz71968_002821",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Barha CK, Burma JS",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_002821"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210430/"
+}
+],
+"au": [
+"barha|c",
+"burma|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Females have a 2-fold greater lifetime risk of developing Alzheimer's disease (AD) than males. Exercise is a promising lifestyle intervention for the promotion of cognitive function, particularly for older, postmenopausal females compared with age-matched males. Menopause negatively impacts the female brain and is…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_002821",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210423",
+"pmid": "43210423",
+"doi": "10.1002/alz71968_001545",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Hanson LR, Crain AL, Gustafson SK, … Rossom RC",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_001545"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210423/"
+}
+],
+"au": [
+"hanson|l",
+"crain|a",
+"gustafson|s",
+"o'connor|p",
+"maciosek|m",
+"sperl-hillen|j",
+"ekstrom|h",
+"svitak|a",
+"crouse|b",
+"appana|d",
+"werner|a",
+"borson|s",
+"jaka|m",
+"rossom|r"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Detection and diagnosis of cognitive impairment (CI) is often delayed for years beyond onset of symptoms. Early diagnosis of CI, including Alzheimer's disease and related dementias, enables timely connection to support and resources, informed planning for families, and access to treatment and symptom management.…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_001545",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210417",
+"pmid": "43210417",
+"doi": "10.1002/alz71968_003410",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Zissimopoulos J, Lu X, Joyce G, … Bennett D",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_003410"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210417/"
+}
+],
+"au": [
+"zissimopoulos|j",
+"lu|x",
+"joyce|g",
+"tysinger|b",
+"jacobson|m",
+"montano-campos|f",
+"bennett|d"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Black and Hispanic adults in the U.S. face a higher risk of Alzheimer's disease and related dementias. Despite Medicare coverage for new disease-modifying therapies, uptake remains low. We aim to elicit preferences for dementia drug attributes to inform demand for current and future therapies. We conducted a survey of…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_003410",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210379",
+"pmid": "43210379",
+"doi": "10.1002/alz71968_000441",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Beyrer J, Sheff ZT, Payakachat N, … Sperling RA",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_000441"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210379/"
+}
+],
+"au": [
+"beyrer|j",
+"sheff|z",
+"payakachat|n",
+"chen|y",
+"kubisiak|j",
+"lee|a",
+"holdridge|k",
+"yaari|r",
+"aisen|p",
+"rafii|m",
+"sperling|r"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "The A4 (Anti-Amyloid Treatment in Asymptomatic Alzheimer's Disease [AD], NCT02008357) Medicare addendum study demonstrated that progression of AD from the preclinical to later stages was associated with increased Medicare payments (Chandler J.; Poster presented at: Alzheimer's Association International Conference…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_000441",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43210009",
+"pmid": "43210009",
+"doi": "10.1002/alz71968_003111",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Clapp J, Kleid M, Harkins K, … Karlawish J",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_003111"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210009/"
+}
+],
+"au": [
+"clapp|j",
+"kleid|m",
+"harkins|k",
+"gupta|a",
+"largent|e",
+"karlawish|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "Anti-amyloid drugs are being prescribed to patients with mild cognitive impairment and mild dementia due to Alzheimer's disease. How clinicians, patients, and their caregivers determine whether a patient should receive a drug is not well characterized. This qualitative study examined decisions about anti-amyloid drugs…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_003111",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43209999",
+"pmid": "43209999",
+"doi": "10.1002/alz71968_005508",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Ariyo R, Assad D, Thomas I, … Stott J",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_005508"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209999/"
+}
+],
+"au": [
+"ariyo|r",
+"assad|d",
+"thomas|i",
+"bantoft|e",
+"zimmermann|n",
+"mansfield|v",
+"rossi-harries|s",
+"baou|c",
+"harding|e",
+"tsipa|a",
+"rohrer|j",
+"hayes|o",
+"brotherhood|e",
+"stott|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"frontotemporal",
+"randomised"
+],
+"relevance": 2,
+"why": "Familial frontotemporal dementia (fFTD) and familial Alzheimer's disease (FAD) confer a 50% genetic risk, leaving affected families facing increased psychological distress, anticipatory grief, and chronic uncertainty. Many also provide care for symptomatic relatives, further intensifying emotional burden. Despite this…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_005508",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43209962",
+"pmid": "43209962",
+"doi": "10.1002/alz71968_009715",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Guu TW, Li WJ, Ma WF, Chen LJ",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_009715"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209962/"
+}
+],
+"au": [
+"guu|t",
+"li|w",
+"ma|w",
+"chen|l"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Most patients experience behavioural and psychological symptoms of dementia (BPSD), particularly sleep disturbances and circadian rhythm disruptions, which worsen quality of life and increase caregiver and healthcare burdens. Current assessments rely mainly on caregiver-reported questionnaires, which are subjective…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_009715",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43209942",
+"pmid": "43209942",
+"doi": "10.1002/alz71968_010519",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Suresh V, Sharma A, Agarwal A, … Kaur G",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_010519"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209942/"
+}
+],
+"au": [
+"suresh|v",
+"sharma|a",
+"agarwal|a",
+"biradar|m",
+"azmi|m",
+"raj|r",
+"agarwal|h",
+"javairia|f",
+"khan|m",
+"pal|a",
+"poorvikha|s",
+"gupta|o",
+"ozair|m",
+"karthik|b",
+"kaur|g"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Neuroinflammation has long been implicated in Alzheimer's disease (AD) pathogenesis, motivating extensive clinical investigation of anti-inflammatory therapies including nonsteroidal anti-inflammatory drugs. Despite strong epidemiological, mechanistic and genetic rationale, results from randomized controlled trials…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_010519",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43209940",
+"pmid": "43209940",
+"doi": "10.1002/alz71968_010446",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Lopes JV, Balbinot HW, Dos Santos FAS, … Wollmann GM",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_010446"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209940/"
+}
+],
+"au": [
+"lopes|j",
+"balbinot|h",
+"dos santos|f",
+"de souza|c",
+"smagala|t",
+"serafim|v",
+"de macedo neto|m",
+"dos santos ferreira|g",
+"da rocha|g",
+"alves|g",
+"wollmann|g"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Sleep disturbances are associated with accelerated β-amyloid accumulation and cognitive decline in early stages of Alzheimer's disease (AD). Non-invasive brain stimulation techniques, such as transcranial direct current stimulation (tDCS) and gamma-band transcranial alternating current stimulation (tACS), have emerged…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_010446",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43209900",
+"pmid": "43209900",
+"doi": "10.1002/alz71968_002431",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Custodio B, Caramelli P, Allegri R, … Custodio N",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_002431"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209900/"
+}
+],
+"au": [
+"custodio|b",
+"caramelli|p",
+"allegri|r",
+"delgado|c",
+"duque|l",
+"cusicanqui|m",
+"mariani|f",
+"custodio|n"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid"
+],
+"relevance": 2,
+"why": "The recent development of anti-amyloid monoclonal antibodies for Alzheimer's disease (AD) represents a potential paradigm shift in dementia care. While these therapies have demonstrated clinical efficacy, their real-world implementation poses substantial challenges, particularly in low- and middle-income countries,…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_002431",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43209884",
+"pmid": "43209884",
+"doi": "10.1002/alz71968_001599",
+"title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+"authors": "Brandão L, Demboski M, Jornada JK, … Palma KAXA",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-18",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz71968_001599"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209884/"
+}
+],
+"au": [
+"brandao|l",
+"demboski|m",
+"jornada|j",
+"birk|f",
+"kaxa|p"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"phase i"
+],
+"relevance": 2,
+"why": "Low- and middle-income countries face major gaps in dementia care, particularly in access to non-pharmacological, family-centered, and community-based support. In Brazil, the recently enacted National Alzheimer's Policy and the National Care Policy call for the strengthening of care networks for people living with…",
+"addedAt": "2026-12-19",
+"source": "auto",
+"oaChecked": "2026-12-19",
+"oa": {
+"url": "https://doi.org/10.1002/alz71968_001599",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.17.774900",
+"doi": "10.64898/2026.12.17.774900",
+"title": "Unfolded Protein Response signalling promotes the proteasomal degradation of deglycosylated forms of the misfolding HFE-C282Y protein",
+"authors": "Foley, L. A., Fleming, J. V.",
+"journal": "bioRxiv",
+"date": "2026-12-18",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "cell biology",
+"version": "1",
+"au": [
+"foley|l",
+"fleming|j"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774900v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774900v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"delivery"
+],
+"keywords": [
+"transferrin receptor"
+],
+"relevance": 2,
+"why": "The ubiquitously expressed membrane glycoprotein HFE is a key iron regulatory protein that competitively binds to the Type 1 transferrin receptor (TfR1) to inhibit the cellular uptake of iron loaded holo-transferrin. Trafficking to the cell surface requires interactions with the {beta}2 microglobulin protein and a…",
+"addedAt": "2026-12-19",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.11.773251",
+"doi": "10.64898/2026.12.11.773251",
+"title": "AI-Driven Drug Repurposing for Glioblastoma with Experimental Validation",
+"authors": "Wang, D., Song, G., Zeng, T. H.",
+"journal": "bioRxiv",
+"date": "2026-12-18",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "pharmacology and toxicology",
+"version": "1",
+"au": [
+"wang|d",
+"song|g",
+"zeng|t"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773251v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773251v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"drug repurposing"
+],
+"relevance": 2,
+"why": "Glioblastoma multiforme (GBM) remains the most lethal primary brain malignancy in adults, with a median prognosis of 15 to 18 months. Drug repurposing offers a way for new therapeutics that would bypass the cost and timeframe of de novo development, but candidate prioritization remains a bottleneck. This study asked…",
+"addedAt": "2026-12-19",
+"source": "auto"
 },
 {
 "id": "pmid-43204911",
@@ -2757,6 +4337,153 @@ window.PAPER_RADAR_DATA = {
 "source": "auto"
 },
 {
+"id": "biorxiv-10.64898_2026.12.15.774357",
+"doi": "10.64898/2026.12.15.774357",
+"title": "Ultrastructure of blood vessels in the human dorsal root ganglion",
+"authors": "Haberberger, R. V., Leigh, C., Humenick, A., … Matusica, D.",
+"journal": "bioRxiv",
+"date": "2026-12-17",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"haberberger|r",
+"leigh|c",
+"humenick|a",
+"barry|c",
+"shiers|s",
+"sankaranarayanan|i",
+"mazhar|k",
+"wangzhou|a",
+"price|t",
+"matusica|d"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774357v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774357v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability",
+"tight junction"
+],
+"relevance": 3,
+"why": "Background and Aims: Dorsal root ganglia (DRG) contain the cell bodies of primary sensory neurons including nociceptors, which have a high metabolic demand met by a dense vascular network. In contrast to the vasculature of brain and spinal cord, DRG vessels lie outside the blood-brain barrier, and in rats and dogs…",
+"addedAt": "2026-12-19",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.11.773329",
+"doi": "10.64898/2026.12.11.773329",
+"title": "Pharmacological GSK3 inhibition reverses BBB permeability and neurological post-acute sequalae of COVID-19 in mice",
+"authors": "Martins-Goncalves, R., Ahiya, A. I., Ortiz, M., … Lutz, S. E.",
+"journal": "bioRxiv",
+"date": "2026-12-17",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"martins-goncalves|r",
+"ahiya|a",
+"ortiz|m",
+"almousawi|a",
+"gupta|m",
+"senapati|a",
+"magana|l",
+"rehman|j",
+"bozza|p",
+"tai|l",
+"dodge|j",
+"richner|j",
+"lutz|s"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773329v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773329v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"bbb",
+"permeability"
+],
+"relevance": 3,
+"why": "Neurological post-acute sequalae of COVID-19 (neuroPASC) cause chronic disability. The mechanisms are uncertain and potential therapeutic interventions are limited. However, it is recently reported that blood-brain barrier (BBB) permeability associates with cognitive impairment and neuroinflammation during and after…",
+"addedAt": "2026-12-19",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.09.772472",
+"doi": "10.64898/2026.12.09.772472",
+"title": "Macrophage-Packaged Phase-Change Nanoparticles Enable Low-Pressure Ultrasound Activation and Image-Guided Drug Delivery to Brain Tumors",
+"authors": "Mondal, P., Patel, K. S., Power, C., … Sun, T.",
+"journal": "bioRxiv",
+"date": "2026-12-17",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioengineering",
+"version": "1",
+"au": [
+"mondal|p",
+"patel|k",
+"power|c",
+"caso|n",
+"velez|c",
+"qu|z",
+"albuhssin|m",
+"kobayter|a",
+"dai|g",
+"sun|t"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772472v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772472v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"focused ultrasound",
+"nanoparticle"
+],
+"relevance": 3,
+"why": "Phase-change nanoparticles enable ultrasound-triggered drug delivery to brain tumors, but high acoustic activation pressure thresholds and limited intracranial monitoring constrain their clinical translation. Here, we developed macrophage-packaged phase-change nanoparticles integrating tumor-directed cellular…",
+"addedAt": "2026-12-19",
+"source": "auto"
+},
+{
 "id": "pmid-43200120",
 "pmid": "43200120",
 "doi": "10.1186/s13195-026-02183-5",
@@ -4500,6 +6227,45 @@ window.PAPER_RADAR_DATA = {
 "relevance": 2,
 "why": "Iron deficiency is the leading cause of anemia globally. Iron-dependent biomarkers like serum ferritin (iron-storage protein), transferrin saturation (TSAT; marker of circulating transport iron) and soluble transferrin receptor (sTfR; marker for blood-iron status) frequently yield discordant results in the same…",
 "addedAt": "2026-12-18",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.1101_789123",
+"doi": "10.1101/789123",
+"title": "Bloodborne Clostridium perfringens epsilon toxin may shed light on erythrocyte defects during active multiple sclerosis.",
+"authors": "Fischetti, V. A., eleso, O. E., Rumah, K. R.",
+"journal": "bioRxiv",
+"date": "2026-12-17",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "microbiology",
+"version": "2",
+"au": [
+"fischetti|v",
+"eleso|o",
+"rumah|k"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.1101/789123v2"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.1101/789123v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "During active multiple sclerosis (MS), patient red blood cells (RBCs) display unexplained increases in osmotic fragility and cell volume (macrocytosis). We have previously proposed that Clostridium perfringens epsilon toxin (ETX) may be a bloodborne trigger for newly forming MS lesions based on its tropism for…",
+"addedAt": "2026-12-19",
 "source": "auto"
 },
 {
