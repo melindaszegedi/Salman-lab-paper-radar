@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-20",
-"lastRunAdded": 287,
-"total": 3269,
+"lastCurated": "2026-12-21",
+"lastRunAdded": 4,
+"total": 3273,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,146 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43219539",
+"pmid": "43219539",
+"doi": "10.7759/cureus.120006",
+"title": "Bypassing the Blood-Brain Barrier: A Dual-Axis Framework for Huntington's Disease Utilizing Glymphatic-Lymphatic Clearance and In Situ Chaperone Synthesis.",
+"authors": "Chen HW",
+"journal": "Cureus",
+"journal_iso": "Cureus",
+"date": "2026-12-21",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.7759/cureus.120006"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219539/"
+}
+],
+"au": [
+"chen|h"
+],
+"topics": [
+"bbb",
+"adtx",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"glymphatic",
+"huntington",
+"interstitial fluid",
+"neurovascular unit",
+"perivascular space",
+"randomized"
+],
+"relevance": 5,
+"why": "Huntington's disease (HD) is caused by a cytosine-adenine-guanine (CAG) repeat expansion in the huntingtin (HTT) gene, fully penetrant at 40 or more repeats and present in every cell from birth, with mutant huntingtin (mHTT) pathology concentrated earliest in striatal medium spiny neurons (MSNs). Huntingtin-lowering…",
+"addedAt": "2026-12-21",
+"source": "auto",
+"oaChecked": "2026-12-21",
+"oa": {
+"url": "https://www.cureus.com/articles/516098-bypassing-the-blood-brain-barrier-a-dual-axis-framework-for-huntingtons-disease-utilizing-glymphatic-lymphatic-clearance-and-in-situ-chaperone-synthesis.pdf",
+"pdf": true,
+"status": "diamond"
+}
+},
+{
+"id": "pmid-43218851",
+"pmid": "43218851",
+"doi": "10.4103/nrr.nrr-d-25-00975",
+"title": "Glymphatic system, sleep dysregulation, and Parkinson's disease: Emerging links in neurodegeneration and neuroprotection.",
+"authors": "Santos LSD, Gonçalves CL, Santos JCCD",
+"journal": "Neural regeneration research",
+"journal_iso": "Neural Regen Res",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.4103/nrr.nrr-d-25-00975"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43218851/"
+}
+],
+"au": [
+"santos|l",
+"goncalves|c",
+"jccd|s"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aquaporin-4",
+"cerebrospinal fluid flow",
+"glymphatic",
+"parkinson"
+],
+"relevance": 5,
+"why": "Parkinson's disease is a progressive neurodegenerative disorder characterized by motor symptoms and early nonmotor features such as sleep disturbances, cognitive changes, and mood alterations. Recent research has brought new attention to the glymphatic system, a brain-wide clearance network that depends on…",
+"addedAt": "2026-12-21",
+"source": "auto",
+"oaChecked": "2026-12-21"
+},
+{
+"id": "pmid-43219654",
+"pmid": "43219654",
+"doi": "10.1016/j.toxrep.2026.102388",
+"title": "Evaluation of pharmacokinetic and toxicity profiles of 2-amino-5-oxo-4-aryl-5,6,7,8-tetrahydro-4H-chromene-3-carbonitrile derivatives for drug development, an in silico study.",
+"authors": "Soltani M, Hosseini M, Asadipour A, … Karami-Mohajeri S",
+"journal": "Toxicology reports",
+"journal_iso": "Toxicol Rep",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.toxrep.2026.102388"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219654/"
+}
+],
+"au": [
+"soltani|m",
+"hosseini|m",
+"asadipour|a",
+"pourshojaei|y",
+"karami-mohajeri|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"bbb",
+"permeability"
+],
+"relevance": 3,
+"why": "Chromene derivatives, notably 2-amino-5-oxo-4-aryl-5,6,7,8-tetrahydro-4H-chromene-3-carbonitrile, show promise in drug discovery for their anti-inflammatory, antimicrobial, and anticancer properties. Their pharmacokinetic and toxicity profiles require thorough preclinical evaluation. In silico tools (PubChem,…",
+"addedAt": "2026-12-21",
+"source": "auto",
+"oaChecked": "2026-12-21",
+"oa": {
+"url": "https://www.sciencedirect.com/science/article/pii/S2214750026001903/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
 {
 "id": "pmid-43217443",
 "pmid": "43217443",
@@ -174,6 +314,67 @@ window.PAPER_RADAR_DATA = {
 "pdf": true,
 "status": "gold"
 }
+},
+{
+"id": "biorxiv-10.1101_2025.08.11.668964",
+"doi": "10.1101/2025.08.11.668964",
+"title": "Atlas scale and vessel enrichment make non-interchangeable contributions to single-nucleus analysis of the Alzheimer's disease vasculature",
+"authors": "Flotho, M., Yang, A., Diks, I. F., … Wyss-Coray, T.",
+"journal": "bioRxiv",
+"date": "2026-12-20",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "2",
+"au": [
+"flotho|m",
+"yang|a",
+"diks|i",
+"flotho|p",
+"graf|s",
+"kern|f",
+"shin|h",
+"zera|k",
+"berdnik|d",
+"agam|m",
+"channappa|d",
+"shi|s",
+"belnap|m",
+"simmons|e",
+"bradshaw|k",
+"wagner|v",
+"hirsch|p",
+"grandke|f",
+"bennett|d",
+"buckwalter|m",
+"keller|a",
+"wyss-coray|t"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.1101/2025.08.11.668964v2"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.1101/2025.08.11.668964v2.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"arteriol",
+"neurovascular unit",
+"pericytes"
+],
+"relevance": 3,
+"why": "Single-nucleus atlases now span millions of nuclei, suggesting that scale alone resolves rare populations such as the neurovascular unit. We tested this hypothesis with AD COMPASS, which harmonizes 22.5 million nuclei from six Alzheimer's disease (AD) and ageing releases into 14.7 million quality-controlled nuclei…",
+"addedAt": "2026-12-21",
+"source": "auto"
 },
 {
 "id": "pmid-43215407",
