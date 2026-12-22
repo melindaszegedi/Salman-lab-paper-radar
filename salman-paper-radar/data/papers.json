@@ -1,8 +1,8 @@
 {
 "meta": {
-"lastCurated": "2026-12-21",
-"lastRunAdded": 4,
-"total": 3273,
+"lastCurated": "2026-12-22",
+"lastRunAdded": 21,
+"total": 3294,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,109 @@
 ]
 },
 "papers": [
+{
+"id": "pmid-43225251",
+"pmid": "43225251",
+"doi": "10.1002/trc2.70363",
+"title": "Gene editing in rats produces a cerebral amyloid angiopathy model with distinct vascular pathologies.",
+"authors": "Zhu X, Davis J, Xu F, … Van Nostrand WE",
+"journal": "Alzheimer's & dementia (New York, N. Y.)",
+"journal_iso": "Alzheimers Dement (N Y)",
+"date": "2026-12-22",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/trc2.70363"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225251/"
+}
+],
+"au": [
+"zhu|x",
+"davis|j",
+"xu|f",
+"majchrzak|m",
+"van nostrand|w"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"capillary",
+"cerebral amyloid angiopathy",
+"small vessel disease"
+],
+"relevance": 4,
+"why": "Cerebral amyloid angiopathy (CAA), a prevalent cerebral small vessel disease commonly associated with Alzheimer's disease and related disorders, is characterized by deposition of amyloid beta protein (Aβ) in the walls of cerebral blood vessels. Despite its high prevalence and clinical significance, existing transgenic…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/trc2.70363",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43225163",
+"pmid": "43225163",
+"doi": "10.3389/fimmu.2026.1993966",
+"title": "Non-coding RNAs at the neuroimmune interface of depression: a critical narrative review of cellular states and translational challenges.",
+"authors": "Li B, Yang XP, Chen YJ, … Zhou SQ",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-22",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1993966"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225163/"
+}
+],
+"au": [
+"li|b",
+"yang|x",
+"chen|y",
+"zhang|d",
+"shuai|y",
+"li|y",
+"zhang|n",
+"he|w",
+"liao|y",
+"zeng|q",
+"liu|z",
+"zhu|q",
+"zhou|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Major depressive disorder (MDD) is clinically and biologically heterogeneous, and neuroimmune dysregulation contributes to disease pathophysiology in a clinically relevant subset of patients. This critical narrative review evaluates evidence strength using a structured PubMed publication interval of 3 September 2016-3…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1993966/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
 {
 "id": "pmid-43219539",
 "pmid": "43219539",
@@ -110,6 +213,170 @@
 "oaChecked": "2026-12-21"
 },
 {
+"id": "pmid-43220088",
+"pmid": "43220088",
+"doi": "10.1002/alz.72058",
+"title": "A cognition-weighted hemodynamic composite score of neurovascular dysfunction in cerebral amyloid angiopathy.",
+"authors": "Vipin A, Elango A, Chen JXY, … Kandiah N",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz.72058"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43220088/"
+}
+],
+"au": [
+"vipin|a",
+"elango|a",
+"chen|j",
+"binte shaik mohamed salim|r",
+"qiu|b",
+"siew pin|j",
+"eickel|k",
+"gunther|m",
+"petr|j",
+"mok|v",
+"kandiah|n"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"apoe4",
+"cerebral amyloid angiopathy",
+"cerebral blood flow",
+"microbleed",
+"neurovascular unit",
+"permeability",
+"small vessel disease"
+],
+"relevance": 5,
+"why": "Cerebral amyloid angiopathy (CAA) is characterized by vascular amyloid deposition, hemodynamic dysfunction, cognitive impairment and lobar hemorrhages. We developed a cognition-weighted hemodynamic composite score for CAA (CAA-HDC) using multi-echo arterial spin labeling (ME-ASL) as a severity measure of neurovascular…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/alz.72058",
+"pdf": true,
+"status": "hybrid"
+}
+},
+{
+"id": "medrxiv-10.64898_2026.12.20.26371053",
+"doi": "10.64898/2026.12.20.26371053",
+"title": "Preoperative Cerebral Arteriolosclerosis is Associated with Postoperative Delirium in Older Noncardiac Surgery Patients",
+"authors": "Teshome, S., Reekes, T., Browndyke, J., … Devinney, M.",
+"journal": "medRxiv",
+"date": "2026-12-21",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "anesthesia",
+"version": "1",
+"au": [
+"teshome|s",
+"reekes|t",
+"browndyke|j",
+"cooter wright|m",
+"boykin|p",
+"timko|n",
+"hsia|b",
+"park|j",
+"bennett|m",
+"whitson|h",
+"cohen|h",
+"mathew|j",
+"berger|m",
+"devinney|m"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26371053v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26371053v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"arteriol",
+"blood-brain barrier",
+"permeability",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 5,
+"why": "Background: Cerebral small vessel disease (CSVD) affects 20-50% of older surgical patients, but the relationship of CSVD with postoperative delirium risk is poorly understood. One MRI-derived measure of CSVD is the ARTerioloSclerosis (ARTS) score, which combines a deep learning-derived measure of white matter…",
+"addedAt": "2026-12-22",
+"source": "auto"
+},
+{
+"id": "pmid-43220109",
+"pmid": "43220109",
+"doi": "10.1042/cs20262289",
+"title": "Endothelin B Receptor Upregulation Marks Age and Sex Dependent Astrocyte Reactivity in Alzheimer's Disease.",
+"authors": "Wu S, Li J, Gui Y, … Ali AB",
+"journal": "Clinical science (London, England",
+"journal_iso": "Clin Sci (Lond)",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1042/cs20262289"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43220109/"
+}
+],
+"au": [
+"wu|s",
+"li|j",
+"gui|y",
+"sathiyakumar|s",
+"ali|a"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aqp4",
+"astrocyte endfeet",
+"blood brain barrier"
+],
+"relevance": 4,
+"why": "The endothelin B receptor (ETBR), a G protein coupled receptor activated by endothelin peptides, regulates vascular tone and astrocyte responses to injury. This makes ETBR a potential link between vascular and glial pathology in Alzheimer's disease (AD). We examined its association with astrocyte reactivity across age…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://doi.org/10.1042/cs20262289",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
 "id": "pmid-43219654",
 "pmid": "43219654",
 "doi": "10.1016/j.toxrep.2026.102388",
@@ -155,6 +422,789 @@
 "pdf": true,
 "status": "gold"
 }
+},
+{
+"id": "pmid-43224386",
+"pmid": "43224386",
+"doi": "10.1186/s12974-026-04049-x",
+"title": "High-fat diet promotes T cell-mediated synaptic dysfunction in multiple sclerosis.",
+"authors": "Balletta S, Caioli S, Musella A, … De Vito F",
+"journal": "Journal of neuroinflammation",
+"journal_iso": "J Neuroinflammation",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s12974-026-04049-x"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43224386/"
+}
+],
+"au": [
+"balletta|s",
+"caioli|s",
+"musella|a",
+"palmerio|f",
+"fresegna|d",
+"tartacca|a",
+"mariani|f",
+"fiorenza|a",
+"la candia|a",
+"ceci|v",
+"carbone|f",
+"procaccini|c",
+"moscatelli|a",
+"tiberi|m",
+"carrera|g",
+"micillo|t",
+"de rosa|g",
+"russo|c",
+"marino|c",
+"di vito|r",
+"matteocci|a",
+"licursi|v",
+"escarrat|v",
+"gilio|l",
+"bruno|a",
+"dolcetti|e",
+"buttari|f",
+"fantozzi|r",
+"rovella|v",
+"salvetti|m",
+"conte|a",
+"d'ursi|a",
+"usiello|a",
+"chiurchiu|v",
+"matarese|g",
+"mandolesi|g",
+"centonze|d",
+"de vito|f"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Early glutamatergic synaptopathy contributes to disease progression in multiple sclerosis (MS), leading to excitotoxic synaptic damage. Although high-fat diet (HFD)-associated peripheral inflammation has been linked to central nervous system dysfunction, how metabolic and immune signals converge to drive central…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://doi.org/10.1186/s12974-026-04049-x",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43224261",
+"pmid": "43224261",
+"doi": "10.1186/s12883-026-05394-3",
+"title": "Possible iatrogenic cerebral amyloid angiopathy in the elderly: a diagnostic dilemma - a case report and considerations to inform future revisions of diagnostic criteria.",
+"authors": "Hortobagyi TG, Babarczy K, Radics BL, … Szalardy L",
+"journal": "BMC neurology",
+"journal_iso": "BMC Neurol",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s12883-026-05394-3"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43224261/"
+}
+],
+"au": [
+"hortobagyi|t",
+"babarczy|k",
+"radics|b",
+"horvath|o",
+"szabo|d",
+"kalmar|t",
+"barzo|p",
+"klivenyi|p",
+"szalardy|l"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"cerebral amyloid angiopathy",
+"microbleed"
+],
+"relevance": 3,
+"why": "Iatrogenic cerebral amyloid angiopathy (iCAA) has recently emerged as a distinct entity within the CAA spectrum, defined by prior medical interventions capable of transmitting exogenous amyloid-β seeds to the brain, followed decades later by the development of CAA-related clinical and radiological manifestations via…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://doi.org/10.1186/s12883-026-05394-3",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43223147",
+"pmid": "43223147",
+"doi": "10.1016/j.bbrc.2026.155057",
+"title": "Design, synthesis, and in silico/in vitro evaluation of novel bis-hydrazones as selective COX-2 inhibitors against breast cancer.",
+"authors": "Şahinbey H, Yalçın D, Özleyen E, … Şenkardeş S",
+"journal": "Biochemical and biophysical research communications",
+"journal_iso": "Biochem Biophys Res Commun",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.bbrc.2026.155057"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223147/"
+}
+],
+"au": [
+"sahinbey|h",
+"yalcn|d",
+"ozleyen|e",
+"bi|a",
+"koyuncu|t",
+"kulabas|n",
+"yesil|t",
+"o|c",
+"senkardes|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Breast cancer remains a major cause of cancer-related mortality, highlighting the need for effective targeted therapies. In this study, a series of novel bis-hydrazone derivatives (3a-o) was synthesized starting from orcinol and evaluated for COX inhibition, antiproliferative activity against MCF-7 breast cancer…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22"
+},
+{
+"id": "pmid-43222913",
+"pmid": "43222913",
+"doi": "10.1016/j.seizure.2026.11.006",
+"title": "Genetic drivers of antiseizure medications response: a state-of-the art comprehensive review.",
+"authors": "Mastrangelo M, Pizzuti A, Pisani F",
+"journal": "Seizure",
+"journal_iso": "Seizure",
+"date": "2026-12-21",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.seizure.2026.11.006"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222913/"
+}
+],
+"au": [
+"mastrangelo|m",
+"pizzuti|a",
+"pisani|f"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"phase i"
+],
+"relevance": 3,
+"why": "Antiseizure medication (ASM) outcomes are governed by complex genetic architecture influencing efficacy, pharmacokinetics, and idiosyncratic hypersensitivity. While actionable monogenic epilepsies now represent up to 54.7% of genetically diagnosed cases, drug-resistant epilepsy (DRE) persists in 25-30% of individuals.…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://www.seizure-journal.com/article/S1059-1311(26)00326-2/pdf",
+"pdf": true,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43222547",
+"pmid": "43222547",
+"doi": "10.1161/strokeaha.126.057069",
+"title": "White Matter Hyperintensities and Accelerated Poststroke Cognitive Impairment in REGARDS.",
+"authors": "Demopoulos A, Ament Z, Bhave VM, … Kimberly WT",
+"journal": "Stroke",
+"journal_iso": "Stroke",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1161/strokeaha.126.057069"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222547/"
+}
+],
+"au": [
+"demopoulos|a",
+"ament|z",
+"bhave|v",
+"garcia guarniz|a",
+"bevers|m",
+"armstrong|n",
+"tiwari|h",
+"irvin|m",
+"howard|v",
+"kissela|b",
+"hyacinth|h",
+"kimberly|w"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Poststroke cognitive impairment (PSCI) affects a majority of stroke survivors and reduces quality of life. Although white matter hyperintensities (WMH), a marker of cerebral small vessel disease, have previously been linked to PSCI, few studies have examined whether preexisting WMH volume influences longitudinal…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22"
+},
+{
+"id": "pmid-43221687",
+"pmid": "43221687",
+"doi": "10.1021/acs.jmedchem.6c02757",
+"title": "Design, Synthesis, and Biological Evaluation of Drug-Like Ferroptosis Inhibitors with Amyloid-β Aggregation Inhibition as Multi-Target Directed Ligands for Alzheimer's Disease.",
+"authors": "Huang J, Ouyang C, He Y, … Wu Z",
+"journal": "Journal of medicinal chemistry",
+"journal_iso": "J Med Chem",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1021/acs.jmedchem.6c02757"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43221687/"
+}
+],
+"au": [
+"huang|j",
+"ouyang|c",
+"he|y",
+"zhao|d",
+"su|h",
+"xiong|x",
+"wu|z"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"zo-1"
+],
+"relevance": 3,
+"why": "Ferroptosis is increasingly recognized as a key contributor to Alzheimer's disease (AD) pathology, with amyloid-β (Aβ)-induced neurotoxicity implicated in initiating neuronal ferroptosis. Yet drug-like ferroptosis inhibitors and their systematic evaluation in AD models remain scarce. Building upon our recent…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22"
+},
+{
+"id": "pmid-43222028",
+"pmid": "43222028",
+"doi": "10.1039/d6ay01990k",
+"title": "Emergence of 3D-printed microfluidics and its applications in liver-on-a-chip technology.",
+"authors": "Paulraj S, Mishra M, Mahto SK",
+"journal": "Analytical methods",
+"journal_iso": "Anal Methods",
+"date": "2026-12-21",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1039/d6ay01990k"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222028/"
+}
+],
+"au": [
+"paulraj|s",
+"mishra|m",
+"mahto|s"
+],
+"topics": [
+"bbb",
+"lab-on-a-chip"
+],
+"keywords": [
+"lab-on-a-chip",
+"microfluidic"
+],
+"relevance": 3,
+"why": "Since the onset of COVID, the exigency for a rapid, miniaturised and portable diagnostic kit has increased tremendously, underscoring the dependency on lab-on-a-chip (LOC). LOC comes with impeccable technology: microfluidics, handling tiny amounts of fluid in a microchannel. This reduces the time and sample volume…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22"
+},
+{
+"id": "biorxiv-10.64898_2026.12.18.775345",
+"doi": "10.64898/2026.12.18.775345",
+"title": "Blood brain barrier glial Ca2+ signaling regulates sleep across development in Drosophila",
+"authors": "Cavieres Lepe, J., Yim, V., Kayser, M. S.",
+"journal": "bioRxiv",
+"date": "2026-12-21",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"cavieres lepe|j",
+"yim|v",
+"kayser|m"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775345v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775345v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Sleep is particularly prominent during early life, when it contributes to nervous system development. Although neuronal mechanisms of sleep regulation undergo substantial developmental changes, the contribution of non-neuronal cells to sleep regulation during early life remains poorly understood. Accumulating evidence…",
+"addedAt": "2026-12-22",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.16.26370706",
+"doi": "10.64898/2026.12.16.26370706",
+"title": "A CT-Based Score for Cognitive Impairment Risk After Intracerebral Hemorrhage",
+"authors": "Sim, J. H., Toh, E. M. S., Vanniyarajan, K., … Lim, M. J. R.",
+"journal": "medRxiv",
+"date": "2026-12-21",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"sim|j",
+"toh|e",
+"vanniyarajan|k",
+"foo|t",
+"leong|g",
+"low|y",
+"low|x",
+"lim|m"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370706v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370706v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"wmh"
+],
+"relevance": 3,
+"why": "Background: Magnetic resonance imaging biomarkers have been associated with cognitive decline after intracerebral hemorrhage (ICH), but evidence for corresponding computed tomography (CT) biomarkers remains limited. We investigated associations of CT biomarkers of small vessel disease and neurodegeneration with…",
+"addedAt": "2026-12-22",
+"source": "auto"
+},
+{
+"id": "pmid-43224475",
+"pmid": "43224475",
+"doi": "10.1186/s13024-026-00994-6",
+"title": "Intranasal drug delivery for neurodegenerative diseases: therapeutic opportunities across molecules, organelles, and cells.",
+"authors": "Guan TC, Frey Ii WH, Liu M, … Zhou ZD",
+"journal": "Molecular neurodegeneration",
+"journal_iso": "Mol Neurodegener",
+"date": "2026-12-21",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s13024-026-00994-6"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43224475/"
+}
+],
+"au": [
+"guan|t",
+"frey ii|w",
+"liu|m",
+"liu|y",
+"wang|q",
+"wu|y",
+"tan|e",
+"zhou|z"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Neurodegenerative diseases (NDDs) are a heterogeneous group of disorders characterized by progressive neuronal loss that leads to cognitive, motor, and behavioral impairment. With population aging, NDDs impose an expanding medical and socioeconomic burden, yet most available treatments remain symptomatic rather than…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://doi.org/10.1186/s13024-026-00994-6",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43223933",
+"pmid": "43223933",
+"doi": "10.1038/s41531-026-01571-w",
+"title": "'Managing the mental state' to tackle anxiety-related freezing of gait in people with Parkinson's disease: a randomized controlled trial.",
+"authors": "Vissers G, Tosserams A, Duits AA, … Nonnekes J",
+"journal": "NPJ Parkinson's disease",
+"journal_iso": "NPJ Parkinsons Dis",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1038/s41531-026-01571-w"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223933/"
+}
+],
+"au": [
+"vissers|g",
+"tosserams|a",
+"duits|a",
+"helmich|r",
+"bloem|b",
+"young|w",
+"nonnekes|j"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"parkinson",
+"randomized"
+],
+"relevance": 2,
+"why": "Freezing of gait (FOG) is a debilitating symptom in Parkinson's disease (PD), characterized by paroxysmal episodes wherein there is an inability to step effectively, despite attempting to do so. Anxiety is known to exacerbate FOG. Although anxiety-relieving compensation strategies are anecdotally reported to reduce…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22",
+"oa": {
+"url": "https://www.nature.com/articles/s41531-026-01571-w_reference.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43222195",
+"pmid": "43222195",
+"doi": "10.1001/jamaneurol.2026.4835",
+"title": "Seroreversion of Aquaporin-4 Immunoglobulin G and Relapse Risk in Neuromyelitis Optica Spectrum Disorder.",
+"authors": "Ohn DS, Kim SW, Shin HY, … Waters P",
+"journal": "JAMA neurology",
+"journal_iso": "JAMA Neurol",
+"date": "2026-12-21",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1001/jamaneurol.2026.4835"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222195/"
+}
+],
+"au": [
+"ohn|d",
+"kim|s",
+"shin|h",
+"chae|j",
+"oh|s",
+"seok|h",
+"seo|d",
+"kim|h",
+"lim|y",
+"lee|e",
+"heo|n",
+"choo|s",
+"min|j",
+"kang|y",
+"nam|t",
+"oh|j",
+"sohn|e",
+"shin|k",
+"kim|j",
+"yoon|b",
+"seok|j",
+"jang|m",
+"kwon|y",
+"waters|p"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aquaporin-4"
+],
+"relevance": 2,
+"why": "Aquaporin-4 immunoglobulin G (AQP4-IgG) seropositivity with core clinical characteristics supports a diagnosis of neuromyelitis optica spectrum disorder (NMOSD) with AQP4-IgG. Although seroreversion of this disease-specific biomarker can occasionally be found in clinical practice, its implication is still unclear. To…",
+"addedAt": "2026-12-22",
+"source": "auto",
+"oaChecked": "2026-12-22"
+},
+{
+"id": "biorxiv-10.64898_2026.12.18.775160",
+"doi": "10.64898/2026.12.18.775160",
+"title": "Bridging in vitro, organoid, ex vivo, and in vivo models reveals divergent lipid nanoparticle performance for mRNA delivery",
+"authors": "Li, W., Pulman, J., Paoletti, L., … Remaut, K.",
+"journal": "bioRxiv",
+"date": "2026-12-21",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioengineering",
+"version": "1",
+"au": [
+"li|w",
+"pulman|j",
+"paoletti|l",
+"de geest|b",
+"ozbulak|u",
+"oorlynck|l",
+"edwards|m",
+"de smedt|s",
+"de groef|l",
+"raemdonck|k",
+"dalkara|d",
+"remaut|k"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775160v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775160v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"gene therapy",
+"nanoparticle",
+"organoid"
+],
+"relevance": 2,
+"why": "Lipid nanoparticles (LNPs) are the leading nonviral carriers for messenger RNA (mRNA) delivery and are now being adapted for retinal gene therapy. Candidate formulations are typically selected in immortalized cell lines, on the assumption that monolayer transfection predicts delivery to the intact retina. Here, we…",
+"addedAt": "2026-12-22",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.18.775235",
+"doi": "10.64898/2026.12.18.775235",
+"title": "Binge alcohol-induced nitration causes blood-brain barrier and neuronal damage",
+"authors": "Rungratanawanich, W., Wei, S., Yoo, S.-H., … Song, B.-J.",
+"journal": "bioRxiv",
+"date": "2026-12-21",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"rungratanawanich|w",
+"wei|s",
+"yoo|s",
+"chen|y",
+"vasiliou|v",
+"stevens|j",
+"sutherland|g",
+"song|b"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775235v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775235v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Alcohol-related brain damage (ARBD) involves hippocampal neurodegeneration, blood-brain barrier (BBB) disruption, and cognitive impairment, yet the molecular mechanisms remain poorly understood. Cytochrome P450-2E1 (CYP2E1), the principal alcohol-inducible metabolizing enzyme expressed in neurons and BBB endothelial…",
+"addedAt": "2026-12-22",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.19.774942",
+"doi": "10.64898/2026.12.19.774942",
+"title": "Repeated mild blast traumatic brain injury induces sex-specific neuroinflammation and fear-related memory dysfunction in mice",
+"authors": "Zhang, Z., Faruqi, S. K., Alford, A., … Shi, R.",
+"journal": "bioRxiv",
+"date": "2026-12-21",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"zhang|z",
+"faruqi|s",
+"alford|a",
+"sun|s",
+"beauclair|t",
+"shi|r"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774942v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774942v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Blast traumatic brain injury (bTBI), prevalent among military personnel and war-zone civilians, is associated with chronic psychiatric sequelae such as memory deficits and post-traumatic stress disorder (PTSD). Clinical studies consistently report sex-dependent differences in behavioral outcomes after bTBI. However,…",
+"addedAt": "2026-12-22",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.17.26370820",
+"doi": "10.64898/2026.12.17.26370820",
+"title": "Glucagon-Like Peptide-1 Receptor Agonists and Cardiovascular Outcomes for Patients with Heart Failure with Preserved Ejection Fraction: A Target Trial Emulation Study",
+"authors": "Kalapura, C., Shin, J., Mentz, R. J., … Lusk, J. B.",
+"journal": "medRxiv",
+"date": "2026-12-21",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "cardiovascular medicine",
+"version": "1",
+"au": [
+"kalapura|c",
+"shin|j",
+"mentz|r",
+"greene|s",
+"mac grory|b",
+"li|f",
+"o'brien|e",
+"lusk|j"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370820v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370820v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"glp-1",
+"randomized"
+],
+"relevance": 2,
+"why": "Objective. To determine the association between GLP-1 RA prescription and cardiovascular outcomes for patients with heart failure with preserved ejection fraction (HFpEF). Design. Target trial emulation study, emulating hypothetical open-label pragmatic controlled trials of first prescription of GLP-1 RA versus first…",
+"addedAt": "2026-12-22",
+"source": "auto"
 },
 {
 "id": "pmid-43217443",
