@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-22",
-"lastRunAdded": 21,
-"total": 3294,
+"lastCurated": "2026-12-23",
+"lastRunAdded": 17,
+"total": 3311,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,351 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43230250",
+"pmid": "43230250",
+"doi": "10.1039/d6md00900j",
+"title": "Design, synthesis, and pharmacological evaluation of novel 6-substituted benzo[4,5]imidazo[1,2-c]quinazolin-5(6H)-ylacetic acid derivatives as multifunctional small-molecule GLP-1R agonists for type 2 diabetes-Alzheimer's disease comorbidity.",
+"authors": "Liu P, Zhang J, Song W, … Fu Z",
+"journal": "RSC medicinal chemistry",
+"journal_iso": "RSC Med Chem",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1039/d6md00900j"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230250/"
+}
+],
+"au": [
+"liu|p",
+"zhang|j",
+"song|w",
+"zhang|b",
+"guan|l",
+"fu|z"
+],
+"topics": [
+"bbb",
+"delivery",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"brain penetration",
+"glp-1",
+"permeability"
+],
+"relevance": 5,
+"why": "Global burdens of type 2 diabetes mellitus (T2DM) and Alzheimer's disease (AD) stem from shared pathologies: cerebral insulin resistance, neuroinflammation, and metal ion imbalance. The glucagon-like peptide-1 receptor (GLP-1R)/AMP-activated protein kinase (AMPK) axis represents a crucial therapeutic target for…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23"
+},
+{
+"id": "pmid-43230253",
+"pmid": "43230253",
+"doi": "10.1093/braincomms/fcag487",
+"title": "Advances in treatment for coenzyme Q10 deficiency.",
+"authors": "Garone C, Pettenuzzo I, Carli S",
+"journal": "Brain communications",
+"journal_iso": "Brain Commun",
+"date": "2026-12-23",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1093/braincomms/fcag487"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230253/"
+}
+],
+"au": [
+"garone|c",
+"pettenuzzo|i",
+"carli|s"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability",
+"randomized"
+],
+"relevance": 4,
+"why": "Coenzyme Q10 is an essential component of the mitochondrial respiratory chain and a multifunctional redox molecule involved in several metabolic pathways. Primary CoQ10 deficiency, caused by biallelic mutations in genes encoding proteins involved in CoQ10 biosynthesis, is a rare and clinically heterogeneous disorder.…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcag487/74855019/fcag487.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43230265",
+"pmid": "43230265",
+"doi": "10.1093/braincomms/fcag483",
+"title": "Disrupted perivascular MRI signals associate with Alzheimer's pathology in Down syndrome.",
+"authors": "Russell JK, Schlachetzki Z, Lao PJ, … Alzheimer’s Biomarker Consortium—Down Syndrome ",
+"journal": "Brain communications",
+"journal_iso": "Brain Commun",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1093/braincomms/fcag483"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230265/"
+}
+],
+"au": [
+"russell|j",
+"schlachetzki|z",
+"lao|p",
+"rafii|m",
+"syndrome|a"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic",
+"perivascular spaces"
+],
+"relevance": 3,
+"why": "Individuals with Down syndrome display an ultra-high risk of Alzheimer's disease due to trisomy 21 resulting in an additional copy of the APP gene. This high prevalence of Alzheimer's disease makes Down syndrome a unique population for identifying potential biomarkers of early Alzheimer's disease pathology prior to…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcag483/74614433/fcag483.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43229896",
+"pmid": "43229896",
+"doi": "10.4078/jrd.2025.0139",
+"title": "Cognitive impairment in autoimmune rheumatic diseases: a comprehensive review.",
+"authors": "Velarde-Mejía Y, Pastor-Asurza C",
+"journal": "Journal of rheumatic diseases",
+"journal_iso": "J Rheum Dis",
+"date": "2026-12-23",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.4078/jrd.2025.0139"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229896/"
+}
+],
+"au": [
+"velarde-mejia|y",
+"pastor-asurza|c"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "To synthesize current evidence on the prevalence, pathophysiological mechanisms, clinical impact, and management of cognitive impairment (CI) in autoimmune rheumatic diseases (ARDs), including rheumatoid arthritis (RA), systemic lupus erythematosus (SLE), Sjögren's syndrome (SS), systemic sclerosis (SSc), and…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://www.jrd.or.kr/journal/download_pdf.php?doi=10.4078/jrd.2025.0139",
+"pdf": true,
+"status": "diamond"
+}
+},
+{
+"id": "pmid-43230446",
+"pmid": "43230446",
+"doi": "10.1002/advs.78944",
+"title": "Reconstitution of Vascularized TFE3-Rearranged Renal Cell Carcinoma-on-a-Chip via Pericyte Integration and TGFβ Neutralization.",
+"authors": "Kitada A, Tanaka M, Baba M, … Yokokawa R",
+"journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+"journal_iso": "Adv Sci (Weinh)",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/advs.78944"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230446/"
+}
+],
+"au": [
+"kitada|a",
+"tanaka|m",
+"baba|m",
+"matsumoto|s",
+"fujimoto|k",
+"nakamura|t",
+"yokokawa|r"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"microfluidic",
+"pericyte"
+],
+"relevance": 2,
+"why": "Transcription factor E3-rearranged renal cell carcinoma (TFE3-RCC) is a rare renal cancer driven by TFE3 fusion genes, which are also found in alveolar soft part sarcoma (ASPS). Both tumors share a histological feature characterized by abundant vasculature. However, the mechanisms underlying angiogenesis in TFE3-RCC…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23"
+},
+{
+"id": "pmid-43226875",
+"pmid": "43226875",
+"doi": "10.1186/s11671-026-05185-2",
+"title": "Synergistic and integrated drug delivery systems targeting multiple pathological pathways in Alzheimer's disease.",
+"authors": "Baek HS, Park K, Kim D, … Kim S",
+"journal": "Discover nano",
+"journal_iso": "Discov Nano",
+"date": "2026-12-22",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s11671-026-05185-2"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226875/"
+}
+],
+"au": [
+"baek|h",
+"park|k",
+"kim|d",
+"kim|y",
+"kim|h",
+"kwak|s",
+"kim|j",
+"hong|j",
+"jeon|j",
+"park|m",
+"heo|n",
+"cho|j",
+"lee|s",
+"park|j",
+"kim|s"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"focused ultrasound",
+"nanoparticle",
+"receptor-mediated transcytosis"
+],
+"relevance": 5,
+"why": "Alzheimer's disease (AD) involves complex, interacting pathologies, and single-target therapies have achieved limited clinical success. A major reason for this is that most drug delivery systems (DDSs) treat blood-brain barrier (BBB) penetration and disease pathology as separate issues rather than integrated…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://link.springer.com/content/pdf/10.1186/s11671-026-05185-2.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43226796",
+"pmid": "43226796",
+"doi": "10.14336/ad.2026.1120",
+"title": "Brain Barriers and Clearance Pathways in Aging and Neurodegeneration.",
+"authors": "Xiao Y, Sun Z, Lin Z, … Wang C",
+"journal": "Aging and disease",
+"journal_iso": "Aging Dis",
+"date": "2026-12-22",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.14336/ad.2026.1120"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226796/"
+}
+],
+"au": [
+"xiao|y",
+"sun|z",
+"lin|z",
+"wu|d",
+"ge|y",
+"huang|p",
+"wang|c"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"aquaporin-4",
+"blood-brain barrier",
+"glymphatic",
+"interstitial fluid"
+],
+"relevance": 5,
+"why": "Efficient removal of metabolic waste, inflammatory mediators, and aggregation-prone proteins is essential for maintaining brain homeostasis and cognitive function. This process depends on coordinated interactions among brain barrier interfaces and cerebrospinal fluid (CSF)-mediated clearance pathways. In this Review,…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://www.aginganddisease.org/EN/PDF/10.14336/AD.2026.1120",
+"pdf": true,
+"status": "gold"
+}
+},
 {
 "id": "pmid-43225251",
 "pmid": "43225251",
@@ -63,6 +408,412 @@ window.PAPER_RADAR_DATA = {
 "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/trc2.70363",
 "pdf": true,
 "status": "gold"
+}
+},
+{
+"id": "pmid-43229057",
+"pmid": "43229057",
+"doi": "10.1186/s12883-026-05421-3",
+"title": "CARASIL misdiagnosed as multiple sclerosis in two Iranian siblings: a case report.",
+"authors": "Mamdouhi V, Azar H, Hosseini S",
+"journal": "BMC neurology",
+"journal_iso": "BMC Neurol",
+"date": "2026-12-22",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s12883-026-05421-3"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229057/"
+}
+],
+"au": [
+"mamdouhi|v",
+"azar|h",
+"hosseini|s"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"carasil",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 4,
+"why": "Cerebral autosomal recessive arteriopathy with subcortical infarcts and leukoencephalopathy (CARASIL), also known as HTRA1-related cerebral small vessel disease, is a rare hereditary arteriopathy caused by biallelic pathogenic variants in the HTRA1 gene. Because of overlapping clinical and radiological features,…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://doi.org/10.1186/s12883-026-05421-3",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43229300",
+"pmid": "43229300",
+"doi": "10.1186/s12974-026-03975-0",
+"title": "Border-associated macrophages after stroke: compartment-specific responses at the brain-border interface.",
+"authors": "Zhu H, Wang B, Zhang T, … Pan Y",
+"journal": "Journal of neuroinflammation",
+"journal_iso": "J Neuroinflammation",
+"date": "2026-12-22",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s12974-026-03975-0"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229300/"
+}
+],
+"au": [
+"zhu|h",
+"wang|b",
+"zhang|t",
+"sun|h",
+"wang|m",
+"shang|b",
+"lin|w",
+"wang|k",
+"zhang|a",
+"pan|y"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"blood-brain barrier",
+"meningeal lymphatic",
+"perivascular spaces"
+],
+"relevance": 3,
+"why": "Stroke research has traditionally focused on parenchymal injury, including neuronal death, blood-brain barrier disruption, edema, and secondary neuroinflammation. Recent studies also show that central nervous system (CNS) border tissues, including perivascular spaces, meninges, and the choroid plexus, participate in…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://doi.org/10.1186/s12974-026-03975-0",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43229277",
+"pmid": "43229277",
+"doi": "10.1186/s12967-026-09151-5",
+"title": "Chronic α-synuclein over-expression and ceruloplasmin challenge promote distinct iron and redox responses in M17 cells.",
+"authors": "Pourhadi M, Ranxhi B, Sukaria SP, … Tsou WL",
+"journal": "Journal of translational medicine",
+"journal_iso": "J Transl Med",
+"date": "2026-12-22",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s12967-026-09151-5"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229277/"
+}
+],
+"au": [
+"pourhadi|m",
+"ranxhi|b",
+"sukaria|s",
+"hussein|f",
+"todi|s",
+"lewitt|p",
+"tsou|w"
+],
+"topics": [
+"delivery"
+],
+"keywords": [
+"parkinson",
+"transferrin receptor"
+],
+"relevance": 3,
+"why": "While α-synuclein (α-syn) accumulation and iron dysregulation are both hallmarks of Parkinson's disease, how these processes interact under chronic protein burden, and whether cells adapt to sustained α-syn stress rather than simply degenerating under it, remain unclear. Here, we investigated how stable α-syn…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://doi.org/10.1186/s12967-026-09151-5",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43228754",
+"pmid": "43228754",
+"doi": "10.1038/s41398-026-04634-x",
+"title": "Altered glymphatic‑related diffusion in acute anorexia nervosa: an exploratory DTI‑ALPS study.",
+"authors": "de la Cruz F, Schumann A, Rieger K, … Kikinis Z",
+"journal": "Translational psychiatry",
+"journal_iso": "Transl Psychiatry",
+"date": "2026-12-22",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1038/s41398-026-04634-x"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43228754/"
+}
+],
+"au": [
+"de la cruz|f",
+"schumann|a",
+"rieger|k",
+"geisler|m",
+"di giuliano|m",
+"gupta|y",
+"gullmar|d",
+"billah|t",
+"cetin-karayumak|s",
+"bouix|s",
+"rathi|y",
+"kubicki|m",
+"bar|k",
+"kikinis|z"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "Anorexia nervosa (AN) is a severe psychiatric disorder associated with widespread systemic and neurobiological alterations, including autonomic dysregulation and brain microstructural changes. The glymphatic system - a perivascular pathway critical for brain waste clearance - depends on these processes for proper…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23"
+},
+{
+"id": "pmid-43229280",
+"pmid": "43229280",
+"doi": "10.1186/s13195-026-02215-0",
+"title": "Integrating genetically predicted transcriptomic signatures with longitudinal real-world data for drug repurposing in Alzheimer's disease.",
+"authors": "Grabowska ME, Chen R, Zhou Y, … Wei WQ",
+"journal": "Alzheimer's research & therapy",
+"journal_iso": "Alzheimers Res Ther",
+"date": "2026-12-22",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1186/s13195-026-02215-0"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229280/"
+}
+],
+"au": [
+"grabowska|m",
+"chen|r",
+"zhou|y",
+"vaidya|a",
+"zhong|x",
+"guardo|c",
+"dickson|a",
+"babanejad|m",
+"yan|c",
+"xin|y",
+"mundo|s",
+"peterson|j",
+"li|l",
+"embi|p",
+"feng|q",
+"eaton|j",
+"wen|z",
+"li|b",
+"wei|w"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"apoe ε4",
+"drug repurposing",
+"organoid"
+],
+"relevance": 3,
+"why": "Drug repurposing offers a potential strategy to expand treatment options for conditions with limited therapies, but advancing repurposing candidates toward clinical implementation remains a challenge. Large-scale data, together with advanced genetic and epidemiological methods, may help address this gap. Here, we…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://doi.org/10.1186/s13195-026-02215-0",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43228573",
+"pmid": "43228573",
+"doi": "10.1080/03601234.2026.2780170",
+"title": "In silico pharmacokinetic and QSPR modeling of antifungal agents used for Aspergillosis management.",
+"authors": "S R, T M",
+"journal": "Journal of environmental science and health. Part. B, Pesticides, food contaminants, and agricultural wastes",
+"journal_iso": "J Environ Sci Health B",
+"date": "2026-12-22",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1080/03601234.2026.2780170"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43228573/"
+}
+],
+"au": [
+"s|r",
+"t|m"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Aspergillosis, mainly caused by Aspergillus fumigatus, is still a lethal invasive pulmonary infection that is aggravated by the widespread pan-azole resistance. The in silico ADMET evaluation along with degree based quantitative structure-property relationship (QSPR) modeling were done for six anti-aspergillosis…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23"
+},
+{
+"id": "pmid-43228339",
+"pmid": "43228339",
+"doi": "10.1016/j.phrs.2026.109853",
+"title": "Antibody targeting of protein damage and senescence in aging.",
+"authors": "Iyappan R, D'Amore B, Thinakaran Y, … Sze SK",
+"journal": "Pharmacological research",
+"journal_iso": "Pharmacol Res",
+"date": "2026-12-22",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.phrs.2026.109853"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43228339/"
+}
+],
+"au": [
+"iyappan|r",
+"d'amore|b",
+"thinakaran|y",
+"baker|j",
+"narrainen|c",
+"ngan|s",
+"sze|s"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"lecanemab"
+],
+"relevance": 3,
+"why": "Proteins can acquire pathogenic activities as they age. Glycation, oxidation, deamidation, isomerization and carbamylation can alter folding, turnover and receptor recognition, linking molecular damage to proteostasis failure, inflammation and cellular senescence. These changes also create epitopes that allow…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://doi.org/10.1016/j.phrs.2026.109853",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43226873",
+"pmid": "43226873",
+"doi": "10.1007/s10571-026-01829-0",
+"title": "Evaluation of Antiviral Drugs' Central Nervous System Distribution Using In Vitro Blood-Brain and Blood-CSF Barrier Models: The Impact of Serum Protein Concentration.",
+"authors": "Malik JR, Modebelu UO, Fletcher CV, … Avedissian SN",
+"journal": "Cellular and molecular neurobiology",
+"journal_iso": "Cell Mol Neurobiol",
+"date": "2026-12-22",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1007/s10571-026-01829-0"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226873/"
+}
+],
+"au": [
+"malik|j",
+"modebelu|u",
+"fletcher|c",
+"byrareddy|s",
+"anand|r",
+"zhang|t",
+"le|j",
+"martson|a",
+"brown|a",
+"neely|m",
+"rhodes|n",
+"avedissian|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "The blood-brain barrier (BBB) and blood-cerebrospinal fluid barrier (BCSFB) are dynamic neurovascular interfaces that maintain central nervous system (CNS) homeostasis by tightly regulating paracellular and transcellular molecular transport. Intercellular communication between adjacent cells is critical for…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://doi.org/10.1007/s10571-026-01829-0",
+"pdf": false,
+"status": "hybrid"
 }
 },
 {
@@ -117,6 +868,114 @@ window.PAPER_RADAR_DATA = {
 "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1993966/pdf",
 "pdf": true,
 "status": "gold"
+}
+},
+{
+"id": "medrxiv-10.64898_2026.12.22.26371249",
+"doi": "10.64898/2026.12.22.26371249",
+"title": "Genetic Interaction with Cardiometabolic Risk Factors Implicates Neurovascular Pathways in Alzheimer's Disease",
+"authors": "Lee, A. J., Liu, M., Yilmaz, E., … Vardarajan, B. N.",
+"journal": "medRxiv",
+"date": "2026-12-22",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "epidemiology",
+"version": "1",
+"au": [
+"lee|a",
+"liu|m",
+"yilmaz|e",
+"gunasekaran|t",
+"reyes-dumeyer|d",
+"de jager|p",
+"bennett|d",
+"schneider|j",
+"menon|v",
+"hohman|t",
+"dumitrescu|l",
+"mez|j",
+"lantigua|r",
+"medrano|m",
+"rivera|d",
+"kukull|w",
+"gutierrez|j",
+"tom|s",
+"rundek|t",
+"brickman|a",
+"kizil|c",
+"mayeux|r",
+"vardarajan|b"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371249v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371249v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"col4a2"
+],
+"relevance": 2,
+"why": "Cardiovascular and cerebrovascular risk factors (CVRFs) contribute to Alzheimer's disease (AD), but the underlying genetic factors and pathways remain unclear. Genome-wide gene by CVRF score interaction analysis for AD in 28,591 non-Hispanic White, African American and Hispanic individuals (13,088 AD cases and 15,503…",
+"addedAt": "2026-12-23",
+"source": "auto"
+},
+{
+"id": "pmid-43227058",
+"pmid": "43227058",
+"doi": "10.1073/pnas.2626240123",
+"title": "Macropinocytosis-mediated delivery of lipid nanoparticles enables systemic genome editing in dystrophic muscle.",
+"authors": "Nguyen LNM, Chen Y, Rudra A, … Anderson DG",
+"journal": "Proceedings of the National Academy of Sciences of the United States of America",
+"journal_iso": "Proc Natl Acad Sci U S A",
+"date": "2026-12-22",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1073/pnas.2626240123"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43227058/"
+}
+],
+"au": [
+"nguyen|l",
+"chen|y",
+"rudra|a",
+"reed|k",
+"gupta|a",
+"bisher|m",
+"lytton-jean|a",
+"langer|r",
+"anderson|d"
+],
+"topics": [],
+"keywords": [
+"nanoparticle"
+],
+"relevance": 1,
+"why": "Duchenne muscular dystrophy (DMD) is a fatal genetic disorder caused by mutations in the dystrophin gene. Viral vectors are the leading delivery vehicles for genetic therapy, but are limited by cargo capacity and immunogenicity. Here we develop lipid nanoparticles (LNPs) for systemic delivery of genetic medicines to…",
+"addedAt": "2026-12-23",
+"source": "auto",
+"oaChecked": "2026-12-23",
+"oa": {
+"url": "https://doi.org/10.1073/pnas.2626240123",
+"pdf": false,
+"status": "hybrid"
 }
 },
 {
