@@ -1,8 +1,8 @@
 {
 "meta": {
-"lastCurated": "2026-12-23",
-"lastRunAdded": 17,
-"total": 3311,
+"lastCurated": "2026-12-24",
+"lastRunAdded": 18,
+"total": 3329,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,428 @@
 ]
 },
 "papers": [
+{
+"id": "pmid-43236888",
+"pmid": "43236888",
+"doi": "10.7759/cureus.120136",
+"title": "Alzheimer's Disease Prevention and Treatment: Current Evidence, Precision Medicine and Emerging Directions.",
+"authors": "Chaudhuri I, Chopra S",
+"journal": "Cureus",
+"journal_iso": "Cureus",
+"date": "2026-12-24",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.7759/cureus.120136"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236888/"
+}
+],
+"au": [
+"chaudhuri|i",
+"chopra|s"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"apoe4",
+"randomized"
+],
+"relevance": 4,
+"why": "Despite advances in Alzheimer's disease research, making new diagnostic and treatment options accessible and tailored to individual patients remains a major challenge. This narrative review is based on literature collected through early October 2026. A separate PubMed search was conducted on November 12, 2026, to…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://www.cureus.com/articles/544176-alzheimers-disease-prevention-and-treatment-current-evidence-precision-medicine-and-emerging-directions.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43236445",
+"pmid": "43236445",
+"doi": "10.3389/fimmu.2026.1944370",
+"title": "Blood-brain barrier dysfunction in neuromyelitis optica spectrum disorder: pathogenesis, biomarkers, and treatment implications.",
+"authors": "Han M, Zhang W, Jin M, Chen Y",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-24",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1944370"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236445/"
+}
+],
+"au": [
+"han|m",
+"zhang|w",
+"jin|m",
+"chen|y"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"aquaporin-4",
+"blood-brain barrier",
+"neurovascular unit"
+],
+"relevance": 4,
+"why": "Neuromyelitis optica spectrum disorder (NMOSD) associated with aquaporin-4 immunoglobulin G (AQP4-IgG) is an autoimmune astrocytopathy that preferentially affects the optic nerves and spinal cord, with recognised brainstem and cerebral involvement. This narrative review examines antibody access, neurovascular injury…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1944370/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43236749",
+"pmid": "43236749",
+"doi": "10.3389/fphar.2026.1997428",
+"title": "Targeting post-translational modification networks in diabetic cognitive impairment: molecular mechanisms, pharmacological evidence and translational challenges.",
+"authors": "Wang J, Zhang H, Xie H",
+"journal": "Frontiers in pharmacology",
+"journal_iso": "Front Pharmacol",
+"date": "2026-12-24",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fphar.2026.1997428"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236749/"
+}
+],
+"au": [
+"wang|j",
+"zhang|h",
+"xie|h"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit"
+],
+"relevance": 3,
+"why": "Diabetic cognitive impairment (DCI) is a neurological complication of diabetes characterized by deficits in learning and memory, executive function, attention, and information processing speed. Its pathophysiology involves metabolic dysregulation, brain insulin resistance, neuroinflammation, oxidative stress,…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1997428/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43236560",
+"pmid": "43236560",
+"doi": "10.3389/fnagi.2026.2013657",
+"title": "Pyroptosis in cerebral ischemia-reperfusion injury: from inflammasome activation to neuroimmune remodeling.",
+"authors": "Huang Z, Yang S, Li X, Tan C",
+"journal": "Frontiers in aging neuroscience",
+"journal_iso": "Front Aging Neurosci",
+"date": "2026-12-24",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnagi.2026.2013657"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236560/"
+}
+],
+"au": [
+"huang|z",
+"yang|s",
+"li|x",
+"tan|c"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit"
+],
+"relevance": 3,
+"why": "Revascularization therapy for acute ischemic stroke can restore blood flow to the ischemic region, but reperfusion subsequently exacerbates brain injury, namely cerebral ischemia-reperfusion injury (CIRI). CIRI is a neurovascular unit injury process involving neurons, glial cells, and cerebrovascular cells, and is…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.2013657/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43236173",
+"pmid": "43236173",
+"doi": "10.3389/fnins.2026.1979890",
+"title": "Automated white matter hyperintensity segmentation: multicenter evaluation of cross-sectional accuracy and longitudinal change detection.",
+"authors": "Liu P, Lin M, Qiu T, … Huang P",
+"journal": "Frontiers in neuroscience",
+"journal_iso": "Front Neurosci",
+"date": "2026-12-24",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnins.2026.1979890"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236173/"
+}
+],
+"au": [
+"liu|p",
+"lin|m",
+"qiu|t",
+"han|g",
+"liu|l",
+"hong|h",
+"liu|x",
+"dai|s",
+"huang|p"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "White matter hyperintensities (WMH) are a core imaging marker of cerebral small vessel disease. Quantifying WMH volume is essential for assessing disease severity and monitoring disease progression. Advances in automatic segmentation tools, particularly deep learning-based methods, have greatly simplified WMH…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1979890/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43235880",
+"pmid": "43235880",
+"doi": "10.1177/0271678x261521787",
+"title": "EXPRESS: Experimental Models of Pericyte Loss and Perturbed PDGF-B/PDGFRβ Signaling: A Critical Review of Developmental, Inducible, and Focal Approaches.",
+"authors": "Yousefi M, Çavuşoğlu B, Jaddou Najma M, … Vural A",
+"journal": "Journal of cerebral blood flow and metabolism",
+"journal_iso": "J Cereb Blood Flow Metab",
+"date": "2026-12-24",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/0271678x261521787"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43235880/"
+}
+],
+"au": [
+"yousefi|m",
+"cavusoglu|b",
+"jaddou najma|m",
+"atbasi|a",
+"mamipour|m",
+"gursoy-ozdemir|y",
+"vural|a"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"cerebral blood flow",
+"pericyte"
+],
+"relevance": 3,
+"why": "Pericytes are essential components of the cerebral microvasculature, yet experimental models used to study pericyte loss differ in cellular specificity, timing, spatial scale, and effects on vascular signaling. We evaluate major experimental models used to investigate pericyte loss, highlighting their methodological…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24"
+},
+{
+"id": "pmid-43235879",
+"pmid": "43235879",
+"doi": "10.1177/0271678x261521769",
+"title": "EXPRESS: Cerebral Blood Flow Dynamics Following Focused Ultrasound-Mediated Blood-Brain Barrier Opening.",
+"authors": "Zhou Y, Shen L, Xu J, … Cheng B",
+"journal": "Journal of cerebral blood flow and metabolism",
+"journal_iso": "J Cereb Blood Flow Metab",
+"date": "2026-12-24",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/0271678x261521769"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43235879/"
+}
+],
+"au": [
+"zhou|y",
+"shen|l",
+"xu|j",
+"pan|j",
+"cheng|b"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"cerebral blood flow",
+"focused ultrasound"
+],
+"relevance": 3,
+"why": "Focused ultrasound (FUS) combined with microbubble enables noninvasive blood-brain barrier (BBB) opening for targeted drug delivery. Although FUS BBB opening can alter cerebral blood flow (CBF), the temporal profile of these hemodynamic changes and their dependence on acoustic pressure and sonication strategy remain…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24"
+},
+{
+"id": "pmid-43236553",
+"pmid": "43236553",
+"doi": "10.3389/fimmu.2026.1988791",
+"title": "Mechanistic networks of peripheral-central immune crosstalk and immunopharmacological intervention strategies after intracerebral hemorrhage.",
+"authors": "Wu JW, Zhao WX, Wang BX, … Zhao XD",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-24",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1988791"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236553/"
+}
+],
+"au": [
+"wu|j",
+"zhao|w",
+"wang|b",
+"wang|p",
+"gao|c",
+"chen|c",
+"li|p",
+"zhao|x"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Intracerebral hemorrhage (ICH) is an acute cerebrovascular disease associated with high mortality and substantial long-term disability. The initial hematoma causes primary mechanical injury through tissue disruption and mass effect. Subsequent coagulation-related signaling, erythrocyte lysis, hemoglobin/heme/iron…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1988791/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43236378",
+"pmid": "43236378",
+"doi": "10.3389/fimmu.2026.1992223",
+"title": "Astrocyte injury and inflammatory reprogramming in AQP4-IgG-positive neuromyelitis optica spectrum disorder.",
+"authors": "Duan L, Yang S, Fan Z, … Sun J",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-24",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1992223"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236378/"
+}
+],
+"au": [
+"duan|l",
+"yang|s",
+"fan|z",
+"wang|l",
+"wu|r",
+"guo|y",
+"sun|j"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aqp4"
+],
+"relevance": 2,
+"why": "Aquaporin-4 immunoglobulin G (AQP4-IgG)-positive neuromyelitis optica spectrum disorder (NMOSD) is an autoimmune inflammatory disease in which antibodies targeting astrocytic AQP4 initiate tissue injury through complement-dependent and complement-independent mechanisms. Although astrocyte loss characterizes…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1992223/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
 {
 "id": "pmid-43230250",
 "pmid": "43230250",
@@ -65,6 +487,59 @@
 "oaChecked": "2026-12-23"
 },
 {
+"id": "pmid-43232121",
+"pmid": "43232121",
+"doi": "10.1109/embc60369.2026.11836455",
+"title": "MR-Guided Transmit/Receive Hemispherical Phased Array for Microbubble-Mediated Ultrasound Brain Therapy: Preclinical Evaluation and Initial Clinical Experience.",
+"authors": "Jones RM, McMahon D, Saldanha-Castro P, … Hynynen K",
+"journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+"journal_iso": "Annu Int Conf IEEE Eng Med Biol Soc",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1109/embc60369.2026.11836455"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43232121/"
+}
+],
+"au": [
+"jones|r",
+"mcmahon|d",
+"saldanha-castro|p",
+"huang|y",
+"ramdoyal|r",
+"gunaseelan|s",
+"lin|t",
+"zinman|l",
+"abrahao|a",
+"lipsman|n",
+"hynynen|k"
+],
+"topics": [
+"bbb",
+"delivery",
+"adtx"
+],
+"keywords": [
+"amyotrophic",
+"blood-brain barrier",
+"focused ultrasound",
+"permeability",
+"phase i"
+],
+"relevance": 5,
+"why": "The blood-brain barrier (BBB) limits delivery of therapeutics to the brain, posing a major challenge for treatment of brain cancer and neurodegenerative disease. Focused ultrasound (FUS) combined with intravenous microbubbles (MBs) can transiently and locally increase BBB permeability, but achieving safe,…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24"
+},
+{
 "id": "pmid-43230253",
 "pmid": "43230253",
 "doi": "10.1093/braincomms/fcag487",
@@ -110,6 +585,111 @@
 "pdf": true,
 "status": "gold"
 }
+},
+{
+"id": "pmid-43233909",
+"pmid": "43233909",
+"doi": "10.1016/j.ebiom.2026.106619",
+"title": "From asymptomatic carriers to CADASIL: context-dependent phenotypic variability of the NOTCH3 p.Arg1231Cys variant across three European cohorts and potential implications of LDL cholesterol.",
+"authors": "Nutile T, Ruggiero D, Pluntz M, … Ciullo M",
+"journal": "EBioMedicine",
+"journal_iso": "EBioMedicine",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.ebiom.2026.106619"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43233909/"
+}
+],
+"au": [
+"nutile|t",
+"ruggiero|d",
+"pluntz|m",
+"lebenberg|j",
+"lambert|l",
+"cipriano|l",
+"di pietro|a",
+"sandroni|v",
+"cennamo|p",
+"herve|d",
+"guey|s",
+"calabrese|m",
+"lucibello|s",
+"herzig|a",
+"trojano|l",
+"pizza|v",
+"tournier-lasserve|e",
+"perdry|h",
+"chabriat|h",
+"leutenegger|a",
+"ciullo|m"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"cadasil",
+"small vessel disease"
+],
+"relevance": 4,
+"why": "CADASIL, caused by cysteine-altering NOTCH3 variants, the most frequent hereditary cerebral small vessel disease worldwide, is characterised by marked phenotypic variability. Pathogenic variant location within the EGFr domains of the NOTCH3 receptor has emerged as a key determinant of this variability. We investigated…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://doi.org/10.1016/j.ebiom.2026.106619",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43230935",
+"pmid": "43230935",
+"doi": "10.1111/jnc.70606",
+"title": "Astrocytes at the Edge: Homeostatic Failure, Neuroinflammation, and Disease Remodeling.",
+"authors": "Villarreal A, Ramos AJ",
+"journal": "Journal of neurochemistry",
+"journal_iso": "J Neurochem",
+"date": "2026-12-23",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1111/jnc.70606"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230935/"
+}
+],
+"au": [
+"villarreal|a",
+"ramos|a"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aquaporin-4",
+"blood-brain barrier"
+],
+"relevance": 4,
+"why": "Astrocytes are essential regulators of central nervous system homeostasis, coupling neuronal activity to neurotransmitter clearance, ion and water balance, energy metabolism, redox control, and vascular function. Increasing evidence indicates that aging, inflammation, neurodegeneration, and cancer can redirect…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24"
 },
 {
 "id": "pmid-43230265",
@@ -205,6 +785,192 @@
 }
 },
 {
+"id": "pmid-43234316",
+"pmid": "43234316",
+"doi": "10.1016/j.antiviral.2026.106599",
+"title": "Antiviral activity of cyclic peptidic furin inhibitors against orthoflaviviruses.",
+"authors": "Brzuska G, Zimna M, Baranska K, … Krol E",
+"journal": "Antiviral research",
+"journal_iso": "Antiviral Res",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.antiviral.2026.106599"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43234316/"
+}
+],
+"au": [
+"brzuska|g",
+"zimna|m",
+"baranska|k",
+"lipinska|a",
+"gitlin-domagalska|a",
+"helbik-maciejewska|a",
+"debowski|d",
+"egowska|a",
+"caratis|f",
+"rutkowska|a",
+"samsonov|s",
+"maszota-zieleniak|m",
+"rolka|k",
+"krol|e"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "The genus Orthoflavivirus comprises arthropod-borne RNA viruses responsible for an increasing global burden of severe human diseases. Major members, including dengue, Zika, West Nile, yellow fever, and tick-borne encephalitis viruses, can cause neurological, hemorrhagic, and congenital complications, while effective…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://doi.org/10.1016/j.antiviral.2026.106599",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43234029",
+"pmid": "43234029",
+"doi": "10.1016/j.fsi.2026.111888",
+"title": "Chronic crowding stress-induced growth and immunity suppression in juvenile Largemouth bass (Micropterus salmoides): involvement of brain-gut axis dysregulation.",
+"authors": "Yang L, Li M, Zhang J, Liu Y",
+"journal": "Fish & shellfish immunology",
+"journal_iso": "Fish Shellfish Immunol",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.fsi.2026.111888"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43234029/"
+}
+],
+"au": [
+"yang|l",
+"li|m",
+"zhang|j",
+"liu|y"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Crowding stress is a prevalent stressor in intensive aquaculture that impairs fish growth and immunity. However, its underlying mechanisms remain poorly understood. This study investigated the effects of chronic crowding stress on the brain-gut axis in juvenile largemouth bass (Micropterus salmoides) over 60 days.…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24"
+},
+{
+"id": "pmid-43231969",
+"pmid": "43231969",
+"doi": "10.1109/embc60369.2026.11837805",
+"title": "TITAN-BBB: Predicting BBB Permeability using Multi-Modal Deep-Learning Models.",
+"authors": "de Oliveira GB, Saeed F",
+"journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+"journal_iso": "Annu Int Conf IEEE Eng Med Biol Soc",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1109/embc60369.2026.11837805"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43231969/"
+}
+],
+"au": [
+"de oliveira|g",
+"saeed|f"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"bbb",
+"permeability"
+],
+"relevance": 3,
+"why": "Computational prediction of blood-brain barrier (BBB) permeability has emerged as a vital alternative to traditional experimental assays, which are often resource-intensive and low-throughput to meet the demands of early-stage drug discovery. While early machine learning approaches have shown promise, integration of…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://doi.org/10.64898/2026.02.15.706007",
+"pdf": false,
+"status": "green"
+}
+},
+{
+"id": "pmid-43230607",
+"pmid": "43230607",
+"doi": "10.1002/glia.70300",
+"title": "Regional Association of Complement C3 Immunoreactivity With Synaptic Markers in Liquid Crystal Monomer-Induced Cognitive Impairment via the Gut-Brain Axis.",
+"authors": "Duan L, Liang J, Zhang W, … Gao A",
+"journal": "Glia",
+"journal_iso": "Glia",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/glia.70300"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230607/"
+}
+],
+"au": [
+"duan|l",
+"liang|j",
+"zhang|w",
+"liu|z",
+"he|z",
+"li|x",
+"gao|a"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability",
+"tight junction"
+],
+"relevance": 3,
+"why": "Liquid crystal monomers (LCMs) are emerging contaminants ubiquitously detected in both the environment and human populations, yet their neurotoxicity remains poorly understood. We demonstrated that chronic exposure to environmentally relevant doses of LCM mixtures increased blood-brain barrier permeability, induced…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24"
+},
+{
 "id": "pmid-43230446",
 "pmid": "43230446",
 "doi": "10.1002/advs.78944",
@@ -247,6 +1013,110 @@
 "addedAt": "2026-12-23",
 "source": "auto",
 "oaChecked": "2026-12-23"
+},
+{
+"id": "pmid-43230932",
+"pmid": "43230932",
+"doi": "10.1002/alz.72065",
+"title": "Interleukin-2 dosing frequency shapes plasma and cerebrospinal fluid proteomic responses in Alzheimer's disease.",
+"authors": "Zhao W, Yin Z, Gamez N, … Faridar A",
+"journal": "Alzheimer's & dementia",
+"journal_iso": "Alzheimers Dement",
+"date": "2026-12-23",
+"type": "journal",
+"kind": "Clinical trial",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/alz.72065"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230932/"
+}
+],
+"au": [
+"zhao|w",
+"yin|z",
+"gamez|n",
+"thome|a",
+"grundman|m",
+"wong|s",
+"pascual|b",
+"masdeu|j",
+"appel|s",
+"faridar|a"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"phase 2"
+],
+"relevance": 2,
+"why": "Low-dose interleukin-2 (IL-2) selectively expands regulatory T cells (Tregs) and represents a promising immunomodulatory strategy for Alzheimer's disease (AD), but its molecular effects in the peripheral immune system and central nervous system (CNS) remain unclear. We performed plasma and cerebrospinal fluid (CSF)…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24",
+"oa": {
+"url": "https://doi.org/10.1002/alz.72065",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43234795",
+"pmid": "43234795",
+"doi": "10.1002/adma.76239",
+"title": "Quantitative Cryogenic Orbitrap Secondary Ion Mass Spectrometry for Structural Characterization of Lipid Nanoparticles.",
+"authors": "Roberts JW, Kotowska AM, Aguilar-Bejarano E, … Alexander MR",
+"journal": "Advanced materials (Deerfield Beach, Fla.)",
+"journal_iso": "Adv Mater",
+"date": "2026-12-23",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/adma.76239"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43234795/"
+}
+],
+"au": [
+"roberts|j",
+"kotowska|a",
+"aguilar-bejarano|e",
+"collins|e",
+"witten|j",
+"howard|a",
+"hook|a",
+"winkler|d",
+"alvey|k",
+"cardillo-zallo|i",
+"fay|m",
+"trindade|g",
+"gilmore|i",
+"figueredo|g",
+"scurr|d",
+"langer|r",
+"anderson|d",
+"alexander|m"
+],
+"topics": [],
+"keywords": [
+"nanoparticle"
+],
+"relevance": 1,
+"why": "Lipid nanoparticles (LNPs) have shown great therapeutic utility as delivery vehicles for RNA, however, the relation between LNP composition and potency is unclear. Molecular analysis of LNPs can help rationalize the in vivo delivery questions of potency and tissue tropism. This paper describes the first unlabeled LNP…",
+"addedAt": "2026-12-24",
+"source": "auto",
+"oaChecked": "2026-12-24"
 },
 {
 "id": "pmid-43226875",
