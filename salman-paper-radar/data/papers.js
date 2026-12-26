@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-25",
-"lastRunAdded": 18,
-"total": 3347,
+"lastCurated": "2026-12-26",
+"lastRunAdded": 3,
+"total": 3350,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,152 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43242215",
+"pmid": "43242215",
+"doi": "10.1002/cam4.72553",
+"title": "Blood-Brain to Blood-Tumor Barrier Remodeling in Glioblastoma: Mechanisms and Therapeutic Implications.",
+"authors": "Caruso G, Moreira CGG, Tralongo P, … Caffo M",
+"journal": "Cancer medicine",
+"journal_iso": "Cancer Med",
+"date": "2026-12-26",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/cam4.72553"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242215/"
+}
+],
+"au": [
+"caruso|g",
+"moreira|c",
+"tralongo|p",
+"ricciardi|g",
+"pintabona|a",
+"kumar|r",
+"martini|m",
+"caffo|m"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"focused ultrasound",
+"pericytes",
+"permeability"
+],
+"relevance": 4,
+"why": "Glioblastoma (GB) is the most common malignant primary brain tumor in adults and remains associated with poor survival despite multimodal treatment. One major obstacle to effective therapy is the complex and spatially heterogeneous interface between the systemic circulation and the tumor. During GB progression, the…",
+"addedAt": "2026-12-26",
+"source": "auto",
+"oaChecked": "2026-12-26"
+},
+{
+"id": "pmid-43242137",
+"pmid": "43242137",
+"doi": "10.1002/cns.71356",
+"title": "Activated Neutrophil-Derived Exosome Facilitates Hemorrhagic Transformation in Female Ischemic Stroke Mice by Regulating the TRIM56/TLR2/MAPKs Signal Transduction.",
+"authors": "Tang N, Chen W, Li R, … Meng Q",
+"journal": "CNS neuroscience & therapeutics",
+"journal_iso": "CNS Neurosci Ther",
+"date": "2026-12-25",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/cns.71356"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242137/"
+}
+],
+"au": [
+"tang|n",
+"chen|w",
+"li|r",
+"yang|j",
+"li|z",
+"meng|q"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"bmecs",
+"permeability",
+"tight junction"
+],
+"relevance": 4,
+"why": "Our previously demonstrated that activated neutrophil-derived exosome exacerbate Hemorrhagic transformation (HT) and blood-brain barrier (BBB) injury in ischemic stroke (IS), possibly involving miR-3473d. However, the mechanistic role of miR-3473d remains undefined. We employed lentiviral manipulation of miR-3473d and…",
+"addedAt": "2026-12-26",
+"source": "auto",
+"oaChecked": "2026-12-26"
+},
+{
+"id": "pmid-43241690",
+"pmid": "43241690",
+"doi": "10.1016/j.intimp.2026.117875",
+"title": "Honokiol preserves blood-brain barrier integrity and improves cognition in septic mice through SIRT3-mediated SOD2 deacetylation.",
+"authors": "Wei Y, Yang H, Zhuo Y, … Yao Y",
+"journal": "International immunopharmacology",
+"journal_iso": "Int Immunopharmacol",
+"date": "2026-12-25",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.intimp.2026.117875"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43241690/"
+}
+],
+"au": [
+"wei|y",
+"yang|h",
+"zhuo|y",
+"yang|y",
+"xie|s",
+"gao|w",
+"pan|w",
+"lin|w",
+"liao|y",
+"lin|h",
+"yao|y"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "We examined whether honokiol preserves blood-brain barrier (BBB) integrity and cognitive function in experimental sepsis and whether sirtuin 3 (SIRT3)-mediated deacetylation of superoxide dismutase 2 (SOD2) contributes to endothelial barrier protection. Male C57BL/6J mice received daily intraperitoneal honokiol (10…",
+"addedAt": "2026-12-26",
+"source": "auto",
+"oaChecked": "2026-12-26",
+"oa": {
+"url": "https://doi.org/10.1016/j.intimp.2026.117875",
+"pdf": false,
+"status": "hybrid"
+}
+},
 {
 "id": "pmid-43238257",
 "pmid": "43238257",
