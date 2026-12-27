@@ -1,8 +1,8 @@
 {
 "meta": {
-"lastCurated": "2026-12-26",
-"lastRunAdded": 3,
-"total": 3350,
+"lastCurated": "2026-12-27",
+"lastRunAdded": 8,
+"total": 3358,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,63 @@
 ]
 },
 "papers": [
+{
+"id": "biorxiv-10.64898_2026.12.23.776424",
+"doi": "10.64898/2026.12.23.776424",
+"title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
+"authors": "Pesti, B., Lauria, R., Kumpesa, N., … Valdeolivas, A.",
+"journal": "bioRxiv",
+"date": "2026-12-27",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"pesti|b",
+"lauria|r",
+"kumpesa|n",
+"badillo|s",
+"kehm|s",
+"giroud|n",
+"richardson|m",
+"girardeau|a",
+"doblmayr|v",
+"takacs|l",
+"schweitzer|c",
+"mracsko|e",
+"niewoehner|j",
+"rottenberg|s",
+"sultan|m",
+"andersson|a",
+"britschgi|m",
+"hahn|k",
+"valdeolivas|a"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"bispecific",
+"trem2"
+],
+"relevance": 2,
+"why": "Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated…",
+"addedAt": "2026-12-27",
+"source": "auto"
+},
 {
 "id": "pmid-43242215",
 "pmid": "43242215",
@@ -63,6 +120,333 @@
 "addedAt": "2026-12-26",
 "source": "auto",
 "oaChecked": "2026-12-26"
+},
+{
+"id": "pmid-43243099",
+"pmid": "43243099",
+"doi": "10.1016/j.jconrel.2026.115665",
+"title": "Antisense oligonucleotide delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical study.",
+"authors": "De Rossi P, Khedair N, Vogels T, … Canney M",
+"journal": "Journal of controlled release",
+"journal_iso": "J Control Release",
+"date": "2026-12-26",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jconrel.2026.115665"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243099/"
+}
+],
+"au": [
+"de rossi|p",
+"khedair|n",
+"vogels|t",
+"guillou-duvoid|a",
+"jesson|b",
+"sylvain-vidal|v",
+"vidal|v",
+"loos|m",
+"boillee|s",
+"carpentier|a",
+"pascual|o",
+"canney|m"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"als",
+"antisense",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 4,
+"why": "Antisense oligonucleotides (ASOs) hold promises for treating severe brain diseases driven by genetic mutations or dysregulated gene expression. However, their clinical use is constrained by poor blood-brain barrier (BBB) permeability. To bypass the BBB, approved ASOs currently require repeated, invasive intrathecal…",
+"addedAt": "2026-12-27",
+"source": "auto",
+"oaChecked": "2026-12-27"
+},
+{
+"id": "pmid-43242432",
+"pmid": "43242432",
+"doi": "10.1002/brb3.71945",
+"title": "Combined Administration of Engineered Extracellular Vesicles Separately Loaded With miR-22-3p or miR-140-5p Inhibitor for Alzheimer's Disease Therapy.",
+"authors": "Zheng D, Liang R, Xu C, … Chen J",
+"journal": "Brain and behavior",
+"journal_iso": "Brain Behav",
+"date": "2026-12-26",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/brb3.71945"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242432/"
+}
+],
+"au": [
+"zheng|d",
+"liang|r",
+"xu|c",
+"li|r",
+"chen|j"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"brain delivery"
+],
+"relevance": 4,
+"why": "Alzheimer's disease (AD) remains difficult to treat due to complex pathological features and the challenges of therapeutic delivery across the blood-brain barrier. In this study, we generated two distinct engineered extracellular vesicle (EV) preparations and evaluated the therapeutic effects of their intranasal…",
+"addedAt": "2026-12-27",
+"source": "auto",
+"oaChecked": "2026-12-27",
+"oa": {
+"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/brb3.71945",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43243252",
+"pmid": "43243252",
+"doi": "10.1016/j.bbi.2026.107358",
+"title": "Vagal and microbiota-associated mechanisms contribute to the cognitive and neuroimmune effects of transcutaneous auricular vagus nerve stimulation in vascular cognitive impairment.",
+"authors": "Yan L, Li H, Qian Y, … Yu T",
+"journal": "Brain, behavior, and immunity",
+"journal_iso": "Brain Behav Immun",
+"date": "2026-12-26",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.bbi.2026.107358"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243252/"
+}
+],
+"au": [
+"yan|l",
+"li|h",
+"qian|y",
+"fan|l",
+"sun|r",
+"liu|q",
+"li|s",
+"cong|s",
+"wang|m",
+"yu|t"
+],
+"topics": [
+"csvd",
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"vascular cognitive impairment"
+],
+"relevance": 3,
+"why": "To investigate the cognitive and neuroimmune effects of transcutaneous auricular vagus nerve stimulation (taVNS) in vascular cognitive impairment (VCI), with a focus on vagal signalling and microbiota-associated mechanisms. Rats underwent transient bilateral common carotid artery occlusion (tBCCAO) to induce VCI,…",
+"addedAt": "2026-12-27",
+"source": "auto",
+"oaChecked": "2026-12-27"
+},
+{
+"id": "pmid-43243158",
+"pmid": "43243158",
+"doi": "10.1016/j.tox.2026.154679",
+"title": "Neurotoxicity of Per- and Polyfluoroalkyl Substances: Compound-Specific Evidence and Candidate Neural Key Events.",
+"authors": "Gu B, Zhang C, Gao N, Wang S",
+"journal": "Toxicology",
+"journal_iso": "Toxicology",
+"date": "2026-12-26",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tox.2026.154679"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243158/"
+}
+],
+"au": [
+"gu|b",
+"zhang|c",
+"gao|n",
+"wang|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Per- and polyfluoroalkyl substances (PFAS) differ in their distribution and effects on the developing nervous system. This narrative review examines how measurements of internal exposure inform the interpretation of human cohort studies, animal experiments and human neural models. Associations with cognition, behavior…",
+"addedAt": "2026-12-27",
+"source": "auto",
+"oaChecked": "2026-12-27"
+},
+{
+"id": "pmid-43243059",
+"pmid": "43243059",
+"doi": "10.1016/j.jneuroim.2026.579176",
+"title": "Aging in neuromyelitis optica spectrum disorder: implications for cognition, disability and comprehensive management.",
+"authors": "Coban H, Gromisch ES, Crocker SJ, Imitola J",
+"journal": "Journal of neuroimmunology",
+"journal_iso": "J Neuroimmunol",
+"date": "2026-12-26",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jneuroim.2026.579176"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243059/"
+}
+],
+"au": [
+"coban|h",
+"gromisch|e",
+"crocker|s",
+"imitola|j"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"aquaporin-4",
+"blood-brain barrier"
+],
+"relevance": 3,
+"why": "Neuromyelitis optica spectrum disorder (NMOSD) is a rare, severe autoimmune astrocytopathy predominantly affecting the optic nerves and spinal cord. While median disease onset occurs around age 40, late-onset (LO-NMOSD; ≥50 years) and very-late-onset (VLO-NMOSD; ≥65 years) NMOSD are increasingly recognized and carry a…",
+"addedAt": "2026-12-27",
+"source": "auto",
+"oaChecked": "2026-12-27"
+},
+{
+"id": "pmid-43242956",
+"pmid": "43242956",
+"doi": "10.1016/j.biomaterials.2026.124871",
+"title": "ROS-responsive brain-targeted nanoparticles mediate TLR2 silencing and attenuate neuroinflammation in herpes simplex encephalitis.",
+"authors": "Xie Z, Fan H, Zhou J, … Jiang C",
+"journal": "Biomaterials",
+"journal_iso": "Biomaterials",
+"date": "2026-12-26",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.biomaterials.2026.124871"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242956/"
+}
+],
+"au": [
+"xie|z",
+"fan|h",
+"zhou|j",
+"zhang|t",
+"wu|y",
+"sun|t",
+"sun|k",
+"jiang|c"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"nanoparticle"
+],
+"relevance": 2,
+"why": "Acute herpes simplex encephalitis (HSE) causes severe neurological disability despite acyclovir (ACV) therapy, with excessive neuroinflammation contributing to central nervous system (CNS) injury. Bioinformatics-guided prioritization and experimental validation identified Toll-like receptor 2 (TLR2) as a candidate…",
+"addedAt": "2026-12-27",
+"source": "auto",
+"oaChecked": "2026-12-27"
+},
+{
+"id": "biorxiv-10.64898_2026.12.18.775255",
+"doi": "10.64898/2026.12.18.775255",
+"title": "TDP-43 and ELAVL3 Loss-of-function forms a Feed-forward Cascade Amplifying Neurodegeneration",
+"authors": "Chen, X., Mordaunt, C. E., Garcia, L. M., … Ifkovits, J. L.",
+"journal": "bioRxiv",
+"date": "2026-12-26",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"chen|x",
+"mordaunt|c",
+"garcia|l",
+"sheehan|b",
+"araujo|b",
+"westergard|t",
+"kar|a",
+"zhang|h",
+"mccarthy|a",
+"desai|p",
+"lu|q",
+"kumar|s",
+"ifkovits|j"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775255v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775255v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"amyotrophic",
+"ipsc"
+],
+"relevance": 2,
+"why": "TDP-43 nuclear depletion and cytoplasmic aggregation are pathological hallmarks of neurodegenerative diseases including amyotrophic lateral sclerosis and frontotemporal dementia. TDP-43 loss-of-function triggers mis-splicing and inclusion of cryptic exons in multiple transcripts, which leads to loss of functional…",
+"addedAt": "2026-12-27",
+"source": "auto"
 },
 {
 "id": "pmid-43242137",
