@@ -1,8 +1,8 @@
 {
 "meta": {
-"lastCurated": "2026-12-27",
-"lastRunAdded": 8,
-"total": 3358,
+"lastCurated": "2026-12-28",
+"lastRunAdded": 4,
+"total": 3362,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,90 @@
 ]
 },
 "papers": [
+{
+"id": "pmid-43244297",
+"pmid": "43244297",
+"doi": "10.1002/jlcr.70047",
+"title": "Radiosynthesis and Biodistribution Studies of Fluorine-18 Labelled C8-6-N; a Potential Neuroprotective Therapeutic for α-Synuclein in Parkinson's Disease.",
+"authors": "Aigbogun OP, Brown D, Allen KJH, … Krol ES",
+"journal": "Journal of labelled compounds & radiopharmaceuticals",
+"journal_iso": "J Labelled Comp Radiopharm",
+"date": "2026-12-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/jlcr.70047"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43244297/"
+}
+],
+"au": [
+"aigbogun|o",
+"brown|d",
+"allen|k",
+"phenix|c",
+"krol|e"
+],
+"topics": [
+"delivery",
+"adtx"
+],
+"keywords": [
+"brain uptake",
+"parkinson",
+"phase i"
+],
+"relevance": 3,
+"why": "Aggregates of the protein α-synuclein are associated with pathophysiology of Parkinson's disease and are found in Lewy Bodies in the brains of Parkinson's patients. We developed α-synuclein-binding bifunctional compounds, composed of caffeine linked via a six-carbon chain to 1-aminoindan (C8-6-I) or nicotine (C8-6-N),…",
+"addedAt": "2026-12-28",
+"source": "auto",
+"oaChecked": "2026-12-28"
+},
+{
+"id": "biorxiv-10.64898_2026.12.22.776289",
+"doi": "10.64898/2026.12.22.776289",
+"title": "Integrative transcriptomic profiling reveals ADAMTS2-associated collagen remodeling as a marker of myofibroblastic cancer-associated fibroblasts in aggressive prostate cancer",
+"authors": "Fardous, J., Morshed, M. N., Hasan, M. M., Franco, O.",
+"journal": "bioRxiv",
+"date": "2026-12-28",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "cancer biology",
+"version": "1",
+"au": [
+"fardous|j",
+"morshed|m",
+"hasan|m",
+"franco|o"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776289v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776289v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"csvd"
+],
+"keywords": [
+"col4a2"
+],
+"relevance": 2,
+"why": "Background ADAMTS proteases are secreted enzymes involved in extracellular matrix (ECM) remodeling. Despite their established roles in ECM remodeling, relatively little is known about the ADAMTS family in prostate cancer (PCa). In particular, their expression patterns across disease states, cellular sources, and…",
+"addedAt": "2026-12-28",
+"source": "auto"
+},
 {
 "id": "biorxiv-10.64898_2026.12.23.776424",
 "doi": "10.64898/2026.12.23.776424",
@@ -71,6 +155,85 @@
 "relevance": 2,
 "why": "Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated…",
 "addedAt": "2026-12-27",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.17.774938",
+"doi": "10.64898/2026.12.17.774938",
+"title": "HPLC-DAD Polyphenolic Profiling, Antioxidant, Anti-Inflammatory, and Analgesic Activities of Praxelis clematidea Ethanolic Extract with Molecular Docking and ADMET Evaluation",
+"authors": "Ferdousy, T. J., Miraz, M. M. H., Gani, M. A., … Alam, K. M. K.",
+"journal": "bioRxiv",
+"date": "2026-12-27",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "molecular biology",
+"version": "1",
+"au": [
+"ferdousy|t",
+"miraz|m",
+"gani|m",
+"bhuiya|m",
+"alam|k"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774938v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774938v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Praxelis clematidea (Asteraceae) is used traditionally for managing metabolic, inflammatory, and painful disorders, yet its polyphenolic composition and underlying molecular mechanisms remain poorly characterized. This study aimed to quantify the major polyphenolic constituents of the ethanolic extract of P.…",
+"addedAt": "2026-12-28",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.25.26371466",
+"doi": "10.64898/2026.12.25.26371466",
+"title": "Missed births in the 2020s under different baseline assumptions: estimates of an ongoing exacerbated crisis",
+"authors": "Levitt, M., Ioannidis, J. P. A.",
+"journal": "medRxiv",
+"date": "2026-12-27",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "public and global health",
+"version": "1",
+"au": [
+"levitt|m",
+"ioannidis|j"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371466v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.25.26371466v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"delivery"
+],
+"keywords": [
+"tfr"
+],
+"relevance": 2,
+"why": "Births in many countries fell after the financial crisis of 2008, and the 2020s brought many reasons for an exacerbated, ongoing crisis: a pandemic and lockdowns, wars, price surges and insecurity. We evaluated how many births were missed in 2020-2024 against the trends of 2008-2019 under diverse baseline assumptions.…",
+"addedAt": "2026-12-28",
 "source": "auto"
 },
 {
