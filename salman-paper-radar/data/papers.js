@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-28",
-"lastRunAdded": 4,
-"total": 3362,
+"lastCurated": "2026-12-29",
+"lastRunAdded": 21,
+"total": 3383,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,469 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "biorxiv-10.64898_2026.12.23.776224",
+"doi": "10.64898/2026.12.23.776224",
+"title": "Ligand barcoding identifies LRP1 as a receptor for VGF",
+"authors": "Tycko, J., Schmid, T., Barsdale, Z., … Greenberg, M. E.",
+"journal": "bioRxiv",
+"date": "2026-12-29",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "synthetic biology",
+"version": "1",
+"au": [
+"tycko|j",
+"schmid|t",
+"barsdale|z",
+"liang|a",
+"co|j",
+"hintze|j",
+"pembridge|o",
+"hu|l",
+"wu|x",
+"quispe|l",
+"khare|v",
+"xu|l",
+"duffy|e",
+"lish|a",
+"kruettner|s",
+"gelernt|e",
+"lo cascio|c",
+"couvillon|e",
+"filbin|m",
+"young-pearse|t",
+"schjoldager|k",
+"pollak|m",
+"griffith|e",
+"greenberg|m"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776224v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776224v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"delivery"
+],
+"keywords": [
+"lrp1",
+"transferrin receptor"
+],
+"relevance": 3,
+"why": "The cell surface interacts with a complex milieu of extracellular proteins. While such interactions play key roles in tissue homeostasis, plasticity, and disease, we lack scalable approaches for systematically mapping these associations. Here, we introduce Barcoded Ligand Sequencing (BLS) for massively multiplexed…",
+"addedAt": "2026-12-29",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.23.776087",
+"doi": "10.64898/2026.12.23.776087",
+"title": "Syn-R-bodies: hijacking a bacterial pH-responsive polymer as a modular platform for the delivery of biological therapeutics",
+"authors": "Tao, T. Y., Garakani, K., King-Roberts, D. T., … Cornish, V. W.",
+"journal": "bioRxiv",
+"date": "2026-12-29",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "synthetic biology",
+"version": "1",
+"au": [
+"tao|t",
+"garakani|k",
+"king-roberts|d",
+"longo|k",
+"dietrich|l",
+"cornish|v"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776087v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776087v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"delivery"
+],
+"keywords": [
+"transferrin receptor"
+],
+"relevance": 2,
+"why": "Delivery of large biomolecules to the cytosol is limited by inefficient endosomal escape. One process Nature uses to deliver proteins into the cytoplasm is R-bodies, which are thought to escape phagolysosomes to release associated toxins by reversibly changing from a ~0.5-micrometer cylinder to a rigid ~6-micrometer…",
+"addedAt": "2026-12-29",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.23.776561",
+"doi": "10.64898/2026.12.23.776561",
+"title": "Targeting Mitochondrial Dynamics is Antiarrhythmic in a Human Model of Inflammatory Atrial Fibrillation",
+"authors": "Thorpe, J., Parker, G., Contreras, O., … Hill, A. P.",
+"journal": "bioRxiv",
+"date": "2026-12-29",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "cell biology",
+"version": "1",
+"au": [
+"thorpe|j",
+"parker|g",
+"contreras|o",
+"cook|l",
+"hancock|s",
+"saha|s",
+"humphreys|d",
+"atif|m",
+"young|p",
+"romanov|v",
+"bax|m",
+"heitmann|s",
+"ramalingam|j",
+"windley|m",
+"thekkedam|c",
+"turner|n",
+"stanley|c",
+"harvey|r",
+"vandenberg|j",
+"hill|a"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776561v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776561v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"induced pluripotent",
+"phase 2"
+],
+"relevance": 2,
+"why": "BACKGROUND: Atrial fibrillation (AF) is the most common cardiac arrhythmia and increases the risk of stroke and dementia. Acute, severe inflammation from sepsis or cardiac surgery, triggers new-onset AF within days, far faster than structural remodelling can occur. Whether pro-inflammatory cytokines alone generate…",
+"addedAt": "2026-12-29",
+"source": "auto"
+},
+{
+"id": "pmid-43246885",
+"pmid": "43246885",
+"doi": "10.3389/fcimb.2026.2003566",
+"title": "Bridging acute infection and neurodegeneration: pathological axes, immune priming, and therapeutic mitigation in bacterial neurotropism.",
+"authors": "Kandi V, Ciliveru PR, Vadakedath S, … Poloju N",
+"journal": "Frontiers in cellular and infection microbiology",
+"journal_iso": "Front Cell Infect Microbiol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fcimb.2026.2003566"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246885/"
+}
+],
+"au": [
+"kandi|v",
+"ciliveru|p",
+"vadakedath|s",
+"gulam|s",
+"thangachi|s",
+"pinnelli|v",
+"c a|j",
+"poloju|n"
+],
+"topics": [
+"bbb",
+"delivery",
+"adtx",
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"glymphatic",
+"parkinson",
+"receptor-mediated transcytosis"
+],
+"relevance": 5,
+"why": "Bacterial pathogens induce severe central nervous system pathologies across both acute and chronic timelines. While acute neuroinvasion triggers rapid blood-brain barrier breakdown, purulent meningeal inflammation, and high-mortality septic syndromes, subclinical or persistent bacterial colonization increasingly…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2026.2003566/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43249405",
+"pmid": "43249405",
+"doi": "10.2147/jir.s640489",
+"title": "A Review on the Mechanisms of Exercise-Induced Improvement in Cognitive Impairment: A Gut-Brain Axis Perspective.",
+"authors": "Cheng S, Wang D, Wang Y",
+"journal": "Journal of inflammation research",
+"journal_iso": "J Inflamm Res",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2147/jir.s640489"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249405/"
+}
+],
+"au": [
+"cheng|s",
+"wang|d",
+"wang|y"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson",
+"randomized"
+],
+"relevance": 4,
+"why": "This narrative review synthesizes how exercise-induced remodeling of the gut microbiota improves cognitive impairment. Cognitive impairment affects ~57.4 million people globally, with limited drug efficacy. Exercise reduces dementia risk and delays cognitive decline, but its peripherally mediated mechanisms remain…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.dovepress.com/article/download/124068",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43247194",
+"pmid": "43247194",
+"doi": "10.3389/fphar.2026.2021149",
+"title": "Novel methods of cerebrospinal fluid ozonation: a critical review of concepts, mechanisms, and challenges.",
+"authors": "Artamonov M, Castillo MA",
+"journal": "Frontiers in pharmacology",
+"journal_iso": "Front Pharmacol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fphar.2026.2021149"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247194/"
+}
+],
+"au": [
+"artamonov|m",
+"castillo|m"
+],
+"topics": [
+"bbb",
+"adtx",
+"glymph"
+],
+"keywords": [
+"blood-brain barrier",
+"glymphatic",
+"randomized"
+],
+"relevance": 4,
+"why": "Cerebrospinal fluid (CSF) ozonation is a new and highly speculative concept in neurotherapeutics that seeks to bypass the blood-brain barrier and modulate the oxidative and inflammatory pathways that drive neurodegenerative disorders. This review critically evaluates the conceptual framework, biological rationale,…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.2021149/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43246365",
+"pmid": "43246365",
+"doi": "10.3389/fcell.2026.2035967",
+"title": "Metallothioneins of the brain: metal homeostasis, neurodegeneration, and emerging therapeutic opportunities.",
+"authors": "Moos T",
+"journal": "Frontiers in cell and developmental biology",
+"journal_iso": "Front Cell Dev Biol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fcell.2026.2035967"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246365/"
+}
+],
+"au": [
+"moos|t"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson",
+"permeability"
+],
+"relevance": 4,
+"why": "Metallothioneins (MTs) are cysteine-rich proteins that contribute to metal homeostasis, redox regulation, and cellular stress responses in the central nervous system. By binding zinc and copper, MTs help regulate metal availability and may limit metal-associated oxidative damage. Their functions depend on isoform,…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2026.2035967/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43245895",
+"pmid": "43245895",
+"doi": "10.3389/fimmu.2026.1959201",
+"title": "IL-17-mediated neurovascular unit injury in ischemic stroke: from blood-brain barrier disruption to translational perspectives.",
+"authors": "Long M, Yu S, Huang N, … Cai J",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.1959201"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245895/"
+}
+],
+"au": [
+"long|m",
+"yu|s",
+"huang|n",
+"luo|y",
+"cai|j"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit",
+"phase i",
+"tight junction"
+],
+"relevance": 4,
+"why": "Ischemic stroke (IS) rapidly disrupts the neurovascular unit (NVU), and blood-brain barrier (BBB) dysfunction is a major contributor to secondary brain injury. Among the inflammatory mediators implicated in post-stroke pathology, interleukin-17A (IL-17A) has attracted increasing attention because it links peripheral…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1959201/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43245818",
+"pmid": "43245818",
+"doi": "10.3389/fneur.2026.2019331",
+"title": "The neuropathology of mild traumatic brain injury: cellular, molecular, vascular, and network-level mechanisms.",
+"authors": "Mavroudis I, Ahmed K, Ciobica A, … Hogas M",
+"journal": "Frontiers in neurology",
+"journal_iso": "Front Neurol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fneur.2026.2019331"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245818/"
+}
+],
+"au": [
+"mavroudis|i",
+"ahmed|k",
+"ciobica|a",
+"burlui|v",
+"cojocariu|r",
+"romila|l",
+"mihai|d",
+"stirbu|c",
+"novac|b",
+"novac|o",
+"hogas|m"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"blood-brain barrier",
+"glymphatic",
+"neurovascular unit"
+],
+"relevance": 4,
+"why": "Mild traumatic brain injury (mTBI) is the most prevalent form of traumatic brain injury and a major contributor to both transient and persistent neurological morbidity; it overlaps with, but is not fully synonymous with, concussion. Although routine computed tomography and conventional magnetic resonance imaging are…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2019331/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
 {
 "id": "pmid-43244297",
 "pmid": "43244297",
@@ -61,6 +524,486 @@ window.PAPER_RADAR_DATA = {
 "oaChecked": "2026-12-28"
 },
 {
+"id": "pmid-43248437",
+"pmid": "43248437",
+"doi": "10.2147/ndt.s652156",
+"title": "The Neuroimmune Axis in the Comorbidity of Sleep Disorders and Anxiety-Depression: Mechanisms and Therapeutic Perspectives.",
+"authors": "Feng Z, Dong Y, Cao F, Liu C",
+"journal": "Neuropsychiatric disease and treatment",
+"journal_iso": "Neuropsychiatr Dis Treat",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.2147/ndt.s652156"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43248437/"
+}
+],
+"au": [
+"feng|z",
+"dong|y",
+"cao|f",
+"liu|c"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Sleep disturbance is one of the most prevalent and clinically significant features associated with anxiety and depressive disorders. Increasing evidence indicates that sleep loss is not merely a secondary symptom but a contributing factor in susceptible individuals that may influence the onset, maintenance, and…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.dovepress.com/article/download/123984",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43248041",
+"pmid": "43248041",
+"doi": "10.3389/fnagi.2026.1982769",
+"title": "Cross-sectional and longitudinal associations between Alzheimer's disease pathology and regional perivascular spaces: a deep learning-based longitudinal study.",
+"authors": "Jin Q, Liu L, Sun Y, … Qiu T",
+"journal": "Frontiers in aging neuroscience",
+"journal_iso": "Front Aging Neurosci",
+"date": "2026-12-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnagi.2026.1982769"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43248041/"
+}
+],
+"au": [
+"jin|q",
+"liu|l",
+"sun|y",
+"lin|m",
+"hong|h",
+"li|f",
+"dai|s",
+"huang|p",
+"qiu|t"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic",
+"perivascular spaces"
+],
+"relevance": 3,
+"why": "Enlarged perivascular spaces (PVS), part of the brain's glymphatic clearance system, are frequently observed in Alzheimer's disease (AD), yet their associations with Aβ and tau remain inconsistent. This study employs deep learning-based segmentation to clarify relationships of PVS in the basal ganglia (BG) and white…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1982769/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43247784",
+"pmid": "43247784",
+"doi": "10.3389/fnagi.2026.1985286",
+"title": "Air pollution-associated neuroinflammation and neurodegenerative vulnerability: a bibliometric-guided mechanistic synthesis.",
+"authors": "Mo M, Mai A, Wang X",
+"journal": "Frontiers in aging neuroscience",
+"journal_iso": "Front Aging Neurosci",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnagi.2026.1985286"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247784/"
+}
+],
+"au": [
+"mo|m",
+"mai|a",
+"wang|x"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"parkinson"
+],
+"relevance": 3,
+"why": "Air pollution-associated neuroinflammation is an emerging interface of environmental toxicology, neuroimmunology, and research on neurodegenerative vulnerability. However, the literature spans heterogeneous pollutants, models, outcomes, and disciplinary perspectives. This review characterizes the publication landscape…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1985286/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43247698",
+"pmid": "43247698",
+"doi": "10.3389/fnins.2026.1994205",
+"title": "Extracellular vesicle-mediated mitochondrial rescue in ischemic stroke: mechanisms, evidence framework, and neurovascular repair.",
+"authors": "Chang MC, Liu SY, Lu CH, … Shyu WC",
+"journal": "Frontiers in neuroscience",
+"journal_iso": "Front Neurosci",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnins.2026.1994205"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247698/"
+}
+],
+"au": [
+"chang|m",
+"liu|s",
+"lu|c",
+"lee|w",
+"lin|s",
+"jeng|l",
+"shyu|w"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"cerebral blood flow",
+"neurovascular unit"
+],
+"relevance": 3,
+"why": "Recanalization restores cerebral blood flow, yet it does not reverse the metabolic injury that persists across the neurovascular unit after ischemic stroke. Mitochondrial dysfunction links acute bioenergetic failure to oxidative stress, sterile inflammation, blood-brain barrier (BBB) disruption, and impaired tissue…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1994205/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43247155",
+"pmid": "43247155",
+"doi": "10.3389/fphar.2026.2034662",
+"title": "Restoring blood-brain barrier integrity as a precision therapeutic strategy: a translational framework for neurological diseases.",
+"authors": "Pediaditakis I, Tsakali S, Papapetropoulos A, Papapetropoulos S",
+"journal": "Frontiers in pharmacology",
+"journal_iso": "Front Pharmacol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fphar.2026.2034662"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247155/"
+}
+],
+"au": [
+"pediaditakis|i",
+"tsakali|s",
+"papapetropoulos|a",
+"papapetropoulos|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Blood-brain barrier (BBB) disruption is increasingly recognized across neurodegenerative, neuroimmune, and cerebrovascular disorders, but its therapeutic significance remains uncertain. A central challenge is to identify when vascular dysfunction contributes to ongoing disease and remains amenable to treatment. In…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.2034662/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43246569",
+"pmid": "43246569",
+"doi": "10.3389/fimmu.2026.2006233",
+"title": "Kaiyu Jiangzhuo Formula ameliorates metabolic syndrome-associated cognitive impairment by inhibiting the endothelial PERK-NLRP3-IL-1β cascade and astrocyte activation.",
+"authors": "Xin R, Tang J, Ding L, … Ren J",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.2006233"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246569/"
+}
+],
+"au": [
+"xin|r",
+"tang|j",
+"ding|l",
+"shi|y",
+"xu|y",
+"xiong|h",
+"wang|s",
+"li|x",
+"zhang|z",
+"ren|j"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"tight junction",
+"transwell"
+],
+"relevance": 3,
+"why": "Metabolic syndrome (MetS) has been identified as an independent risk factor for cognitive impairment. Neuroinflammation driven by metabolic disturbances plays a critical role in this progression. Kaiyu Jiangzhuo Formula (KYJZF) is used to treat disorders of glucose and lipid metabolism, and it has shown potential for…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2006233/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43246219",
+"pmid": "43246219",
+"doi": "10.3389/fneur.2026.1977656",
+"title": "Reframing GFAP and S100B as dynamic sentinels of the neurovascular unit after stroke: a critical appraisal and mechanistic hypothesis.",
+"authors": "He Z, Sun J",
+"journal": "Frontiers in neurology",
+"journal_iso": "Front Neurol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fneur.2026.1977656"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246219/"
+}
+],
+"au": [
+"he|z",
+"sun|j"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit"
+],
+"relevance": 3,
+"why": "Astrocytes are central protagonists in the neurovascular unit (NVU), and their dysfunction is a key driver of reperfusion injury after macrovascular recanalization in ischemic stroke. Glial fibrillary acidic protein (GFAP) and S100 calcium-binding protein B (S100B) have been extensively studied as prognostic…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1977656/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43245757",
+"pmid": "43245757",
+"doi": "10.3389/fmicb.2026.1893885",
+"title": "Natural products and ethnomedicines for gut-brain axis-related insomnia: from central neural regulation to gut microbial-metabolic remodeling.",
+"authors": "Ouyang X, Zou J, Chen L, … Zhang G",
+"journal": "Frontiers in microbiology",
+"journal_iso": "Front Microbiol",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fmicb.2026.1893885"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245757/"
+}
+],
+"au": [
+"ouyang|x",
+"zou|j",
+"chen|l",
+"huang|c",
+"xiang|c",
+"dai|y",
+"liu|y",
+"zhao|s",
+"huang|d",
+"zhang|g"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Insomnia is a common sleep disorder characterized by persistent sleep difficulties and daytime functional impairment. Its pathophysiology is multifactorial, and clinical management remains challenging. In recent years, the microbiota-gut-brain axis (MGBA) has emerged as an important regulator of the sleep and wake…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1893885/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43245819",
+"pmid": "43245819",
+"doi": "10.1039/d6ra10393f",
+"title": "Miniaturized and portable analytical technologies for on-site pharmaceutical analysis: spectroscopy, mass spectrometry, microfluidics and lab-on-a-chip platforms.",
+"authors": "Akbar AI, Kannaiah KP, Nakka S, … Obaydo RH",
+"journal": "RSC advances",
+"journal_iso": "RSC Adv",
+"date": "2026-12-28",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1039/d6ra10393f"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245819/"
+}
+],
+"au": [
+"akbar|a",
+"kannaiah|k",
+"nakka|s",
+"chanduluru|h",
+"obaydo|r"
+],
+"topics": [
+"bbb",
+"lab-on-a-chip"
+],
+"keywords": [
+"lab-on-a-chip",
+"microfluidic"
+],
+"relevance": 3,
+"why": "Rapid, decentralized and field-deployable analytical technologies are increasingly required for medicine quality assurance. Miniaturized platforms are emerging as complements to laboratory instruments such as high-performance liquid chromatography (HPLC) and gas chromatography-mass spectrometry (GC-MS), which remain…",
+"addedAt": "2026-12-29",
+"source": "auto",
+"oaChecked": "2026-12-29",
+"oa": {
+"url": "https://pubs.rsc.org/ra/article-pdf/doi/10.1039/d6ra10393f/15336761/d6ra10393f.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.21.775720",
+"doi": "10.64898/2026.12.21.775720",
+"title": "Sex-specific invasion of macrophages into the Drosophila brain",
+"authors": "Klämbt, C., Funke, D., Stegink, O., … Schmidt, J.",
+"journal": "bioRxiv",
+"date": "2026-12-28",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"klambt|c",
+"funke|d",
+"stegink|o",
+"winkler|b",
+"schmidt|j"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775720v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775720v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "The nervous system is protected from pathogens by the blood-brain barrier (BBB). Additionally, the BBB restricts access of peripheral immune cells. However, severe neuroinflammatory conditions can result in a compromised blood-brain barrier and concomitant immune cell entry into the brain parenchyma. How this…",
+"addedAt": "2026-12-29",
+"source": "auto"
+},
+{
 "id": "biorxiv-10.64898_2026.12.22.776289",
 "doi": "10.64898/2026.12.22.776289",
 "title": "Integrative transcriptomic profiling reveals ADAMTS2-associated collagen remodeling as a marker of myofibroblastic cancer-associated fibroblasts in aggressive prostate cancer",
@@ -98,6 +1041,96 @@ window.PAPER_RADAR_DATA = {
 "relevance": 2,
 "why": "Background ADAMTS proteases are secreted enzymes involved in extracellular matrix (ECM) remodeling. Despite their established roles in ECM remodeling, relatively little is known about the ADAMTS family in prostate cancer (PCa). In particular, their expression patterns across disease states, cellular sources, and…",
 "addedAt": "2026-12-28",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.22.776241",
+"doi": "10.64898/2026.12.22.776241",
+"title": "Postnatal TBL1XR1 gene replacement improves social interaction and sleep in mice and reveals candidate EEG biomarkers",
+"authors": "Yu, C., Jiao, Z., Li, T., … Qiu, Z.",
+"journal": "bioRxiv",
+"date": "2026-12-28",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"yu|c",
+"jiao|z",
+"li|t",
+"wang|s",
+"tao|g",
+"yuan|y",
+"zhang|y",
+"cai|s",
+"qiu|z"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776241v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776241v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"bbb"
+],
+"relevance": 2,
+"why": "Pathogenic variants in TBL1XR1 cause a neurodevelopmental disorder characterized by developmental delay and intellectual disability. We tested whether postnatal gene replacement could ameliorate the effects of TBL1XR1 haploinsufficiency in mice. Mice heterozygous for a deletion of Tbl1xr1 exon 5 retained social…",
+"addedAt": "2026-12-29",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.23.26371369",
+"doi": "10.64898/2026.12.23.26371369",
+"title": "Sex-Specific Cognitive Vulnerability to Vascular Pathology in Parkinsons Disease",
+"authors": "Moqadam, R., Azizi, H., Dagher, A., … Zeighami, Y.",
+"journal": "medRxiv",
+"date": "2026-12-28",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neurology",
+"version": "1",
+"au": [
+"moqadam|r",
+"azizi|h",
+"dagher|a",
+"the ccna|",
+"the cima-q|",
+"dadar|m",
+"zeighami|y"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371369v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371369v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"parkinson",
+"white matter hyperintensit"
+],
+"relevance": 2,
+"why": "INTRODUCTION: White matter hyperintensities (WMH) may contribute to cognitive heterogeneity in Parkinsons disease (PD). However, whether diagnosis-dependent sex differences in WMH burden correspond to differences in WMH-associated cognitive vulnerability remains unclear. METHODS: Imaging and cognition data were…",
+"addedAt": "2026-12-29",
 "source": "auto"
 },
 {
