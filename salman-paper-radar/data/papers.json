@@ -1,8 +1,8 @@
 {
 "meta": {
-"lastCurated": "2026-12-29",
-"lastRunAdded": 21,
-"total": 3383,
+"lastCurated": "2026-12-30",
+"lastRunAdded": 24,
+"total": 3407,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,506 @@
 ]
 },
 "papers": [
+{
+"id": "pmid-43255407",
+"pmid": "43255407",
+"doi": "10.21203/rs.3.rs-12021116/v1",
+"title": "[125I]Donanemab, [125I]Lecanemab, and [125I]Aducanumab competitive binding studies in postmortem human Alzheimer's disease frontal cortex and brain meninges with preliminary evaluation of [125I]Trontinemab.",
+"authors": "Karim F, Mazumdar R, Dungrani J, … Mukherjee J",
+"journal": "Research square",
+"journal_iso": "Res Sq",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Preprint",
+"url": "https://doi.org/10.21203/rs.3.rs-12021116/v1"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255407/"
+}
+],
+"au": [
+"karim|f",
+"mazumdar|r",
+"dungrani|j",
+"liang|c",
+"goldberg|l",
+"serrano|g",
+"beach|t",
+"mukherjee|j"
+],
+"topics": [
+"delivery",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"donanemab",
+"trontinemab"
+],
+"relevance": 4,
+"why": "Background Immunotherapeutic approaches for Ab species removal in Alzheimer's disease (AD) currently include approved anti-Aβ monoclonal antibodies (mAbs), lecanemab and donanemab. Treatment monitoring of AD patients includes indirect measures of imaging Ab plaque depletion using small molecule positron emission…",
+"addedAt": "2026-12-30",
+"source": "auto"
+},
+{
+"id": "pmid-43255376",
+"pmid": "43255376",
+"doi": "10.21203/rs.3.rs-11925245/v1",
+"title": "NN-800s: TfR1-targeted trimeric nanobodies with TNFα-neutralizing activity and CNS exposure.",
+"authors": "Yin T, Metkar S, Metin Y, … D'Adamio L",
+"journal": "Research square",
+"journal_iso": "Res Sq",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Preprint",
+"url": "https://doi.org/10.21203/rs.3.rs-11925245/v1"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255376/"
+}
+],
+"au": [
+"yin|t",
+"metkar|s",
+"metin|y",
+"chakraborty|i",
+"oz|n",
+"d'adamio|l"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"tfr1"
+],
+"relevance": 4,
+"why": "Tumor necrosis factor alpha (TNFα) contributes to neuroinflammation and synaptic dysfunction in central nervous system (CNS) disorders, but conventional TNFα inhibitors exhibit limited blood-brain barrier (BBB) penetration. We developed NN-800s, heterotrimeric nanobodies combining two TNFα-neutralizing domains with a…",
+"addedAt": "2026-12-30",
+"source": "auto"
+},
+{
+"id": "pmid-43255816",
+"pmid": "43255816",
+"doi": "10.3389/fnagi.2026.2015291",
+"title": "Warming the vulnerable brain: intraoperative thermal stability and perioperative neurocognitive disorders in frail older adults undergoing major non-cardiac surgery.",
+"authors": "Wu Y, Wang G, Yang D, … Gao Y",
+"journal": "Frontiers in aging neuroscience",
+"journal_iso": "Front Aging Neurosci",
+"date": "2026-12-30",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnagi.2026.2015291"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255816/"
+}
+],
+"au": [
+"wu|y",
+"wang|g",
+"yang|d",
+"li|l",
+"liu|q",
+"wang|j",
+"gao|y"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"randomised"
+],
+"relevance": 3,
+"why": "Frailty and inadvertent hypothermia are usually discussed in the same sentence, yet they are different problems. Frailty is a baseline state of reduced reserve that raises the odds of delirium and cognitive decline after almost any major operation. Intraoperative hypothermia is one modifiable exposure among several,…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.2015291/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43255785",
+"pmid": "43255785",
+"doi": "10.1002/dad2.70453",
+"title": "Cortical-subcortical resting-state network alterations and mild behavioral impairment in older adults without dementia: Warning signs of behavior in the brain.",
+"authors": "Liao Y, Kan CN, Chan SY, … Tan AP",
+"journal": "Alzheimer's & dementia (Amsterdam, Netherlands)",
+"journal_iso": "Alzheimers Dement (Amst)",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/dad2.70453"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255785/"
+}
+],
+"au": [
+"liao|y",
+"kan|c",
+"chan|s",
+"chong|j",
+"cai|y",
+"mok|v",
+"venketasubramanian|n",
+"lai|m",
+"xu|x",
+"chen|c",
+"tan|a"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"alzheimer",
+"small vessel disease",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "The cortical-subcortical circuit patterns underlying mild behavioral impairment (MBI) remain largely unexplored. We investigated the associations between MBI severity and cortical-subcortical resting-state functional connectivity (RSFC), and the moderating effects of cerebral small vessel disease (CSVD) and…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/dad2.70453",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43255612",
+"pmid": "43255612",
+"doi": "10.3389/fnins.2026.1969324",
+"title": "Hippocampal subfield volume and individualized structural covariance network alterations in chronic kidney disease patients with mild cognitive impairment.",
+"authors": "Yu Y, Zhang Y, Shi Q, … Miao L",
+"journal": "Frontiers in neuroscience",
+"journal_iso": "Front Neurosci",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnins.2026.1969324"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255612/"
+}
+],
+"au": [
+"yu|y",
+"zhang|y",
+"shi|q",
+"liu|w",
+"miao|l"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"lacune",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "To characterize hippocampal subfield volume alterations and individualized structural covariance network differences in non-dialysis chronic kidney disease (CKD) patients with mild cognitive impairment (MCI), and to evaluate their incremental discriminative value. The primary cohort included 234 patients with…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1969324/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43255491",
+"pmid": "43255491",
+"doi": "10.1177/19418744261521463",
+"title": "Posterior Reversible Encephalopathy Syndrome Secondary to Severe Bladder Outlet Obstruction From Benign Prostatic Hypertrophy: A Case Report.",
+"authors": "Azzedin M, Joza S, Nathoo N",
+"journal": "The Neurohospitalist",
+"journal_iso": "Neurohospitalist",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1177/19418744261521463"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255491/"
+}
+],
+"au": [
+"azzedin|m",
+"joza|s",
+"nathoo|n"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability",
+"white matter hyperintensit"
+],
+"relevance": 3,
+"why": "Posterior reversible encephalopathy syndrome (PRES) is a clinical-radiologic syndrome associated with hypertension, preeclampsia, renal failure, cytotoxic agents and autoimmune conditions. Post-renal causes are rarely recognized. We present a case of a 63-year-old man with benign prostatic hypertrophy who presented…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://doi.org/10.1177/19418744261521463",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43255771",
+"pmid": "43255771",
+"doi": "10.1002/trc2.70337",
+"title": "Safety and pharmacokinetics of the cannabinoid type 2 receptor agonist NTRX-07.",
+"authors": "Foss JF, Kiraly M, Giordano T",
+"journal": "Alzheimer's & dementia (New York, N. Y.)",
+"journal_iso": "Alzheimers Dement (N Y)",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/trc2.70337"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255771/"
+}
+],
+"au": [
+"foss|j",
+"kiraly|m",
+"giordano|t"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"phase 1"
+],
+"relevance": 2,
+"why": "Alzheimer's disease (AD) involves progressive neuroinflammation partly driven by reactive microglia secreting pro-inflammatory cytokines and impaired amyloid-β (Aβ) clearance. Cannabinoid type 2 (CB2) receptors are upregulated on activated microglia in AD brain tissue, making them a promising therapeutic target.…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/trc2.70337",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43253366",
+"pmid": "43253366",
+"doi": "10.1073/pnas.2605302123",
+"title": "Vascular-perfusable human 3D brain-on-chip.",
+"authors": "Stanton AE, Pinals RL, Choi A, … Tsai LH",
+"journal": "Proceedings of the National Academy of Sciences of the United States of America",
+"journal_iso": "Proc Natl Acad Sci U S A",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1073/pnas.2605302123"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253366/"
+}
+],
+"au": [
+"stanton|a",
+"pinals|r",
+"choi|a",
+"lozano cruz|c",
+"king|o",
+"shin|y",
+"truong|n",
+"kang|e",
+"jiang|a",
+"sarcar|r",
+"hawkins|s",
+"volkova|a",
+"agbas|e",
+"nakano|m",
+"chiu|c",
+"bubnys|a",
+"wright|s",
+"staab|c",
+"bikdash|r",
+"forden|e",
+"langer|r",
+"tsai|l"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"alzheimer",
+"apoe4",
+"blood-brain barrier",
+"brain delivery",
+"induced pluripotent",
+"pericytes",
+"permeability"
+],
+"relevance": 5,
+"why": "Delivery of therapeutics to the brain is limited by the tight and selective human blood-brain barrier (BBB). Microphysiological systems hold great potential for modeling disease and evaluating transport across the BBB, with advantages in real-time monitoring and tunable genetic backgrounds when combined with human…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://doi.org/10.1073/pnas.2605302123",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43254703",
+"pmid": "43254703",
+"doi": "10.1002/jev2.70423",
+"title": "Angiopep-2-Modified Dendritic Cell-Derived Extracellular Vesicles Delivering Acevaltrate for Treating Temozolomide-Resistant Glioblastoma Via Coordinated Ferroptosis Induction and Immune Remodelling.",
+"authors": "Liu J, Wei W, Yang Y, … Song Y",
+"journal": "Journal of extracellular vesicles",
+"journal_iso": "J Extracell Vesicles",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/jev2.70423"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254703/"
+}
+],
+"au": [
+"liu|j",
+"wei|w",
+"yang|y",
+"huang|q",
+"zhang|w",
+"jiang|q",
+"ye|x",
+"guo|h",
+"gong|y",
+"song|y"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"blood-brain barrier",
+"lrp1",
+"transcytosis"
+],
+"relevance": 4,
+"why": "Glioblastoma (GBM) remains incurable due to the blood-brain barrier (BBB), innate temozolomide (TMZ) resistance, and an immunosuppressive tumour microenvironment (TME). Ferroptosis induction represents a promising strategy to bypass apoptotic resistance, yet its clinical translation is limited by poor CNS delivery and…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30"
+},
+{
+"id": "pmid-43253803",
+"pmid": "43253803",
+"doi": "10.1016/j.dcn.2026.101855",
+"title": "Perivascular spaces are associated with sex, gender, and cognition in early adolescence.",
+"authors": "Torgerson C, Ahmadi H, Lan H, … Choupan J",
+"journal": "Developmental cognitive neuroscience",
+"journal_iso": "Dev Cogn Neurosci",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.dcn.2026.101855"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253803/"
+}
+],
+"au": [
+"torgerson|c",
+"ahmadi|h",
+"lan|h",
+"morrel|j",
+"herting|m",
+"choupan|j"
+],
+"topics": [
+"bbb",
+"glymph"
+],
+"keywords": [
+"blood-brain barrier",
+"glymphatic",
+"perivascular spaces"
+],
+"relevance": 4,
+"why": "Perivascular spaces (PVS) surrounding cerebral blood vessels play an important role in the blood-brain barrier and glymphatic system. Although PVS were long assumed to be absent in healthy development, they are now known to be quantifiable in children and adolescents and are associated with cognitive performance. Sex…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://www.sciencedirect.com/science/article/pii/S1878929326001970/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
 {
 "id": "biorxiv-10.64898_2026.12.23.776224",
 "doi": "10.64898/2026.12.23.776224",
@@ -76,6 +576,394 @@
 "why": "The cell surface interacts with a complex milieu of extracellular proteins. While such interactions play key roles in tissue homeostasis, plasticity, and disease, we lack scalable approaches for systematically mapping these associations. Here, we introduce Barcoded Ligand Sequencing (BLS) for massively multiplexed…",
 "addedAt": "2026-12-29",
 "source": "auto"
+},
+{
+"id": "pmid-43254607",
+"pmid": "43254607",
+"doi": "10.3174/ajnr.a9794",
+"title": "Intra-arterial peptide receptor radionuclide therapy for meningioma: rationale, evidence, and open questions.",
+"authors": "Mehta A, Ricaurte-Fajardo A, Rosen K, … Ivanidze J",
+"journal": "AJNR. American journal of neuroradiology",
+"journal_iso": "AJNR Am J Neuroradiol",
+"date": "2026-12-29",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3174/ajnr.a9794"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254607/"
+}
+],
+"au": [
+"mehta|a",
+"ricaurte-fajardo|a",
+"rosen|k",
+"montoya|c",
+"yaeger|k",
+"osborne|j",
+"mocco|j",
+"ivanidze|j"
+],
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"blood-brain barrier",
+"randomized"
+],
+"relevance": 3,
+"why": "Peptide receptor radionuclide therapy (PRRT) is conventionally given intravenously, so the radioligand is diluted in the systemic circulation before it reaches the tumor. Selective intra-arterial administration could increase first-pass tumor exposure and absorbed dose. Meningioma is a strong candidate in which to…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30"
+},
+{
+"id": "pmid-43253965",
+"pmid": "43253965",
+"doi": "10.1016/j.foodchem.2026.152848",
+"title": "Integrated dynamic digestion and blood-brain barrier transport of liposome-encapsulated bioactive compounds from bitter orange leaves.",
+"authors": "Amador-Luna VM, Herrero M, Rajchman M, … Montero L",
+"journal": "Food chemistry",
+"journal_iso": "Food Chem",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.foodchem.2026.152848"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253965/"
+}
+],
+"au": [
+"amador-luna|v",
+"herrero|m",
+"rajchman|m",
+"pinheiro|a",
+"montero|l"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Many phytochemicals show poor gastrointestinal stability, low bioaccessibility and limited blood-brain barrier (BBB) permeability. Strategies able to improve the stability and delivery of natural bioactive compounds are demanded. Here, a liposomal formulation of Citrus aurantium leaf extract was evaluated using a…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30"
+},
+{
+"id": "pmid-43253673",
+"pmid": "43253673",
+"doi": "10.1016/j.msard.2026.108303",
+"title": "Association of DTI-ALPS index with brain atrophy and neurological impairment in autoimmune encephalitis.",
+"authors": "Huang S, He H, Lin L, … Fang L",
+"journal": "Multiple sclerosis and related disorders",
+"journal_iso": "Mult Scler Relat Disord",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.msard.2026.108303"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253673/"
+}
+],
+"au": [
+"huang|s",
+"he|h",
+"lin|l",
+"luo|q",
+"lu|y",
+"huang|y",
+"chen|c",
+"li|g",
+"qiu|w",
+"shu|y",
+"fang|l"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "We sought to evaluate the diffusion tensor imaging analysis along the perivascular space (DTI-ALPS) index-a composite diffusion biomarker related to perivascular and white matter microenvironments-in autoimmune encephalitis (AE) patients and explore its associations with clinical and MRI parameters. Sixty-two AE…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30"
+},
+{
+"id": "pmid-43253666",
+"pmid": "43253666",
+"doi": "10.1016/j.bioorg.2026.110994",
+"title": "Thiazole-piperazine hybrids as butyrylcholinesterase-selective inhibitors for Alzheimer's disease: design, synthesis, SAR, and integrated in vitro-in silico evaluation.",
+"authors": "Kırılmaz B, Paşayeva L, Mohammed AB, Fatullayev H",
+"journal": "Bioorganic chemistry",
+"journal_iso": "Bioorg Chem",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.bioorg.2026.110994"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253666/"
+}
+],
+"au": [
+"krlmaz|b",
+"pasayeva|l",
+"mohammed|a",
+"fatullayev|h"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "A series of 16 novel thiazole-piperazine hybrid compounds (7a-7p) was designed, synthesized, and evaluated as cholinesterase inhibitors with BChE-selective potential for the treatment of Alzheimer's disease (AD). The target compounds were obtained in good to excellent yields (61-89%) via a three-step synthetic route…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30"
+},
+{
+"id": "pmid-43252701",
+"pmid": "43252701",
+"doi": "10.31083/fbl56285",
+"title": "Head-Down Positioning Regulates Focal Adhesion-Associated Cytoskeletal Remodeling and Provides Neurovascular Protection After Ischemic Stroke.",
+"authors": "Cui Y, Ma X, Zhang Y, … Li Y",
+"journal": "Frontiers in bioscience (Landmark edition)",
+"journal_iso": "Front Biosci (Landmark Ed)",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.31083/fbl56285"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252701/"
+}
+],
+"au": [
+"cui|y",
+"ma|x",
+"zhang|y",
+"yao|z",
+"leng|w",
+"yang|j",
+"li|y"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"claudin-5",
+"permeability"
+],
+"relevance": 3,
+"why": "Cerebral microvascular endothelial cell dysfunction and increased blood-brain barrier (BBB) permeability contribute to secondary brain injury after ischemic stroke. Increasing evidence suggests that mechanical cues regulate endothelial homeostasis and tissue remodeling. However, the potential molecular mechanisms…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://storage.imrpress.com/IMR/2130907630399185000/application/2768-6698-31-12-56285.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43252605",
+"pmid": "43252605",
+"doi": "10.31083/jin57339",
+"title": "The c-Abl Inhibitor PD180970 Attenuates Dopaminergic Neurodegeneration in a Progressive SynFib Mouse Model of Parkinson's Disease.",
+"authors": "Subramanya SK, Shekhar S, Senthil S, … Thakur P",
+"journal": "Journal of integrative neuroscience",
+"journal_iso": "J Integr Neurosci",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.31083/jin57339"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252605/"
+}
+],
+"au": [
+"subramanya|s",
+"shekhar|s",
+"senthil|s",
+"singh|d",
+"allimuthu|d",
+"thakur|p"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"parkinson",
+"permeability"
+],
+"relevance": 3,
+"why": "The non-receptor tyrosine kinase c-Abl has been implicated in Parkinson's disease (PD) pathogenesis through phosphorylation of α-synuclein at tyrosine 39, inhibition of Parkin-mediated mitochondrial quality control, and suppression of autophagic flux. Several c-Abl inhibitors have shown neuroprotective efficacy in…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://storage.imrpress.com/IMR/2133098771592831000/application/1757-448X-25-12-57339.pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43252309",
+"pmid": "43252309",
+"doi": "10.3892/etm.2026.13381",
+"title": "Human induced pluripotent stem cell-derived models for studying sepsis heterogeneity and organ dysfunction (Review).",
+"authors": "Zhang M, Chen Y, Li X, … Zhang Q",
+"journal": "Experimental and therapeutic medicine",
+"journal_iso": "Exp Ther Med",
+"date": "2026-12-29",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3892/etm.2026.13381"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252309/"
+}
+],
+"au": [
+"zhang|m",
+"chen|y",
+"li|x",
+"xu|d",
+"wang|x",
+"su|l",
+"fang|h",
+"wang|t",
+"zhou|j",
+"zhang|q"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"induced pluripotent"
+],
+"relevance": 3,
+"why": "Sepsis remains a leading cause of mortality, largely since its clinical and biological heterogeneity limits the success of uniform therapeutic strategies. Traditional animal models provide important mechanistic insights but incompletely reproduce human genetic diversity, immune history, comorbidities and…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://www.spandidos-publications.com/10.3892/etm.2026.13381/download",
+"pdf": true,
+"status": "diamond"
+}
+},
+{
+"id": "pmid-43252197",
+"pmid": "43252197",
+"doi": "10.55730/1300-0144.6427",
+"title": "Hepatoprotective and cognitive effects of wild blackberry (R. sanctus) extract following bile duct ligation: associations with oxidative stress and inflammatory markers.",
+"authors": "Terzioğlu Bebitoğlu B, Oğuz E, Şener G, … Elmastaş M",
+"journal": "Turkish journal of medical sciences",
+"journal_iso": "Turk J Med Sci",
+"date": "2026-12-29",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.55730/1300-0144.6427"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252197/"
+}
+],
+"au": [
+"terzioglu bebitoglu|b",
+"oguz|e",
+"sener|g",
+"o|k",
+"sen|a",
+"dogan|a",
+"ertas|b",
+"kilickap|a",
+"erdogan|n",
+"o|c",
+"bi|a",
+"ercan|f",
+"unlu|h",
+"koyuncuoglu|t",
+"ugurluel|s",
+"misirli|d",
+"elmastas|m"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Cholestatic liver injury and its neurological complication, hepatic encephalopathy (HE), represent major clinical challenges in chronic liver disease, with HE characterized by neurocognitive dysfunction. This study investigates the hepatoprotective and neuroprotective effects of orally administered Rubus sanctus fruit…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://journals.tubitak.gov.tr/cgi/viewcontent.cgi?article=6427&context=medical",
+"pdf": true,
+"status": "diamond"
+}
 },
 {
 "id": "biorxiv-10.64898_2026.12.23.776087",
@@ -175,6 +1063,101 @@
 "relevance": 2,
 "why": "BACKGROUND: Atrial fibrillation (AF) is the most common cardiac arrhythmia and increases the risk of stroke and dementia. Acute, severe inflammation from sepsis or cardiac surgery, triggers new-onset AF within days, far faster than structural remodelling can occur. Whether pro-inflammatory cytokines alone generate…",
 "addedAt": "2026-12-29",
+"source": "auto"
+},
+{
+"id": "pmid-43251949",
+"pmid": "43251949",
+"doi": "10.3389/fimmu.2026.2011986",
+"title": "Lipids in charge: host- and fungal-derived eicosanoids driving Cryptococcus immunopathogenesis.",
+"authors": "Guimarães-Ferreira E, Scapin CD, da Silva-Junior EB, … Bandeira-Melo C",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2026-12-29",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.2011986"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251949/"
+}
+],
+"au": [
+"guimaraes-ferreira|e",
+"scapin|c",
+"da silva-junior|e",
+"diaz|b",
+"decote-ricardo|d",
+"canetti|c",
+"freire-de-lima|c",
+"bandeira-melo|c"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Prostaglandins (PGs) and leukotrienes (LTs) are bioactive lipid mediators, collectively known as eicosanoids, that orchestrate inflammation and immunity by regulating leukocyte recruitment, cytokine production, phagocyte activation, and tissue responses. While their role in inflammatory diseases is well established,…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2011986/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.25.776752",
+"doi": "10.64898/2026.12.25.776752",
+"title": "Near-Infrared-Activated Nanoparticles for Spatially Controlled Brain Drug Delivery",
+"authors": "Shaul, D., Zoabi, A., Chachashvili, D., … Yaari, Z.",
+"journal": "bioRxiv",
+"date": "2026-12-29",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioengineering",
+"version": "1",
+"au": [
+"shaul|d",
+"zoabi|a",
+"chachashvili|d",
+"blau|m",
+"appelbaum|o",
+"safdie|g",
+"margulis|k",
+"ekstein|d",
+"yaari|z"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776752v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776752v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"nanoparticle"
+],
+"relevance": 2,
+"why": "Achieving spatially selective drug delivery to the brain remains challenging, as conventional systemic administration leads to widespread drug exposure, whereas many nanomedicine strategies rely on transporting nanoparticles across the blood-brain barrier (BBB). Here, we develop a near-infrared (NIR)-responsive…",
+"addedAt": "2026-12-30",
 "source": "auto"
 },
 {
@@ -1004,6 +1987,99 @@
 "source": "auto"
 },
 {
+"id": "pmid-43251526",
+"pmid": "43251526",
+"doi": "10.1002/ardp.70400",
+"title": "Thiophene-Amidine Derivatives Induce Distinct Cytotoxic, Cell-Cycle, and Apoptosis-Associated Responses in HepG2 Hepatocellular Carcinoma Cells.",
+"authors": "Hosny Y, Ismail MA, El-Sayed WM",
+"journal": "Archiv der Pharmazie",
+"journal_iso": "Arch Pharm (Weinheim)",
+"date": "2026-12-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/ardp.70400"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251526/"
+}
+],
+"au": [
+"hosny|y",
+"ismail|m",
+"el-sayed|w"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Hepatocellular carcinoma (HCC) remains a major cause of cancer mortality, highlighting the need for compounds with defined cellular activity and improved selectivity. Cationic thiophene-amidine derivatives have shown antiproliferative activity across the NCI-60 panel, but their biological responses in HCC remain…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30"
+},
+{
+"id": "pmid-43250352",
+"pmid": "43250352",
+"doi": "10.1016/j.biopha.2026.120144",
+"title": "Targeting the RNA regulator HuR in acute traumatic brain injury mitigates secondary injury and improves short-term functional outcome by suppressing neuroinflammation.",
+"authors": "Husain MA, Sheline B, Smith R, … King PH",
+"journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+"journal_iso": "Biomed Pharmacother",
+"date": "2026-12-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.biopha.2026.120144"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250352/"
+}
+],
+"au": [
+"husain|m",
+"sheline|b",
+"smith|r",
+"trinh|o",
+"si|y",
+"bennett|a",
+"bolding|m",
+"keshava|s",
+"nabors|l",
+"filippova|n",
+"king|p"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Traumatic brain injury (TBI) affects ~2.5 million people annually in the US. Minutes after TBI, microglia and astrocytes initiate a neuroinflammatory cascade promoting secondary injury via cytotoxicity, blood-brain barrier damage, edema, and immune cell recruitment. HuR, an RNA regulator, drives this glial response by…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30",
+"oa": {
+"url": "https://www.sciencedirect.com/science/article/pii/S0753332226011807/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
 "id": "biorxiv-10.64898_2026.12.22.776289",
 "doi": "10.64898/2026.12.22.776289",
 "title": "Integrative transcriptomic profiling reveals ADAMTS2-associated collagen remodeling as a marker of myofibroblastic cancer-associated fibroblasts in aggressive prostate cancer",
@@ -1132,6 +2208,96 @@
 "why": "INTRODUCTION: White matter hyperintensities (WMH) may contribute to cognitive heterogeneity in Parkinsons disease (PD). However, whether diagnosis-dependent sex differences in WMH burden correspond to differences in WMH-associated cognitive vulnerability remains unclear. METHODS: Imaging and cognition data were…",
 "addedAt": "2026-12-29",
 "source": "auto"
+},
+{
+"id": "pmid-43250376",
+"pmid": "43250376",
+"doi": "10.1016/j.biomaterials.2026.124895",
+"title": "Programmed probiotic self-destruction depletes intratumoral bacteria and alleviates hypoxia to overcome glioblastoma radioresistance.",
+"authors": "Xu P, Wu Y, Ji W, … Wang Y",
+"journal": "Biomaterials",
+"journal_iso": "Biomaterials",
+"date": "2026-12-28",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.biomaterials.2026.124895"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250376/"
+}
+],
+"au": [
+"xu|p",
+"wu|y",
+"ji|w",
+"mei|j",
+"xu|y",
+"wang|y",
+"xu|l",
+"zhang|l",
+"qin|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood brain barrier"
+],
+"relevance": 2,
+"why": "Glioblastoma (GBM) is characterized by profound hypoxia and an immunosuppressive microenvironment, both of which limit the efficacy of radiotherapy. Emerging evidence implicates intratumoral bacteria in promoting immune evasion and treatment resistance, yet strategies to target these bacteria within GBM remain scarce.…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30"
+},
+{
+"id": "pmid-43250676",
+"pmid": "43250676",
+"doi": "10.1016/j.medj.2026.101395",
+"title": "Implant location and device scaling shape fibrosis and therapeutic delivery from encapsulated cells in non-human primates.",
+"authors": "Bose S, Bochenek MA, Jeang WJ, … Anderson DG",
+"journal": "Med (New York, N.Y.)",
+"journal_iso": "Med",
+"date": "2026-12-28",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.medj.2026.101395"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250676/"
+}
+],
+"au": [
+"bose|s",
+"bochenek|m",
+"jeang|w",
+"walters|b",
+"leu|j",
+"rios|p",
+"joshi|i",
+"ghani|s",
+"isa|d",
+"manan|r",
+"oberholzer|j",
+"langer|r",
+"anderson|d"
+],
+"topics": [],
+"keywords": [],
+"relevance": 1,
+"why": "Macroencapsulation devices containing therapeutic protein-secreting cells can deliver proteins in situ to treat chronic diseases without immunosuppression. Previously, long-term delivery of xenogeneic cells was achieved using a retrievable macroencapsulation device in murine models. However, translation to…",
+"addedAt": "2026-12-30",
+"source": "auto",
+"oaChecked": "2026-12-30"
 },
 {
 "id": "biorxiv-10.64898_2026.12.23.776424",
