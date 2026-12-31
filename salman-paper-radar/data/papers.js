@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2026-12-30",
-"lastRunAdded": 24,
-"total": 3407,
+"lastCurated": "2026-12-31",
+"lastRunAdded": 19,
+"total": 3426,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,100 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "biorxiv-10.64898_2026.12.29.777399",
+"doi": "10.64898/2026.12.29.777399",
+"title": "Constitutive endocytosis and proton trapping couple ligand permeability to endosomal GPCR signalling",
+"authors": "Zhang, J. H., Lotake, A. K., Ahmed, M., … Redpath, G. M. I.",
+"journal": "bioRxiv",
+"date": "2026-12-31",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "cell biology",
+"version": "1",
+"au": [
+"zhang|j",
+"lotake|a",
+"ahmed|m",
+"chockalingam|r",
+"smith|n",
+"ayappa|k",
+"ananthanarayanan|v",
+"redpath|g"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777399v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777399v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"ipsc",
+"permeability"
+],
+"relevance": 2,
+"why": "G protein-coupled receptors (GPCRs) are typically endocytosed into the cell following activation by a ligand. GPCRs can be activated by both membrane-permeable and impermeable ligands, and how ligand permeability interacts with receptor endocytic trafficking to encode signalling outcomes remains poorly understood.…",
+"addedAt": "2026-12-31",
+"source": "auto"
+},
+{
+"id": "pmid-43257375",
+"pmid": "43257375",
+"doi": "10.3791/75288",
+"title": "MRI-Guided Transcranial Focused Ultrasound-Mediated BBB/BTB Opening for Enhanced Radiopharmaceutical Delivery in an Orthotopic Glioblastoma Rat Model.",
+"authors": "De Smet L, Meskens A, Neyt S, … De Vos F",
+"journal": "Journal of visualized experiments",
+"journal_iso": "J Vis Exp",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3791/75288"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43257375/"
+}
+],
+"au": [
+"de smet|l",
+"meskens|a",
+"neyt|s",
+"lescrauwaet|e",
+"lootens|t",
+"vonck|k",
+"raedt|r",
+"vanhove|c",
+"de vos|f"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"bbb",
+"brain penetration",
+"focused ultrasound",
+"permeability"
+],
+"relevance": 5,
+"why": "The blood-brain barrier (BBB) and blood-tumor barrier (BTB) represent a major obstacle to the delivery of large therapeutic agents to glioblastoma tumors, limiting the efficacy of antibody-based imaging and treatment strategies. Transcranial focused ultrasound (tFUS) combined with circulating nanobubbles has emerged…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31"
+},
 {
 "id": "pmid-43255407",
 "pmid": "43255407",
@@ -104,6 +198,163 @@ window.PAPER_RADAR_DATA = {
 "why": "Tumor necrosis factor alpha (TNFα) contributes to neuroinflammation and synaptic dysfunction in central nervous system (CNS) disorders, but conventional TNFα inhibitors exhibit limited blood-brain barrier (BBB) penetration. We developed NN-800s, heterotrimeric nanobodies combining two TNFα-neutralizing domains with a…",
 "addedAt": "2026-12-30",
 "source": "auto"
+},
+{
+"id": "pmid-43258811",
+"pmid": "43258811",
+"doi": "10.1016/j.expneurol.2026.116194",
+"title": "Repeated low-intensity focused ultrasound combined with microbubbles induces microglial profile changes in the TgF344-AD rat model of Alzheimer's disease.",
+"authors": "Abjean L, Novell A, Larrat B, … Ceyzériat K",
+"journal": "Experimental neurology",
+"journal_iso": "Exp Neurol",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.expneurol.2026.116194"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258811/"
+}
+],
+"au": [
+"abjean|l",
+"novell|a",
+"larrat|b",
+"gueorguiev|b",
+"cailly|t",
+"fossey|c",
+"fabis|f",
+"salomir|r",
+"tsartsalis|s",
+"tournier|b",
+"millet|p",
+"ceyzeriat|k"
+],
+"topics": [
+"bbb",
+"delivery"
+],
+"keywords": [
+"alzheimer",
+"blood brain barrier",
+"brain delivery",
+"focused ultrasound"
+],
+"relevance": 4,
+"why": "Alzheimer's disease (AD) remains a major clinical challenge, partly due to the difficulty of delivering therapeutic agents across the blood brain barrier (BBB). Low-intensity focused ultrasound (LiFUS) combined with microbubbles (MB) is a non-invasive method to transiently open the BBB. Although LiFUS+MB seems to…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31",
+"oa": {
+"url": "https://www.biorxiv.org/content/biorxiv/early/2024/09/27/2024.09.25.614692.full.pdf",
+"pdf": true,
+"status": "green"
+}
+},
+{
+"id": "pmid-43258267",
+"pmid": "43258267",
+"doi": "10.1016/j.jneuroim.2026.579177",
+"title": "Modulating the aquaporin-4-glymphatic-neuroinflammatory axis in experimental ischemic stroke: A systematic review and meta-analysis.",
+"authors": "Muhaisen AHM, Massadeh J, Ananbeh S, … Al-As'hab R",
+"journal": "Journal of neuroimmunology",
+"journal_iso": "J Neuroimmunol",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jneuroim.2026.579177"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258267/"
+}
+],
+"au": [
+"muhaisen|a",
+"massadeh|j",
+"ananbeh|s",
+"magableh|h",
+"al-odainat|h",
+"ababneh|h",
+"ababneh|r",
+"alqasas|s",
+"alzu'bi|m",
+"al asouli|n",
+"ahmad|m",
+"al-as'hab|r"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aquaporin-4",
+"glymphatic"
+],
+"relevance": 4,
+"why": "To synthesize preclinical evidence on aquaporin-4 (AQP4)-centered modulation in experimental ischemic stroke, with emphasis on glymphatic function, neuroinflammation, cerebral edema, tissue injury, neurological recovery, and survival. PubMed/MEDLINE, Scopus, and Web of Science were searched through 17 July 2026.…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31"
+},
+{
+"id": "pmid-43257688",
+"pmid": "43257688",
+"doi": "10.1002/cbdv.72054",
+"title": "A Sensitive UPLC-MS/MS Method for the Bidirectional Transport Study of Six Hydrophilic and Lipophilic Components From the Salvia miltiorrhiza-Ligusticum chuanxiong Herb Pair Across a Human BBB Model.",
+"authors": "Li L, Wang H, Zhang K, … Hong Z",
+"journal": "Chemistry & biodiversity",
+"journal_iso": "Chem Biodivers",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/cbdv.72054"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43257688/"
+}
+],
+"au": [
+"li|l",
+"wang|h",
+"zhang|k",
+"he|x",
+"shen|s",
+"liu|y",
+"lv|l",
+"hong|z"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"bbb",
+"brain microvascular endothelial",
+"teer"
+],
+"relevance": 4,
+"why": "A sensitive and reliable UPLC-MS/MS method was developed for targeted quantification of six constituents of Salvia miltiorrhiza (SM) and Ligusticum chuanxiong (LCX) in transport samples from an in vitro human blood-brain barrier (BBB) model. Chromatographic separation was performed on a C18 column under gradient…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31",
+"oa": {
+"url": "https://doi.org/10.1002/cbdv.72054",
+"pdf": false,
+"status": "hybrid"
+}
 },
 {
 "id": "pmid-43255816",
@@ -303,6 +554,331 @@ window.PAPER_RADAR_DATA = {
 }
 },
 {
+"id": "pmid-43258832",
+"pmid": "43258832",
+"doi": "10.1016/j.jconrel.2026.115673",
+"title": "Material chemistry and protein corona shape brain-directed mRNA delivery by polysaccharide nanoparticles.",
+"authors": "Bai H, Xiao H, Saqirila S, … Baigude H",
+"journal": "Journal of controlled release",
+"journal_iso": "J Control Release",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jconrel.2026.115673"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258832/"
+}
+],
+"au": [
+"bai|h",
+"xiao|h",
+"saqirila|s",
+"anggeer|a",
+"zhao|y",
+"wang|y",
+"baigude|h"
+],
+"topics": [
+"delivery"
+],
+"keywords": [
+"alzheimer",
+"brain delivery",
+"nanoparticle"
+],
+"relevance": 3,
+"why": "The biological performance of nanomaterials is shaped by the biological identities they acquire in vivo, yet these bio-nano interactions are generally viewed as uncontrollable consequences of systemic administration. Here we show that material chemistry can program biological identity in vivo to engage endogenous…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31"
+},
+{
+"id": "pmid-43258736",
+"pmid": "43258736",
+"doi": "10.1016/j.neuro.2026.103635",
+"title": "Micro- and nanoplastics as vectors of co-pollutants: Implications for blood-brain barrier disruption and neurotoxicity.",
+"authors": "Masilamani SANI, Lee QW, Lim CL, … Chung FF",
+"journal": "Neurotoxicology",
+"journal_iso": "Neurotoxicology",
+"date": "2026-12-30",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.neuro.2026.103635"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258736/"
+}
+],
+"au": [
+"sani|m",
+"lee|q",
+"lim|c",
+"koh|r",
+"chye|s",
+"tan|b",
+"wong|s",
+"chung|f"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit",
+"pericytes"
+],
+"relevance": 3,
+"why": "Nanoplastics (NPs) have emerged as one of the most pervasive environmental pollutants that can enter biological systems via inhalation, ingestion, and transplacental routes. In the central nervous system, NPs may lead to detrimental pathological effects. In vitro and in vivo studies have consistently demonstrated that…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31"
+},
+{
+"id": "pmid-43258701",
+"pmid": "43258701",
+"doi": "10.1016/j.jad.2026.122949",
+"title": "DTI-ALPS index and domain-specific cognitive performance in mood disorders: Association with processing speed.",
+"authors": "Liu KI, Chang CC, Liou YJ, … Chen MH",
+"journal": "Journal of affective disorders",
+"journal_iso": "J Affect Disord",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.jad.2026.122949"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258701/"
+}
+],
+"au": [
+"liu|k",
+"chang|c",
+"liou|y",
+"tsai|s",
+"lin|w",
+"bai|y",
+"chen|m"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "The diffusion tensor image analysis along the perivascular space (DTI-ALPS) index, an indirect diffusion MRI measure of perivascular diffusivity, has been linked to cognition in bipolar disorder, with inconsistent findings in major depressive disorder and unclear domain specificity. We studied 176 healthy controls…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31"
+},
+{
+"id": "pmid-43258547",
+"pmid": "43258547",
+"doi": "10.1016/j.ccell.2026.12.003",
+"title": "Spatially resolved blood-brain barrier stability states across gliomas and brain metastases.",
+"authors": "Forero SA, Pirani A, De A, … McCarty JH",
+"journal": "Cancer cell",
+"journal_iso": "Cancer Cell",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.ccell.2026.12.003"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258547/"
+}
+],
+"au": [
+"forero|s",
+"pirani|a",
+"de|a",
+"lee|t",
+"morales|j",
+"sebastian|s",
+"tomczak|k",
+"haymaker|c",
+"huse|j",
+"ballester|l",
+"lang|f",
+"weinberg|j",
+"mccarty|j"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit",
+"pericyte"
+],
+"relevance": 3,
+"why": "The neurovascular unit maintains blood-brain barrier integrity, but how tumors remodel it across space remains poorly defined. Here, we integrate single-cell and spatial transcriptomics across glioblastoma, low-grade diffuse gliomas, and brain metastases to define tumor-associated neurovascular states. Endothelial…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31"
+},
+{
+"id": "pmid-43258352",
+"pmid": "43258352",
+"doi": "10.1016/j.phymed.2026.159113",
+"title": "Gastrodin mitigates inflammatory injury and restores neuronal excitability in cerebral ischemia by activating the adenosine A2a receptor/cyclic AMP pathway and inhibiting the NLRP3 inflammasome.",
+"authors": "Xu Z, Feng Y, Wang Y, … Wu Q",
+"journal": "Phytomedicine",
+"journal_iso": "Phytomedicine",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.phymed.2026.159113"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258352/"
+}
+],
+"au": [
+"xu|z",
+"feng|y",
+"wang|y",
+"lv|y",
+"bai|y",
+"chen|s",
+"wang|h",
+"jiang|c",
+"wu|q"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit"
+],
+"relevance": 3,
+"why": "Neuroinflammation and neuronal hyperexcitability are key, yet incompletely understood, pathological features of cerebral ischemia/reperfusion (I/R) injury. Gastrodin (GAS), a phenolic glucoside derived from Gastrodia elata, possesses protective effects against brain reperfusion injury, but its specific pharmacological…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31"
+},
+{
+"id": "pmid-43256354",
+"pmid": "43256354",
+"doi": "10.3390/jdad3040049",
+"title": "Estrogen and Alzheimer's Disease: Neurobiology, Epigenetics, and AI-Driven Therapeutic Design.",
+"authors": "Zhai T, Garg R, Li P, … Shen L",
+"journal": "Journal of dementia and alzheimer's disease",
+"journal_iso": "J Dement Alzheimers Dis",
+"date": "2026-12-30",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3390/jdad3040049"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256354/"
+}
+],
+"au": [
+"zhai|t",
+"garg|r",
+"li|p",
+"wen|z",
+"su|y",
+"shen|l"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder, and women are disproportionately affected. This review examines the evidence that estrogen signaling contributes to this disparity and asks what a molecularly targeted therapeutic would require. We first distinguish prevalence from incidence in the…",
+"addedAt": "2026-12-31",
+"source": "auto",
+"oaChecked": "2026-12-31",
+"oa": {
+"url": "https://doi.org/10.3390/jdad3040049",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.29.777230",
+"doi": "10.64898/2026.12.29.777230",
+"title": "Small-molecule remodeling of tau aggregation to attenuate neurotoxicity",
+"authors": "Aguado, A. J. F., Quick, J. D., Hernes, C., … Lo, C. H.",
+"journal": "bioRxiv",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "biophysics",
+"version": "1",
+"au": [
+"aguado|a",
+"quick|j",
+"hernes|c",
+"saifi|i",
+"zeng|j",
+"lo|c"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777230v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777230v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Tau paired helical filaments (PHF) and neurofibrillary tangles are characteristic histopathological hallmarks of Alzheimer's disease (AD) and tauopathies. Although tau fibrils contribute to neurotoxicity and pathological propagation, certain fibrillar states may be inert and could attenuate neurotoxicity by…",
+"addedAt": "2026-12-31",
+"source": "auto"
+},
+{
 "id": "pmid-43255771",
 "pmid": "43255771",
 "doi": "10.1002/trc2.70337",
@@ -346,6 +922,330 @@ window.PAPER_RADAR_DATA = {
 "pdf": true,
 "status": "gold"
 }
+},
+{
+"id": "biorxiv-10.64898_2026.12.29.777274",
+"doi": "10.64898/2026.12.29.777274",
+"title": "Phosphorylation-dependent recognition of an N-terminal tau motif by single-domain antibodies",
+"authors": "Manousaki, E., Dupre, E., Scarano, M., … Danis, C.",
+"journal": "bioRxiv",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "biochemistry",
+"version": "1",
+"au": [
+"manousaki|e",
+"dupre|e",
+"scarano|m",
+"caillierez|r",
+"heidsieck|l",
+"formentin|c",
+"nguyen|m",
+"leclercq|s",
+"mortelecque|j",
+"blum|d",
+"cantrelle|f",
+"rain|j",
+"buee|l",
+"landrieu|i",
+"danis|c"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777274v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777274v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-tau"
+],
+"relevance": 2,
+"why": "The selective recognition of a phosphorylated motif within an intrinsically disordered protein presents a challenging molecular problem. The target is conformationally heterogeneous, locally repetitive, and charged. The discriminating feature is one or two phosphate groups carried by a short, flexible segment. Tau is…",
+"addedAt": "2026-12-31",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.28.777177",
+"doi": "10.64898/2026.12.28.777177",
+"title": "Microtubule Associated Protein Tau Regulation of PI3K/Akt Survival Signaling in Neurons",
+"authors": "Thapa, N., Chen, M., Wen, T., … Anderson, R. A.",
+"journal": "bioRxiv",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"thapa|n",
+"chen|m",
+"wen|t",
+"lettman|m",
+"awasthi|p",
+"cryns|v",
+"audhya|a",
+"anderson|r"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777177v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777177v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"ipsc",
+"parkinson"
+],
+"relevance": 2,
+"why": "Neuronal cell survival is critical for delaying or postponing the development of neurodegenerative diseases, including Alzheimer and Parkinson diseases. Yet, the understanding of mechanism of how tauopathies are associated with progressive loss of functional and surviving neurons in brain remains unclear. We have…",
+"addedAt": "2026-12-31",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.24.776701",
+"doi": "10.64898/2026.12.24.776701",
+"title": "Binding is not blocking: chaperonin recognition of huntingtin defines a design logic for anti-aggregation therapeutics",
+"authors": "Kleczko, K. M., Chan, R., Shen, K., … Frydman, J.",
+"journal": "bioRxiv",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "biochemistry",
+"version": "1",
+"au": [
+"kleczko|k",
+"chan|r",
+"shen|k",
+"heath|m",
+"limatola|a",
+"wu|c",
+"thompson|l",
+"joachimiak|l",
+"frydman|j"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776701v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776701v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"adtx"
+],
+"keywords": [
+"anti-amyloid",
+"huntington"
+],
+"relevance": 2,
+"why": "Huntington's Disease (HD) results from a CAG repeat and subsequent polyglutamine repeat expansion in the huntingtin protein (HTT), causing toxic aggregation in neurons. The TRiC/CCT chaperonin suppresses mutant HTT (mHTT) aggregation through its CCT1 subunit, but the molecular basis of this protective interaction…",
+"addedAt": "2026-12-31",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.26.776908",
+"doi": "10.64898/2026.12.26.776908",
+"title": "Acute hemodynamic perturbations in vivo reveal heterogeneous temporal dynamics and plasticity of cerebrovascular endothelial molecular identities",
+"authors": "Leong, J. X., Thakur, V., Kazazic, E. N., Matsuoka, R. L.",
+"journal": "bioRxiv",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "developmental biology",
+"version": "1",
+"au": [
+"leong|j",
+"thakur|v",
+"kazazic|e",
+"matsuoka|r"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776908v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776908v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Endothelial cells (ECs) acquire region-specific molecular and functional properties during development, yet their temporal stability and plasticity in vivo remain poorly understood. Here, using heterogeneous cerebrovascular ECs as a model system in zebrafish, we comparatively investigated temporal dynamics of EC…",
+"addedAt": "2026-12-31",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.23.776318",
+"doi": "10.64898/2026.12.23.776318",
+"title": "Reproducible ALS- and FTD-Specific Transcriptomic Changes: A Brain snRNA-seq Meta-Analysis",
+"authors": "Yamakawa, M., Javadi, S., Ohashi, M., … Rexach, J. E.",
+"journal": "bioRxiv",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"yamakawa|m",
+"javadi|s",
+"ohashi|m",
+"meng|a",
+"ong|k",
+"tansey|m",
+"ravits|j",
+"rexach|j"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776318v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776318v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"als",
+"antisense",
+"ipsc"
+],
+"relevance": 2,
+"why": "Amyotrophic lateral sclerosis (ALS) and behavioral variant frontotemporal dementia (bvFTD) with TDP-43 protein pathology represent a neuropathological disease spectrum, comprised at each end by distinct clinical disorders that impact either motor or behavioral circuits. While clinically distinct disorders, ALS and…",
+"addedAt": "2026-12-31",
+"source": "auto"
+},
+{
+"id": "biorxiv-10.64898_2026.12.28.777033",
+"doi": "10.64898/2026.12.28.777033",
+"title": "AAV9P31 enables efficient brain transduction in B6C3 mice by systemic intravenous administration",
+"authors": "Rodriguez, M. J., Wang, B., Xu, C., … Jiang, M.",
+"journal": "bioRxiv",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "neuroscience",
+"version": "1",
+"au": [
+"rodriguez|m",
+"wang|b",
+"xu|c",
+"zhang|j",
+"cleland|s",
+"cruz barahona|k",
+"hoopes|d",
+"wang|q",
+"yu|d",
+"smith|w",
+"jiang|m"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777033v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777033v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier"
+],
+"relevance": 2,
+"why": "Adeno-associated viruses (AAVs) are widely used vectors for in vivo transgene delivery. A broad repertoire of natural and engineered AAV capsids allows precise, tissue-specific gene transduction. However, achieving efficient central nervous system (CNS) transduction following systemic administration remains a…",
+"addedAt": "2026-12-31",
+"source": "auto"
+},
+{
+"id": "medrxiv-10.64898_2026.12.29.26371716",
+"doi": "10.64898/2026.12.29.26371716",
+"title": "A Coding SNP in TM6SF2 Generates a miR-432-5p Target Site Linking RNA Instability to MASH Pathogenesis",
+"authors": "Aziziraftar, S. K., Mehraban, M. H., Peaslee, C., … Mattis, A. N.",
+"journal": "medRxiv",
+"date": "2026-12-30",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "gastroenterology",
+"version": "1",
+"au": [
+"aziziraftar|s",
+"mehraban|m",
+"peaslee|c",
+"somayaji|m",
+"duwaerts|c",
+"le guillou|d",
+"maher|j",
+"mattis|a"
+],
+"links": [
+{
+"label": "medRxiv",
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371716v1"
+}
+],
+"oa": {
+"url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371716v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb"
+],
+"keywords": [
+"antisense",
+"ipsc"
+],
+"relevance": 2,
+"why": "Metabolic dysfunction-associated steatohepatitis (MASH) and its associated fibrotic liver scarring and neoplastic risk have a much higher prevalence in patients with specific single nucleotide polymorphisms (SNPs) 1-3. TM6SF2 (transmembrane 6 superfamily member 2) rs58542926 was discovered via GWAS as strongly…",
+"addedAt": "2026-12-31",
+"source": "auto"
 },
 {
 "id": "pmid-43253366",
