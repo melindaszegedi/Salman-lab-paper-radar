@@ -1,8 +1,8 @@
 window.PAPER_RADAR_DATA = {
 "meta": {
-"lastCurated": "2027-01-01",
-"lastRunAdded": 17,
-"total": 3443,
+"lastCurated": "2027-01-02",
+"lastRunAdded": 18,
+"total": 3461,
 "topics": {
 "csvd": "Small vessel disease & CAA",
 "bbb": "BBB biology & in vitro models",
@@ -16,6 +16,452 @@ window.PAPER_RADAR_DATA = {
 ]
 },
 "papers": [
+{
+"id": "pmid-43266399",
+"pmid": "43266399",
+"doi": "10.3389/fimmu.2026.2039799",
+"title": "Neuroimaging biomarkers linking vascular injury with inflammation and recovery after ischemic stroke.",
+"authors": "Xu B, Sun H, Yao T, … Xu Y",
+"journal": "Frontiers in immunology",
+"journal_iso": "Front Immunol",
+"date": "2027-01-02",
+"type": "journal",
+"kind": "Review",
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fimmu.2026.2039799"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43266399/"
+}
+],
+"au": [
+"xu|b",
+"sun|h",
+"yao|t",
+"cai|l",
+"tu|w",
+"yang|j",
+"li|j",
+"xu|y"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"neurovascular unit",
+"pericytes",
+"permeability"
+],
+"relevance": 4,
+"why": "Neuroimaging makes the vascular and tissue consequences of ischemic stroke visible across the course of injury and recovery. Its contribution to neuroimmunology depends on relating each measurement to the process it samples and to the time at which that process occurs. Arterial occlusion reduces oxygen and glucose…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2039799/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43266303",
+"pmid": "43266303",
+"doi": "10.3389/fnagi.2026.2018050",
+"title": "Research advances in the role of TREM2 in Alzheimer's disease.",
+"authors": "Lian M, Li L, Chen L, Liu X",
+"journal": "Frontiers in aging neuroscience",
+"journal_iso": "Front Aging Neurosci",
+"date": "2027-01-02",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnagi.2026.2018050"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43266303/"
+}
+],
+"au": [
+"lian|m",
+"li|l",
+"chen|l",
+"liu|x"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"lecanemab",
+"phase ii",
+"trem2"
+],
+"relevance": 4,
+"why": "The ability of microglia to envelop amyloid deposits is compromised by triggering receptor expressed on myeloid cells 2 (TREM2) deficiency, leading to the formation of more toxic fibrillar plaques that exacerbate neuroinflammation and hyperphosphorylation of Tau protein. The absence of TREM2 may disrupt the…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.2018050/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43266257",
+"pmid": "43266257",
+"doi": "10.7150/ijms.143921",
+"title": "Deep Cervical Lymphaticovenous Anastomosis for Alzheimer's Disease: Current Evidence and Future Prospects.",
+"authors": "Aihemaitiniyazi A, Wang Z, Liu X, … Man W",
+"journal": "International journal of medical sciences",
+"journal_iso": "Int J Med Sci",
+"date": "2027-01-02",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.7150/ijms.143921"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43266257/"
+}
+],
+"au": [
+"aihemaitiniyazi|a",
+"wang|z",
+"liu|x",
+"zhou|x",
+"schumacher|j",
+"gomez-cid|l",
+"choi|s",
+"pan|y",
+"liu|c",
+"zhang|j",
+"meng|z",
+"wang|g",
+"man|w"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"aquaporin-4",
+"glymphatic"
+],
+"relevance": 4,
+"why": "Alzheimer's disease (AD) has limited disease-modifying treatment options. Impaired brain waste clearance may contribute to disease progression alongside amyloid and tau pathology, vascular dysfunction, and neuroinflammation. We propose the glymphatic-meningeal-cervical (G-M-C) clearance continuum as an integrative…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://doi.org/10.7150/ijms.143921",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43266404",
+"pmid": "43266404",
+"doi": "10.3389/fmed.2026.2014325",
+"title": "Ultra-processed foods in preeclampsia: a hypothesis centered on rapid gastric emptying.",
+"authors": "Phillips WT, Schwartz JG",
+"journal": "Frontiers in medicine",
+"journal_iso": "Front Med (Lausanne)",
+"date": "2027-01-02",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fmed.2026.2014325"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43266404/"
+}
+],
+"au": [
+"phillips|w",
+"schwartz|j"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"glymphatic",
+"meningeal lymphatic"
+],
+"relevance": 3,
+"why": "Research has shown that pregnant women who consume diets high in ultra-processed foods (UPFs) are at greater risk of developing preeclampsia, a serious hypertensive disorder of pregnancy. UPFs are typically associated with excess calories, added sugars, and unhealthy fats, while providing fewer essential nutrients and…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.2014325/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43265824",
+"pmid": "43265824",
+"doi": "10.1002/mds.70667",
+"title": "Temporal Interference Stimulation Improves Motor Function in Children with Dyskinetic Cerebral Palsy: A Randomized, Double-Blind, Sham-Controlled Trial.",
+"authors": "Hui Z, Zhang Y, Shi K, … Zhu D",
+"journal": "Movement disorders",
+"journal_iso": "Mov Disord",
+"date": "2027-01-02",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1002/mds.70667"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43265824/"
+}
+],
+"au": [
+"hui|z",
+"zhang|y",
+"shi|k",
+"xiao|y",
+"liu|s",
+"kang|j",
+"wang|m",
+"yang|y",
+"zhang|g",
+"chen|g",
+"zhao|y",
+"li|t",
+"yan|s",
+"hu|y",
+"zhang|j",
+"liu|t",
+"zhu|d"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"parkinson",
+"randomized"
+],
+"relevance": 2,
+"why": "The effects of temporal interference stimulation (TIS) on children with dyskinetic cerebral palsy (DCP) remain unclear. The objective of this study was to evaluate the safety and efficacy of add-on TIS for motor function improvement in children with DCP and to explore brain activity changes. In this randomized,…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02"
+},
+{
+"id": "biorxiv-10.1101_2024.07.16.602603",
+"doi": "10.1101/2024.07.16.602603",
+"title": "Outcome-anchored gene expression defines molecular remission in inflammatory bowel disease",
+"authors": "Sinha, S., McLaren, E. G., Mullick, M., … Ghosh, P.",
+"journal": "bioRxiv",
+"date": "2027-01-02",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioinformatics",
+"version": "4",
+"au": [
+"sinha|s",
+"mclaren|e",
+"mullick|m",
+"penrose|h",
+"tindle|c",
+"singh|s",
+"boland|b",
+"ghosh|p"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.1101/2024.07.16.602603v4"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.1101/2024.07.16.602603v4.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"organoid",
+"randomized"
+],
+"relevance": 2,
+"why": "Inflammatory bowel diseases (IBD) remain difficult to treat, with many patients failing successive therapies. Whether effective therapies restore a common molecular state of mucosal health remains unknown. Using tissue transcriptomes from seven randomized clinical trial cohorts, we identified a shared 34 gene program…",
+"addedAt": "2027-01-02",
+"source": "auto"
+},
+{
+"id": "pmid-43264872",
+"pmid": "43264872",
+"doi": "10.3389/fneur.2026.2035520",
+"title": "Neuroinflammation and glymphatic dysfunction after traumatic brain injury: from mechanisms to monitoring and nursing-sensitive bedside care.",
+"authors": "Wang H, Sun J, Zhao X, … Li Q",
+"journal": "Frontiers in neurology",
+"journal_iso": "Front Neurol",
+"date": "2027-01-01",
+"type": "journal",
+"kind": "Review",
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fneur.2026.2035520"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43264872/"
+}
+],
+"au": [
+"wang|h",
+"sun|j",
+"zhao|x",
+"lian|l",
+"li|q"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"aquaporin-4",
+"glymphatic",
+"meningeal lymphatic",
+"perivascular spaces"
+],
+"relevance": 5,
+"why": "Traumatic brain injury (TBI) sets off secondary processes that can outlast the initial insult by years. Two of them, neuroinflammation and failure of glymphatic and meningeal lymphatic clearance, appear to reinforce each other. In rodent models, trauma depolarizes astrocytic aquaporin-4, impairs perivascular exchange…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2035520/pdf",
+"pdf": true,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43265581",
+"pmid": "43265581",
+"doi": "10.1016/j.tjpad.2026.100726",
+"title": "Atypical post-lecanemab deterioration without MRI-defined ARIA: Multimodal PET findings in Alzheimer's disease.",
+"authors": "Song Y, Zhang Y, Xiao J, … Wang G",
+"journal": "The journal of prevention of Alzheimer's disease",
+"journal_iso": "J Prev Alzheimers Dis",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tjpad.2026.100726"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43265581/"
+}
+],
+"au": [
+"song|y",
+"zhang|y",
+"xiao|j",
+"wang|j",
+"geng|j",
+"zhang|c",
+"wang|g"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"aria",
+"lecanemab"
+],
+"relevance": 4,
+"why": "The increasing clinical use of anti-amyloid monoclonal antibodies has made the assessment of new post-treatment symptoms increasingly important in Alzheimer's disease (AD). We describe an 80-year-old woman with amyloid PET-confirmed AD who developed subacute cognitive, behavioral, pain-related, and gait deterioration…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://doi.org/10.1016/j.tjpad.2026.100726",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43265548",
+"pmid": "43265548",
+"doi": "10.1016/j.tjpad.2026.100723",
+"title": "Real-world baseline characteristics of Chinese patients initiating lecanemab for early Alzheimer's disease: A 26-province multicenter study on clinical and pathological patterns.",
+"authors": "Huang L, Huang CC, Zhou J, Guo Q",
+"journal": "The journal of prevention of Alzheimer's disease",
+"journal_iso": "J Prev Alzheimers Dis",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tjpad.2026.100723"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43265548/"
+}
+],
+"au": [
+"huang|l",
+"huang|c",
+"zhou|j",
+"guo|q"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"anti-amyloid",
+"lecanemab"
+],
+"relevance": 4,
+"why": "Novel anti-amyloid disease-modifying therapies (DMTs) have transformed Alzheimer's disease (AD) management, yet timely early diagnosis is critical to maximizing therapeutic benefit. Large-scale real-world data on lecanemab-treated patients in China remain scarce, and global trial outcomes cannot be directly applied to…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://doi.org/10.1016/j.tjpad.2026.100723",
+"pdf": false,
+"status": "gold"
+}
+},
 {
 "id": "pmid-43263949",
 "pmid": "43263949",
@@ -61,6 +507,258 @@ window.PAPER_RADAR_DATA = {
 "addedAt": "2027-01-01",
 "source": "auto",
 "oaChecked": "2027-01-01"
+},
+{
+"id": "pmid-43265743",
+"pmid": "43265743",
+"doi": "10.1080/21688370.2026.2784460",
+"title": "Evaluation of thymol and thymol nanoemulsion neuroprotective effect in a scopolamine model of Alzheimer's disease through modulation of hippocampal astroglial reactivity and blood-brain barrier integrity.",
+"authors": "Abdelghany AK, Mokhemer SA, Ibrahim MA, … Hassan SM",
+"journal": "Tissue barriers",
+"journal_iso": "Tissue Barriers",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1080/21688370.2026.2784460"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43265743/"
+}
+],
+"au": [
+"abdelghany|a",
+"mokhemer|s",
+"ibrahim|m",
+"aboelhadidf|s",
+"hassan|s"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"alzheimer",
+"blood-brain barrier",
+"zo-1"
+],
+"relevance": 3,
+"why": "Alzheimer's disease (AD) is one of the most common neurodegenerative diseases and is characterized by progressive functional disturbances in cognition and memory. Scopolamine (SCO) is extensively employed as a pharmacological model for AD. Thymol (TH) possesses anti-inflammatory, antioxidant, and neuroprotective…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02"
+},
+{
+"id": "pmid-43265533",
+"pmid": "43265533",
+"doi": "10.1016/j.tjpad.2026.100699",
+"title": "Subcutaneous lecanemab for early Alzheimer's disease: human factors validation study evaluating safe and effective use of an autoinjector.",
+"authors": "Andreozzi E, Wood L, Hersch S, … Cohen S",
+"journal": "The journal of prevention of Alzheimer's disease",
+"journal_iso": "J Prev Alzheimers Dis",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tjpad.2026.100699"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43265533/"
+}
+],
+"au": [
+"andreozzi|e",
+"wood|l",
+"hersch|s",
+"gee|m",
+"li|d",
+"irizarry|m",
+"kramer|l",
+"cohen|s"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"lecanemab"
+],
+"relevance": 3,
+"why": "Lecanemab is a novel, humanized immunoglobulin G (IgG) 1 monoclonal antibody, directed against aggregated soluble and insoluble forms of amyloid beta which slows clinical decline in early Alzheimer's disease (AD). Subcutaneous administration using an autoinjector was developed to improve convenience and reduce burden…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://doi.org/10.1016/j.tjpad.2026.100699",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43264963",
+"pmid": "43264963",
+"doi": "10.1515/jtim-2026-0083",
+"title": "Exploring the effect and mechanism of zanubrutinib, lenalidomide and temozolomide in the treatment of primary central nervous system lymphoma.",
+"authors": "Liu Z, Song J, Mu J, … Fu R",
+"journal": "Journal of translational internal medicine",
+"journal_iso": "J Transl Int Med",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1515/jtim-2026-0083"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43264963/"
+}
+],
+"au": [
+"liu|z",
+"song|j",
+"mu|j",
+"luo|y",
+"wang|g",
+"ding|k",
+"liu|h",
+"li|l",
+"fu|r"
+],
+"topics": [
+"bbb"
+],
+"keywords": [
+"blood-brain barrier",
+"permeability"
+],
+"relevance": 3,
+"why": "Primary central nervous system lymphoma (PCNSL) is a rare, highly aggressive non-Hodgkin lymphoma confined to the central nervous system (CNS). It is characterized by poor overall prognosis, high relapse rate, and limited therapeutic options. Due to the existence of the blood-brain barrier (BBB), many systemic…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://doi.org/10.1515/jtim-2026-0083",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43264887",
+"pmid": "43264887",
+"doi": "10.1515/jtim-2026-0086",
+"title": "Associations of long-term blood pressure trajectories and cumulative blood pressure exposure with cerebral small vessel disease and cognitive function.",
+"authors": "Lu Z, Hui Y, Sun J, … Lyu H",
+"journal": "Journal of translational internal medicine",
+"journal_iso": "J Transl Int Med",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1515/jtim-2026-0086"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43264887/"
+}
+],
+"au": [
+"lu|z",
+"hui|y",
+"sun|j",
+"zhang|w",
+"liang|y",
+"chen|s",
+"wu|s",
+"wu|y",
+"ruan|c",
+"wang|z",
+"lyu|h"
+],
+"topics": [
+"csvd"
+],
+"keywords": [
+"lacune",
+"small vessel disease"
+],
+"relevance": 3,
+"why": "Evidence regarding the comprehensive associations among long-term blood pressure (BP) burden, cerebral small vessel disease (CSVD), and cognitive function remains limited. We aimed to examine the associations of long-term BP trajectories and cumulative BP exposure with CSVD and cognitive function, and to investigate…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://doi.org/10.1515/jtim-2026-0086",
+"pdf": false,
+"status": "hybrid"
+}
+},
+{
+"id": "pmid-43264563",
+"pmid": "43264563",
+"doi": "10.3389/fnagi.2026.1986376",
+"title": "Left-predominant glymphatic dysfunction, stage-specific choroid plexus enlargement, and region-specific PVS changes along the Alzheimer's disease continuum: cognitive correlates.",
+"authors": "Jia K, Tian R, Feng Q, … Wang P",
+"journal": "Frontiers in aging neuroscience",
+"journal_iso": "Front Aging Neurosci",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": false,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.3389/fnagi.2026.1986376"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43264563/"
+}
+],
+"au": [
+"jia|k",
+"tian|r",
+"feng|q",
+"gu|l",
+"shen|y",
+"zhang|h",
+"wu|q",
+"wu|h",
+"han|t",
+"ji|y",
+"zhou|y",
+"wang|p"
+],
+"topics": [
+"glymph"
+],
+"keywords": [
+"alzheimer",
+"glymphatic",
+"perivascular space"
+],
+"relevance": 3,
+"why": "Glymphatic dysfunction, choroid plexus (CP) remodeling, and perivascular space (PVS) alterations may contribute to Alzheimer's disease (AD), but their interplay across the AD continuum remains unclear. We enrolled 214 participants (96 AD, 78 MCI, 40 NC) who underwent 3.0 T MRI. We measured the DTI-ALPS index, CP…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://www.frontiersin.org/journals/aging-neuroscience/articles/10.3389/fnagi.2026.1986376/pdf",
+"pdf": true,
+"status": "gold"
+}
 },
 {
 "id": "pmid-43263811",
@@ -109,6 +807,202 @@ window.PAPER_RADAR_DATA = {
 "addedAt": "2027-01-01",
 "source": "auto",
 "oaChecked": "2027-01-01"
+},
+{
+"id": "pmid-43265571",
+"pmid": "43265571",
+"doi": "10.1016/j.tjpad.2026.100741",
+"title": "A primary-care intervention attenuates the decline in instrumental activities of daily living, but not frailty, in Alzheimer's disease: the EvaMMADom randomised trial.",
+"authors": "Rotily M, Guériot C, Loundou A, … EvaMMADom study group",
+"journal": "The journal of prevention of Alzheimer's disease",
+"journal_iso": "J Prev Alzheimers Dis",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tjpad.2026.100741"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43265571/"
+}
+],
+"au": [
+"rotily|m",
+"gueriot|c",
+"loundou|a",
+"baumstarck|k",
+"ceccaldi|m",
+"group|e"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomised"
+],
+"relevance": 2,
+"why": "To evaluate the impact of periodic multidimensional assessments sent to GPs on the frailty index (primary outcome), functional abilities in daily life and quality of life of patients with dementia and Alzheimer's disease (DAD) living at home. This two-group, parallel, prospective, randomised (1:1), controlled,…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02"
+},
+{
+"id": "pmid-43265544",
+"pmid": "43265544",
+"doi": "10.1016/j.tjpad.2026.100708",
+"title": "Selective effects of transcranial direct current stimulation on immediate recall and executive function in patients with Alzheimer's disease.",
+"authors": "Zheng Y, Ding Y, Chen H, … Guo W",
+"journal": "The journal of prevention of Alzheimer's disease",
+"journal_iso": "J Prev Alzheimers Dis",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tjpad.2026.100708"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43265544/"
+}
+],
+"au": [
+"zheng|y",
+"ding|y",
+"chen|h",
+"lu|y",
+"kang|l",
+"yang|x",
+"zhou|r",
+"xu|w",
+"liu|j",
+"li|b",
+"deng|y",
+"guo|w"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "To evaluate the cognitive effects of transcranial direct current stimulation (tDCS) and the accompanying brain changes in patients with Alzheimer's disease (AD) using multimodal neuroimaging. This randomized, double-blind, sham-controlled trial enrolled 39 CE patients allocated 2:1 to active (n = 26) or sham (n = 13)…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://doi.org/10.1016/j.tjpad.2026.100708",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "pmid-43265536",
+"pmid": "43265536",
+"doi": "10.1016/j.tjpad.2026.100705",
+"title": "Exercise augmenting cognition tDCS study: A randomized trial of exercise followed by transcranial direct current stimulation to enhance cognition.",
+"authors": "Gallagher D, Schecter J, Andreazza AC, … Lanctôt KL",
+"journal": "The journal of prevention of Alzheimer's disease",
+"journal_iso": "J Prev Alzheimers Dis",
+"date": "2027-01-01",
+"type": "journal",
+"kind": null,
+"q1": true,
+"links": [
+{
+"label": "Journal",
+"url": "https://doi.org/10.1016/j.tjpad.2026.100705"
+},
+{
+"label": "PubMed",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43265536/"
+}
+],
+"au": [
+"gallagher|d",
+"schecter|j",
+"andreazza|a",
+"black|s",
+"cao|x",
+"charles|j",
+"gao|f",
+"herrmann|n",
+"macintosh|b",
+"marotta|g",
+"marzolini|s",
+"mitchell|s",
+"oh|p",
+"rajji|t",
+"rapoport|m",
+"siddiqui|m",
+"lanctot|k"
+],
+"topics": [
+"adtx"
+],
+"keywords": [
+"alzheimer",
+"randomized"
+],
+"relevance": 2,
+"why": "Cognitive benefits of transcranial direct current stimulation in mild cognitive impairment and early Alzheimer's dementia are modest and may be influenced by the state of cortical networks at the time of stimulation. Aerobic exercise transiently increases cortical excitability and neurotrophic signalling, providing a…",
+"addedAt": "2027-01-02",
+"source": "auto",
+"oaChecked": "2027-01-02",
+"oa": {
+"url": "https://doi.org/10.1016/j.tjpad.2026.100705",
+"pdf": false,
+"status": "gold"
+}
+},
+{
+"id": "biorxiv-10.64898_2026.12.20.775561",
+"doi": "10.64898/2026.12.20.775561",
+"title": "From Constitutive Somatic Markers to Embodied Parametric Modules: Biophysical Modeling, Information-Theoretic Auditing, and Conservative Distillation of Self-Referential Brain Organoid Evaluators",
+"authors": "Chen, H., Shuai, J.",
+"journal": "bioRxiv",
+"date": "2027-01-01",
+"type": "preprint",
+"kind": null,
+"q1": false,
+"category": "bioengineering",
+"version": "1",
+"au": [
+"chen|h",
+"shuai|j"
+],
+"links": [
+{
+"label": "bioRxiv",
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775561v1"
+}
+],
+"oa": {
+"url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775561v1.full.pdf",
+"pdf": true,
+"status": "preprint"
+},
+"topics": [
+"bbb",
+"adtx"
+],
+"keywords": [
+"organoid",
+"randomized"
+],
+"relevance": 2,
+"why": "Embodied artificial intelligence scales sensorimotor control, yet leaves evaluative criteria authored externally. Guided by Damasio's somatic-marker hypothesis, we formalize computationally how homeostatic valuation in confined multi-region neural sheets distills into zero-wetware robotic critics. Streaming \"virtual…",
+"addedAt": "2027-01-02",
+"source": "auto"
 },
 {
 "id": "pmid-43263129",
